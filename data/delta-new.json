@@ -1,68 +1,380 @@
 {
   "date": "2026-11-29",
-  "total_extracted": 681,
-  "total_new": 10,
-  "total_existing": 671,
+  "total_extracted": 855,
+  "total_new": 62,
+  "total_existing": 793,
   "articles": [
     {
-      "title": "Angola prepara novo quadro legal para regular insumos agrícolas",
-      "url": "https://forbesafricalusofona.com/angola-prepara-novo-quadro-legal-para-regular-insumos-agricolas/",
-      "source": "Forbes África",
-      "_key": "eebbebfde82f7ccf"
+      "title": "Partido Liberal defende revisão da lei para impedir liberdade condicional em casos de peculato",
+      "url": "https://correiokianda.info/partido-liberal-defende-revisao-da-lei-para-impedir-liberdade-condicional-em-casos-de-peculato/",
+      "source": "Correio Kianda",
+      "_key": "31b6ae5a53b020a7"
     },
     {
-      "title": "Novas estações ferroviárias de Luanda destinam 70% dos espaços à exploração comercial após investimento de 225 milhões USD",
-      "url": "https://forbesafricalusofona.com/novas-estacoes-ferroviarias-de-luanda-destinam-70-dos-espacos-a-exploracao-comercial-apos-investimento-de-225-milhoes-usd/",
-      "source": "Forbes África",
-      "_key": "b902f8a638e9f156"
+      "title": "Analistas afirmam que disputa interna na FNLA pode ameaçar legado da luta de libertação nacional",
+      "url": "https://correiokianda.info/analistas-afirmam-que-disputa-interna-na-fnla-pode-ameacar-legado-da-luta-de-libertacao-nacional/",
+      "source": "Correio Kianda",
+      "_key": "1d1d633515ebe537"
     },
     {
-      "title": "Unitel abre caminho à entrada do Grupo Carrinho no capital do BFA",
-      "url": "https://forbesafricalusofona.com/unitel-abre-caminho-a-entrada-do-grupo-carrinho-no-capital-do-bfa/",
-      "source": "Forbes África",
-      "_key": "22a31e7f86df372d"
+      "title": "Líder da UNITA afirma que mudança política depende da organização dos cidadãos",
+      "url": "https://correiokianda.info/lider-da-unita-afirma-que-mudanca-politica-depende-da-organizacao-dos-cidadaos/",
+      "source": "Correio Kianda",
+      "_key": "7c0f518554be49a1"
     },
     {
-      "title": "Quanto custa realmente abrir um espaço de estética…",
-      "url": "https://holdonangola.com/centro-de-estetica-em-angola/",
+      "title": "Primeira-Dama representa Angola em cimeira mundial sobre inovação no Qatar",
+      "url": "https://correiokianda.info/primeira-dama-representa-angola-em-cimeira-mundial-sobre-inovacao-no-qatar/",
+      "source": "Correio Kianda",
+      "_key": "2b90e1f1ac3903f1"
+    },
+    {
+      "title": "Registo eleitoral no estrangeiro deverá abranger 22 mil angolanos",
+      "url": "https://correiokianda.info/registo-eleitoral-no-estrangeiro-devera-abranger-22-mil-angolanos/",
+      "source": "Correio Kianda",
+      "_key": "cebd1b541d19e14f"
+    },
+    {
+      "title": "Angola prevê redução de 16 mil milhões de kwanzas nas receitas aduaneiras em 2027",
+      "url": "https://correiokianda.info/angola-preve-reducao-de-16-mil-milhoes-de-kwanzas-nas-receitas-aduaneiras-em-2027/",
+      "source": "Correio Kianda",
+      "_key": "aa34d2c638bc0a31"
+    },
+    {
+      "title": "Economia da França entra em recessão técnica",
+      "url": "https://correiokianda.info/economia-da-franca-entra-em-recessao-tecnica/",
+      "source": "Correio Kianda",
+      "_key": "4b213036fcc318ff"
+    },
+    {
+      "title": "Quatro novas estações entram em funcionamento no corredor Bungo–Aeroporto",
+      "url": "https://correiokianda.info/quatro-novas-estacoes-entram-em-funcionamento-no-corredor-bungo-aeroporto/",
+      "source": "Correio Kianda",
+      "_key": "969882f5e6b8cf5e"
+    },
+    {
+      "title": "“Carlos São Vicente continua vivo”, esclarece porta-voz do Serviço Penitenciário",
+      "url": "https://correiokianda.info/carlos-sao-vicente-continua-vivo-esclarece-porta-voz-do-servico-penitenciario/",
+      "source": "Correio Kianda",
+      "_key": "2c827302f36e2bd0"
+    },
+    {
+      "title": "Deputada da UNITA pede desculpas após anunciar falsamente morte de Carlos São Vicente",
+      "url": "https://correiokianda.info/deputada-da-unita-pede-desculpas-apos-anunciar-falsamente-morte-de-carlos-sao-vicente/",
+      "source": "Correio Kianda",
+      "_key": "9ceec2826ba586d9"
+    },
+    {
+      "title": "Comissão de Carteira e Ética precisa de 30 milhões de kwanzas para realizar eleições",
+      "url": "https://correiokianda.info/comissao-de-carteira-e-etica-precisa-de-30-milhoes-de-kwanzas-para-realizar-eleicoes/",
+      "source": "Correio Kianda",
+      "_key": "7e8a9e527cbc4fe2"
+    },
+    {
+      "title": "“Falta de informação leva doentes a tratar cancro como TALA”, afirma director do Instituto do Cancro",
+      "url": "https://correiokianda.info/falta-de-informacao-leva-doentes-a-tratar-cancro-como-tala-afirma-director-do-instituto-do-cancro/",
+      "source": "Correio Kianda",
+      "_key": "3a7599689f34f9ee"
+    },
+    {
+      "title": "Mais de 38 milhões de espanhóis escolhem hoje novo Governo",
+      "url": "https://correiokianda.info/mais-de-38-milhoes-de-espanhois-escolhem-hoje-novo-governo/",
+      "source": "Correio Kianda",
+      "_key": "5d41045b4e94905d"
+    },
+    {
+      "title": "Dois chineses detidos por transportar centenas de escorpiões e centopeias",
+      "url": "https://correiokianda.info/dois-chineses-detidos-por-transportar-centenas-de-escorpioes-e-centopeias/",
+      "source": "Correio Kianda",
+      "_key": "97ccf7d4a10dc82e"
+    },
+    {
+      "title": "Explosão acidental perto de escola no Afeganistão provoca dez mortos e mais de 90 feridos",
+      "url": "https://correiokianda.info/explosao-acidental-perto-de-escola-no-afeganistao-provoca-dez-mortos-e-mais-de-90-feridos/",
+      "source": "Correio Kianda",
+      "_key": "140f44e35548b468"
+    },
+    {
+      "title": "Pyongyang suspende temporariamente fornecimento de armas a Moscovo",
+      "url": "https://correiokianda.info/pyongyang-suspende-temporariamente-fornecimento-de-armas-a-moscovo/",
+      "source": "Correio Kianda",
+      "_key": "e01fdc00b3afa3d6"
+    },
+    {
+      "title": "Comediante angolano vence concurso televisivo em Portugal",
+      "url": "https://correiokianda.info/comediante-angolano-vence-concurso-televisivo-em-portugal/",
+      "source": "Correio Kianda",
+      "_key": "ff0eb3bba343f033"
+    },
+    {
+      "title": "Novo filme “Assalto em Luanda” terá cenas de perseguição policial no Morro Bento",
+      "url": "https://correiokianda.info/novo-filme-assalto-em-luanda-tera-cenas-de-perseguicao-policial-no-morro-bento/",
+      "source": "Correio Kianda",
+      "_key": "1c84b6406111d43a"
+    },
+    {
+      "title": "Tricolores procuram hoje os primeiros três pontos na Liga dos Campeões",
+      "url": "https://correiokianda.info/tricolores-procuram-hoje-os-primeiros-tres-pontos-na-liga-dos-campeoes/",
+      "source": "Correio Kianda",
+      "_key": "7e5812fe5045a589"
+    },
+    {
+      "title": "Wiliete começa campanha africana com derrota na Tunísia na primeira jornada da Liga dos Campeões",
+      "url": "https://correiokianda.info/wiliete-comeca-campanha-africana-com-derrota-na-tunisia-na-primeira-jornada-da-liga-dos-campeoes/",
+      "source": "Correio Kianda",
+      "_key": "73f598edfd72cda9"
+    },
+    {
+      "title": "Executivo procura privados para assegurar gestão do Estádio de Ombaka",
+      "url": "https://correiokianda.info/executivo-procura-privados-para-assegurar-gestao-do-estadio-de-ombaka/",
+      "source": "Correio Kianda",
+      "_key": "b4850a8677db9e9e"
+    },
+    {
+      "title": "Zeca Amaral regressa ao Kabuscorp do Palanca com contrato de duas épocas",
+      "url": "https://correiokianda.info/zeca-amaral-regressa-ao-kabuscorp-do-palanca-com-contrato-de-duas-epocas/",
+      "source": "Correio Kianda",
+      "_key": "de8decd0103bf9c2"
+    },
+    {
+      "title": "Sporting surpreende campeão em título na estreia do nacional feminino da bola ao cesto",
+      "url": "https://correiokianda.info/sporting-surpreende-campeao-em-titulo-na-estreia-do-nacional-feminino-da-bola-ao-cesto/",
+      "source": "Correio Kianda",
+      "_key": "ef41036230d27e42"
+    },
+    {
+      "title": "A Constituição não cria bicefalia: estabelece uma distinção entre liderança partidária e legitimidade presidencial",
+      "url": "https://correiokianda.info/a-constituicao-nao-cria-bicefalia-estabelece-uma-distincao-entre-lideranca-partidaria-e-legitimidade-presidencial/",
+      "source": "Correio Kianda",
+      "_key": "9a41433ce2b98899"
+    },
+    {
+      "title": "        Tecnologia10 minutos atrás  ChatGPT poderá aceder aos contactos e ao histórico de chamadas dos utilizadores A aplicação ChatGPT poderá ganhar acesso à lista de contactos e ao histórico de chamadas dos utilizadores de telemóveis Android, permitindo também efectuar ligações telefónicas e...   ",
+      "url": "https://correiokianda.info/chatgpt-podera-aceder-aos-contactos-e-ao-historico-de-chamadas-dos-utilizadores/",
+      "source": "Correio Kianda",
+      "_key": "82cd132b7c982134"
+    },
+    {
+      "title": "        Politica4 dias atrás  Presidente da República elimina exigência do Certificado de Habitabilidade para actividades económicas    ",
+      "url": "https://correiokianda.info/presidente-da-republica-elimina-exigencia-do-certificado-de-habitabilidade-para-actividades-economicas/",
+      "source": "Correio Kianda",
+      "_key": "4963301e16237732"
+    },
+    {
+      "title": "MUDEI alerta para estado de saúde do activista Jorge Vulama em Luanda",
+      "url": "https://holdonangola.com/mudei-alerta-para-estado-de-saude-do-activista-jorge-vulama-em-luanda/",
       "source": "Hold On Angola",
-      "_key": "86f1e391128c56a0"
+      "_key": "6f5e36c7ce3aa60b"
     },
     {
-      "title": " Estatuto Editorial",
-      "url": "https://holdonangola.com/estatuto-editorial-hold-on-angola/",
+      "title": "UNITA define estratégia para as eleições de 2027",
+      "url": "https://holdonangola.com/unita-define-estrategia-para-as-eleicoes-de-2027/",
       "source": "Hold On Angola",
-      "_key": "833856b43889caf6"
+      "_key": "53275888630f1a5b"
     },
     {
-      "title": " Perguntas frequentes",
-      "url": "https://holdonangola.com/perguntas-frequentes/",
+      "title": "CONFENDA lança em Luanda edição internacional de 2027",
+      "url": "https://holdonangola.com/confenda-cascais-2027/",
       "source": "Hold On Angola",
-      "_key": "0856671d30748a72"
+      "_key": "2d0bf90d73ad27f2"
     },
     {
-      "title": "Domingo, 29 de Novembro, 2026",
-      "url": "",
-      "source": "Jornal O Guardião",
-      "_key": "t_51af3c24cbf90d"
+      "title": "CEFOJOR reforça aposta na valorização dos jornalistas",
+      "url": "https://holdonangola.com/cefojor-valorizacao-jornalistas/",
+      "source": "Hold On Angola",
+      "_key": "62e18670248acf45"
     },
     {
-      "title": "Wiliete de Benguela com estreia para esquecer na fase de grupos da Liga dos Campeões",
-      "url": "https://opais.ao/desporto/wiliete-de-benguela-com-estreia-para-esquecer-na-fase-de-grupos-da-liga-dos-campeoes/",
-      "source": "O País",
-      "_key": "df8f29f79a6b273d"
+      "title": "Mineração de ouro coloca rios de Tete em…",
+      "url": "https://holdonangola.com/mineracao-de-ouro-tete/",
+      "source": "Hold On Angola",
+      "_key": "b17fb353ac68d7ca"
     },
     {
-      "title": "Angola vacina mais de 1,3 milhões de crianças contra o HPV",
-      "url": "https://opais.ao/ultima_hora/angola-vacina-mais-de-13-milhoes-de-criancas-contra-o-hpv/",
-      "source": "O País",
-      "_key": "0436e4767795dde5"
+      "title": "Destaque Serviço Penitenciário desmente morte de Carlos São VicenteO Serviço Penitenciário desmentiu, este domingo, as informações que circulam nas redes sociais sobre a alegada morte do cidadão Carlos São Vicente num dos estabelecimentos penitenciários de Luanda. ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/700581/servi%C3%A7o-penitenci%C3%A1rio-desmente-morte-de-carlos-s%C3%A3o-vicente",
+      "source": "Jornal de Angola",
+      "_key": "cfa5ecb7e9cd5ebe"
     },
     {
-      "title": "Camama promove caminhada de sensibilização sobre o cancro da próstata",
-      "url": "https://opais.ao/sociedade/camama-promove-caminhada-de-sensibilizacao-sobre-o-cancro-da-prostata/",
-      "source": "O País",
-      "_key": "f8e04f0d31818dd1"
+      "title": "Tomate produzido no Namibe ganha unidade de reaproveitamento localA província do Namibe conta,desde ontem, com a sua primeira fábrica de transformação de tomate, um investimento privado que deverá eliminar o desperdício e as perdas deste fruto, que representa entre 60 e 70 por cento da produção agrícola local.",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/700538/tomate-produzido-no-namibe-ganha-unidade-de-reaproveitamento-local",
+      "source": "Jornal de Angola",
+      "_key": "e129226781fa7308"
+    },
+    {
+      "title": "Angola celebra 50 anos na ONU com várias actividades diplomáticasA Missão Permanente de Angola junto das Nações Unidas promove, de amanhã até 1 de Dezembro, em Nova Iorque, um conjunto de actividades de cariz político-diplomático, económico e cultural para assinalar o 50.º aniversário da admissão do país na Organização das Nações Unidas (ONU).",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/700535/angola-celebra-50-anos-na-onu-com-v%C3%A1rias-actividades-diplom%C3%A1ticas",
+      "source": "Jornal de Angola",
+      "_key": "a4a939e3cf66e812"
+    },
+    {
+      "title": "Filipe Zau na China para cerimónia sobre candidatura do Semba a Património da HumanidadeO ministro da Cultura, Filipe Zau, já se encontra na China, onde vai participar numa cerimónia relacionada com o processo de candidatura do Semba a Património Cultural Imaterial da Humanidade, junto da Organização das Nações Unidas para a Educação, a Ciência e a Cultura (UNESCO).",
+      "url": "https://www.jornaldeangola.ao/noticias/5/cultura/700586/filipe-zau-na-china-para-cerim%C3%B3nia-sobre-candidatura-do-semba-a-patrim%C3%B3nio-da-humanidade",
+      "source": "Jornal de Angola",
+      "_key": "ab13d30c0f4378e8"
+    },
+    {
+      "title": "Destaque Financial Times destaca potencial turístico e riqueza natural de AngolaUma reportagem do jornal britânico Financial Times, intitulada “Rumo ao desconhecido: Angola abre-se ao mundo”, destaca o potencial turístico do país, com realce para a diversidade das paisagens, o património histórico, a riqueza cultural e as potencialidades naturais.",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/700584/financial-times-destaca-potencial-tur%C3%ADstico-e-riqueza-natural-de-angola",
+      "source": "Jornal de Angola",
+      "_key": "ea75acce8cf79722"
+    },
+    {
+      "title": "Sociedade Projectos inovadores distinguidos em Luanda ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/700588/projectos-inovadores-distinguidos-em-luanda-",
+      "source": "Jornal de Angola",
+      "_key": "d44feaf448230cbd"
+    },
+    {
+      "title": "Cultura Caldo do Poeira homenageia músicos da província do Huambo ",
+      "url": "https://www.jornaldeangola.ao/noticias/5/cultura/700587/caldo-do-poeira-homenageia-m%C3%BAsicos-da-prov%C3%ADncia-do-huambo",
+      "source": "Jornal de Angola",
+      "_key": "148a161822eb20ee"
+    },
+    {
+      "title": "Sociedade Mais de 2.500 efectivos promovidos no Comando Provincial de Luanda ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/700585/mais-de-2.500-efectivos-promovidos-no-comando-provincial-de-luanda",
+      "source": "Jornal de Angola",
+      "_key": "18465a6abf169a16"
+    },
+    {
+      "title": "Sociedade Jovem de 24 anos detido suspeito de matar o avô e incendiar residência ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/700583/jovem-de-24-anos-detido-suspeito-de-matar-o-av%C3%B4-e-incendiar-resid%C3%AAncia",
+      "source": "Jornal de Angola",
+      "_key": "315fe51d040d8101"
+    },
+    {
+      "title": "Mundo Jornal ucraniano acusa Governo e secretas de pressionar jornalistas ",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/700582/jornal-ucraniano-acusa-governo-e-secretas-de-pressionar-jornalistas",
+      "source": "Jornal de Angola",
+      "_key": "8474f6eb6e6d9861"
+    },
+    {
+      "title": "Desporto Judo: Angolanos entram no top 100 mundial ",
+      "url": "https://www.jornaldeangola.ao/noticias/6/desporto/700577/judo:--angolanos-entram-no-top-100-mundial",
+      "source": "Jornal de Angola",
+      "_key": "a3b97d3acd2621fc"
+    },
+    {
+      "title": "Desporto Petro começa hoje o sonho africano ",
+      "url": "https://www.jornaldeangola.ao/noticias/6/desporto/700575/petro-come%C3%A7a-hoje-o-sonho-africano",
+      "source": "Jornal de Angola",
+      "_key": "110d5c51abc6aeaa"
+    },
+    {
+      "title": "Cultura Banda Geração Nova garante suporte instrumental do concerto no Huambo ",
+      "url": "https://www.jornaldeangola.ao/noticias/5/cultura/700565/banda-gera%C3%A7%C3%A3o-nova-garante-suporte-instrumental-do-concerto-no-huambo",
+      "source": "Jornal de Angola",
+      "_key": "3b148893857dcdff"
+    },
+    {
+      "title": "Sociedade Antigos estudantes angolanos em Portugal prometem contribuir para o bem do país ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/700561/antigos-estudantes-angolanos-em-portugal-prometem-contribuir-para-o-bem-do-pa%C3%ADs---",
+      "source": "Jornal de Angola",
+      "_key": "3a4e15d3dc69550c"
+    },
+    {
+      "title": "Sociedade Mulheres apoiam com mais protecção vítimas da violência baseada no género ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/700560/mulheres-apoiam-com-mais-protec%C3%A7%C3%A3o-v%C3%ADtimas-da-viol%C3%AAncia-baseada-no-g%C3%A9nero--",
+      "source": "Jornal de Angola",
+      "_key": "0c9efeaabf3bfd20"
+    },
+    {
+      "title": "Política José Aguiar-Branco visita o país para reforçar cooperação bilateral ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/700537/jos%C3%A9-aguiar-branco-visita-o-pa%C3%ADs-para-refor%C3%A7ar-coopera%C3%A7%C3%A3o-bilateral",
+      "source": "Jornal de Angola",
+      "_key": "64114f7352868745"
+    },
+    {
+      "title": "Política Decreto Presidencia: Segurança privada vai ser avaliada por um novo ente ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/700536/decreto-presidencia:-seguran%C3%A7a-privada-vai-ser-avaliada-por-um-novo-ente-",
+      "source": "Jornal de Angola",
+      "_key": "f5cc6657a33f6af8"
+    },
+    {
+      "title": "Duas revistas do vanguardismo literário angolano - II",
+      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/700541/duas-revistas-do-vanguardismo-liter%C3%A1rio-angolano---ii",
+      "source": "Jornal de Angola",
+      "_key": "2bae10e6d5400214"
+    },
+    {
+      "title": "Mundo29/11/2026Rwanda sai da Comunidade dos Estados da África Central",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/700564/rwanda-sai-da-comunidade-dos-estados-da-%C3%A1frica-central",
+      "source": "Jornal de Angola",
+      "_key": "c5cabc8c131602f6"
+    },
+    {
+      "title": "Mundo29/11/2026Reclusos perderam a vida durante Verão na Tunísia ",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/700563/reclusos-perderam-a-vida-durante-ver%C3%A3o-na-tun%C3%ADsia-",
+      "source": "Jornal de Angola",
+      "_key": "80d5f8c01fc0f4fb"
+    },
+    {
+      "title": "Mundo29/11/2026Governo da Somália aprova alterações às leis eleitorais",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/700562/governo-da-som%C3%A1lia-aprova-altera%C3%A7%C3%B5es-%C3%A0s-leis-eleitorais",
+      "source": "Jornal de Angola",
+      "_key": "c07b72255a036561"
+    },
+    {
+      "title": "Mundo29/11/2026Sobe para 14 o número de mortos do naufrágio de embarcação com migrantes em espanha",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/700530/sobe-para-14-o-n%C3%BAmero-de-mortos-do-naufr%C3%A1gio-de-embarca%C3%A7%C3%A3o-com-migrantes-em-espanha",
+      "source": "Jornal de Angola",
+      "_key": "c86153f87d069769"
+    },
+    {
+      "title": "Mundo29/11/2026Eisenkot aceita convite de Netanyahu para Governo de unidade",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/700529/eisenkot-aceita-convite-de-netanyahu-para-governo-de-unidade",
+      "source": "Jornal de Angola",
+      "_key": "53bd8a7d0eadc054"
+    },
+    {
+      "title": "Mundo28/11/2026União Africana lança grupo de trabalho para transição no Sudão do Sul",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/700510/uni%C3%A3o-africana-lan%C3%A7a-grupo-de-trabalho-para-transi%C3%A7%C3%A3o-no-sud%C3%A3o-do-sul",
+      "source": "Jornal de Angola",
+      "_key": "2bb12079cbb24363"
+    },
+    {
+      "title": "Mundo28/11/2026Novo Governo são-tomense aposta na diplomacia proactiva",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/700506/novo-governo-s%C3%A3o-tomense-aposta-na-diplomacia-proactiva",
+      "source": "Jornal de Angola",
+      "_key": "755f4fbfd96b02ad"
+    },
+    {
+      "title": "Mundo28/11/2026Redução da burocracia para melhorar ambiente e negócios",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/700505/redu%C3%A7%C3%A3o-da-burocracia-para-melhorar-ambiente-e-neg%C3%B3cios",
+      "source": "Jornal de Angola",
+      "_key": "0a838bc80a8525b4"
+    },
+    {
+      "title": "Katutura une angolanos e namibianosEntre memórias de exclusão urbana e histórias de resiliência, o bairro de Katutura consolida-se como território de acolhimento para muitos angolanos na Namíbia. A sua realidade espelha os desafios urbanos herdados do passado, a par de laços diplomáticos e comunitários cada vez mais fortes entre Angola e a Namíbia",
+      "url": "https://www.jornaldeangola.ao/noticias/8/reportagem/700542/katutura-une-angolanos-e-namibianos",
+      "source": "Jornal de Angola",
+      "_key": "214db0d1f518bf68"
+    },
+    {
+      "title": "Última hora Imersão clínica reforça preparação de 572 enfermeiros em áreas prioritárias da saúde",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/700494/imers%C3%A3o-cl%C3%ADnica-refor%C3%A7a-prepara%C3%A7%C3%A3o-de-572-enfermeiros-em-%C3%A1reas-priorit%C3%A1rias-da-sa%C3%BAde",
+      "source": "Jornal de Angola",
+      "_key": "03e4a8d5f37d147b"
+    },
+    {
+      "title": "Última hora Diplomacia da Saúde deve assumir papel estratégico na política externa de Angola",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/700493/diplomacia-da-sa%C3%BAde-deve-assumir-papel-estrat%C3%A9gico-na-pol%C3%ADtica-externa-de-angola",
+      "source": "Jornal de Angola",
+      "_key": "06d629da305cdebc"
+    },
+    {
+      "title": "Última hora Quatro novas estações ferroviárias reforçam ligação ao Aeroporto Dr. António Agostinho Neto",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/700450/quatro-novas-esta%C3%A7%C3%B5es-ferrovi%C3%A1rias-refor%C3%A7am-liga%C3%A7%C3%A3o-ao-aeroporto-dr.-ant%C3%B3nio-agostinho-neto",
+      "source": "Jornal de Angola",
+      "_key": "9f2e5b8a1ee24969"
+    },
+    {
+      "title": "Bid now",
+      "url": "https://www.namecheap.com/market/unitensor.com/?utm_source=parkingpage&amp;utm_medium=referral&amp;utm_campaign=nc_market",
+      "source": "Reporter Angola",
+      "_key": "18f344b1492fb4a9"
     }
   ]
 }
