@@ -1,122 +1,560 @@
 {
   "date": "2026-12-04",
-  "total_extracted": 851,
-  "total_new": 19,
-  "total_existing": 832,
+  "total_extracted": 850,
+  "total_new": 92,
+  "total_existing": 758,
   "articles": [
     {
-      "title": "Presidente da República muda regras de funcionamento das administrações locais",
-      "url": "https://correiokianda.info/presidente-da-republica-muda-regras-de-funcionamento-das-administracoes-locais/",
+      "title": "PRA-JA perde vice-presidente para os Assuntos Políticos",
+      "url": "https://correiokianda.info/pra-ja-perde-vice-presidente-para-os-assuntos-politicos/",
       "source": "Correio Kianda",
-      "_key": "a86d01bb7f0ea147"
+      "_key": "094852ffe12bc849"
     },
     {
-      "title": "Deputados vão avaliar como Executivo gastou o dinheiro do Estado no terceiro trimestre de 2026",
-      "url": "https://correiokianda.info/deputados-vao-avaliar-como-o-governo-gastou-o-dinheiro-do-estado-no-terceiro-trimestre-de-2026/",
+      "title": "João Lourenço anuncia aumento da cobertura de água potável com novos investimentos",
+      "url": "https://correiokianda.info/joao-lourenco-anuncia-aumento-da-cobertura-de-agua-potavel-com-novos-investimentos/",
       "source": "Correio Kianda",
-      "_key": "8f7c34428224bd1f"
+      "_key": "6900ebe9cf191897"
     },
     {
-      "title": "Consulado de Angola em São Paulo: contactos, agendamento e serviços consulares",
-      "url": "https://holdonangola.com/consulado-de-angola-em-sao-paulo/",
+      "title": "Executivo quer reduzir uso de combustíveis fósseis na produção de energia em Cabinda",
+      "url": "https://correiokianda.info/executivo-quer-reduzir-uso-de-combustiveis-fosseis-na-producao-de-energia-em-cabinda/",
+      "source": "Correio Kianda",
+      "_key": "36af008ab8bd6d0b"
+    },
+    {
+      "title": "João Lourenço inaugura infra-estrutura que vai reforçar abastecimento de água em Luanda",
+      "url": "https://correiokianda.info/joao-lourenco-inaugura-infra-estrutura-que-vai-reforcar-abastecimento-de-agua-em-luanda/",
+      "source": "Correio Kianda",
+      "_key": "eb0435de36f8400f"
+    },
+    {
+      "title": "Angola quer maior participação africana nas decisões do Conselho de Segurança da ONU",
+      "url": "https://correiokianda.info/angola-quer-maior-participacao-africana-nas-decisoes-do-conselho-de-seguranca-da-onu/",
+      "source": "Correio Kianda",
+      "_key": "a3814d2a5f1aff70"
+    },
+    {
+      "title": "Refinaria Dangote quer ser a maior do mundo em dois anos",
+      "url": "https://correiokianda.info/refinaria-dangote-quer-ser-maior-mundo-dois/",
+      "source": "Correio Kianda",
+      "_key": "6909b00dc99bdafd"
+    },
+    {
+      "title": "Município do Tômbwa assinala 172 anos",
+      "url": "https://correiokianda.info/municipio-do-tombwa-assinala-172-anos/",
+      "source": "Correio Kianda",
+      "_key": "c157a8e02bb42712"
+    },
+    {
+      "title": "Influenciadores da Zuzu for Africa obrigados a abandonar vila no Panguila",
+      "url": "https://correiokianda.info/influenciadores-zuzu-for-africa-obrigados/",
+      "source": "Correio Kianda",
+      "_key": "6e644565622d9e9b"
+    },
+    {
+      "title": "Rússia ameaça retaliar Polónia caso abata misseis sobre a Ucrânia",
+      "url": "https://correiokianda.info/russia-ameaca-retaliar-polonia-caso-abata-misseis-sobre-a-ucrania/",
+      "source": "Correio Kianda",
+      "_key": "34f604d798732b9d"
+    },
+    {
+      "title": "        Politica9 horas atrás  Executivo prepara contratação de serviços para os portais e correios electrónicos do Estado O Executivo angolano prepara a contratação de serviços de licenciamento de uma plataforma digital integrada, destinada à gestão dos domínios, correios electrónicos e portais institucionais do...   ",
+      "url": "https://correiokianda.info/executivo-prepara-contratacao-de-servicos-para-os-portais-e-correios-electronicos-do-estado/",
+      "source": "Correio Kianda",
+      "_key": "40d7f6d9945223d1"
+    },
+    {
+      "title": "Produção de ananás pode crescer em três anos com consultoria da Costa Rica e do Brasil",
+      "url": "https://diariodosnegocios.com/producao-de-ananas-pode-crescer-em-tres-anos-com-consultoria-da-costa-rica-e-do-brasil/",
+      "source": "Diário dos Negócios",
+      "_key": "11f04104ff46b7b8"
+    },
+    {
+      "title": "Quilonga Grande já é realidade: Presidente inaugura sistema de água em Icolo e Bengo",
+      "url": "https://diariodosnegocios.com/quilonga-grande-ja-e-realidade-presidente-inaugura-sistema-de-agua-em-icolo-e-bengo/",
+      "source": "Diário dos Negócios",
+      "_key": "b10f0ec8c3dfe795"
+    },
+    {
+      "title": "PR inaugura sistema de água do Quilonga Grande, em Icolo e Bengo",
+      "url": "https://diariodosnegocios.com/pr-inaugura-sistema-de-agua-do-quilonga-grande-em-icolo-e-bengo/",
+      "source": "Diário dos Negócios",
+      "_key": "de26ee74276405d3"
+    },
+    {
+      "title": "Moçambique começa a tributar negócios feitos via internet",
+      "url": "https://forbesafricalusofona.com/mocambique-comeca-a-tributar-negocios-feitos-via-internet/",
+      "source": "Forbes África",
+      "_key": "b09d0e8714572dcc"
+    },
+    {
+      "title": "Lucros da banca de Macau crescem 16,9% para 946 milhões de euros",
+      "url": "https://forbesafricalusofona.com/lucros-da-banca-de-macau-crescem-169-para-946-milhoes-de-euros/",
+      "source": "Forbes África",
+      "_key": "9e13aa42ef287ad2"
+    },
+    {
+      "title": "FGC regista cerca de 25 mil projectos garantidos em 2026 e reforça apoio à produção de arroz em Angola",
+      "url": "https://forbesafricalusofona.com/fgc-regista-cerca-de-25-mil-projectos-garantidos-em-2026-e-reforca-apoio-a-producao-de-arroz-em-angola/",
+      "source": "Forbes África",
+      "_key": "284219ad04019284"
+    },
+    {
+      "title": "Bonsae prevê produzir sete mil toneladas de arroz em Angola e investir oito milhões de dólares em unidade industrial",
+      "url": "https://forbesafricalusofona.com/bonsae-preve-produzir-sete-mil-toneladas-de-arroz-em-angola-e-investir-oito-milhoes-de-dolares-em-unidade-industrial/",
+      "source": "Forbes África",
+      "_key": "b823fafb6ba958e6"
+    },
+    {
+      "title": "Angola procura atrair 8 mil milhões USD para transformar o sector do turismo",
+      "url": "https://forbesafricalusofona.com/angola-procura-atrair-8-mil-milhoes-usd-para-transformar-o-sector-do-turismo/",
+      "source": "Forbes África",
+      "_key": "941a2a4760a77f66"
+    },
+    {
+      "title": "Empresas petrolíferas e mineiras desembolsaram 509 milhões USD em projectos sociais em 2025",
+      "url": "https://forbesafricalusofona.com/empresas-petroliferas-e-mineiras-desembolsaram-509-milhoes-usd-em-projectos-sociais-em-2025/",
+      "source": "Forbes África",
+      "_key": "533fe216ef93a862"
+    },
+    {
+      "title": "Embaixada de Israel inaugura novas instalações em Luanda",
+      "url": "https://holdonangola.com/embaixada-de-israel-em-angola/",
       "source": "Hold On Angola",
-      "_key": "345f5f0338f0a9a9"
+      "_key": "17463dc1220e2b5a"
     },
     {
-      "title": "EXPANSÃO EM DIRECTO: FACTURA DA LUZ QUADRUPLICADA. Factura de Luz quadruplicada e deixa indústria em estado de alerta.",
-      "url": "https://marginal.co.ao/programas/expansao-em-directo?ep=76462",
+      "title": "6 escritórios de advogados de Direito do Trabalho em Angola",
+      "url": "https://holdonangola.com/direito-do-trabalho-em-angola/",
+      "source": "Hold On Angola",
+      "_key": "c5964d8decba4791"
+    },
+    {
+      "title": "13 bancos para empresas em Angola: serviços e…",
+      "url": "https://holdonangola.com/bancos-para-empresas-em-angola/",
+      "source": "Hold On Angola",
+      "_key": "129d3f0309fa8ca7"
+    },
+    {
+      "title": "6 instituições de estudos de opinião pública em…",
+      "url": "https://holdonangola.com/estudos-de-opiniao-publica-em-angola/",
+      "source": "Hold On Angola",
+      "_key": "7e59bc3e4e543785"
+    },
+    {
+      "title": "12 consultoras de investimento estrangeiro em Angola",
+      "url": "https://holdonangola.com/investimento-estrangeiro-em-angola/",
+      "source": "Hold On Angola",
+      "_key": "9f687e91a779f774"
+    },
+    {
+      "title": "Criar um negócio em Angola: 8 instituições de…",
+      "url": "https://holdonangola.com/criar-um-negocio-em-angola/",
+      "source": "Hold On Angola",
+      "_key": "a0fc3b742000525d"
+    },
+    {
+      "title": "9 empresas de processamento salarial em Angola (Payroll)",
+      "url": "https://holdonangola.com/processamento-salarial-em-angola/",
+      "source": "Hold On Angola",
+      "_key": "7b4d18ad420dd519"
+    },
+    {
+      "title": "Nituecheni Africano vence The Royal Book Prize 2026",
+      "url": "https://holdonangola.com/nituecheni-africano-royal-book-prize-2026/",
+      "source": "Hold On Angola",
+      "_key": "63663416bf9d4d44"
+    },
+    {
+      "title": "Uma informação só é acessível quando a pessoa…",
+      "url": "https://holdonangola.com/uma-informacao-so-e-acessivel-quando-a-pessoa-consegue-usa-la/",
+      "source": "Hold On Angola",
+      "_key": "30ec51b9c4dd8de9"
+    },
+    {
+      "title": "Destaque João Lourenço: Quilonga Grande é o início da solução definitiva do abastecimento de água A construção do Sistema de Abastecimento de Água do Quilonga Grande representa o início de um processo que deverá conduzir à resolução definitiva dos problemas de distribuição de água potável nas províncias de Luanda e Icolo e Bengo, afirmou, hoje, o Presidente da República, João Lourenço.",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/700932/jo%C3%A3o-louren%C3%A7o:-quilonga-grande-%C3%A9-o-in%C3%ADcio-da-solu%C3%A7%C3%A3o-definitiva-do-abastecimento-de-%C3%A1gua-",
+      "source": "Jornal de Angola",
+      "_key": "5e8635abeb789ee3"
+    },
+    {
+      "title": "Destaque Quilonga Grande vai produzir 518 milhões de litros de água potável por diaO Sistema de Abastecimento de Água do Quilonga Grande, na província e Icolo e Bengo, vai produzir 518 mil metros cúbicos de água potável por dia, equivalentes a 518 milhões de litros, com capacidade para beneficiar cerca de cinco milhões de habitantes.",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/700898/quilonga-grande-vai-produzir-518-milh%C3%B5es-de-litros-de-%C3%A1gua-pot%C3%A1vel-por-dia",
+      "source": "Jornal de Angola",
+      "_key": "2e0baa97e9e55760"
+    },
+    {
+      "title": "Destaque Sistema de Abastecimento de Água do Quilonga Grande inaugurado esta manhãO Chefe de Estado, João Lourenço, inaugurou, na manhã desta sexta-feira, o sistema de abastecimento de água do Quilonga Grande, no município de Bom Jesus, província de Icolo e Bengo.",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/700894/sistema-de-abastecimento-de-%C3%A1gua-do-quilonga-grande-inaugurado-esta-manh%C3%A3",
+      "source": "Jornal de Angola",
+      "_key": "5d4457fde64b7541"
+    },
+    {
+      "title": "Destaque Orçamento Geral do Estado vai à votação final global a 15 de DezembroA Proposta de Lei do Orçamento Geral do Estado (OGE) para o exercício económico de 2027 vai à votação final global no próximo dia 15 de Dezembro, anunciou, esta sexta-feira, a Assembleia Nacional.",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/700936/or%C3%A7amento-geral-do-estado-vai-%C3%A0-vota%C3%A7%C3%A3o-final-global-a-15-de-dezembro",
+      "source": "Jornal de Angola",
+      "_key": "11456ed405004f0a"
+    },
+    {
+      "title": "João Lourenço assegura que não há localidades com apagões de energia eléctrica no paísO Chefe de Estado, João Lourenço, assegurou, esta sexta-feira, na província de Icolo e Bengo, que nenhuma localidade do país regista, actualmente, apagões de energia eléctrica, em resultado dos investimentos realizados pelo Executivo no sector nos últimos anos, exceptuando situações provocadas por actos de vandalismo.",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/700934/jo%C3%A3o-louren%C3%A7o-assegura-que-n%C3%A3o-h%C3%A1-localidades-com-apag%C3%B5es-de-energia-el%C3%A9ctrica-no-pa%C3%ADs",
+      "source": "Jornal de Angola",
+      "_key": "999f0d7b1b3f46b0"
+    },
+    {
+      "title": "Regiões Polícia Nacional apreende 1.050 litros de gasolina em Malanje ",
+      "url": "https://www.jornaldeangola.ao/noticias/2/regi%C3%B5es/700940/pol%C3%ADcia-nacional-apreende-1.050-litros-de-gasolina-em-malanje",
+      "source": "Jornal de Angola",
+      "_key": "a4e423d683b63342"
+    },
+    {
+      "title": "Economia TAAG mantém abertura ao diálogo com sindicatos ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/700937/taag-mant%C3%A9m-abertura-ao-di%C3%A1logo-com-sindicatos",
+      "source": "Jornal de Angola",
+      "_key": "e299bf9eb2a84a3e"
+    },
+    {
+      "title": "Economia Diamantino Azevedo defende celeridade nos projectos estruturantes do sector extractivo ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/700939/diamantino-azevedo-defende-celeridade-nos-projectos-estruturantes-do-sector-extractivo",
+      "source": "Jornal de Angola",
+      "_key": "7108f06425d061f8"
+    },
+    {
+      "title": "Mundo Trump concede 63 indultos incluindo condenados por tráfico de droga ",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/700935/trump-concede-63-indultos-incluindo-condenados-por-tr%C3%A1fico-de-droga",
+      "source": "Jornal de Angola",
+      "_key": "efcdf5312b933899"
+    },
+    {
+      "title": "Política Namíbia poderá beneficiar das águas do Cunene através do Canal do Cafu ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/700933/nam%C3%ADbia-poder%C3%A1-beneficiar-das-%C3%A1guas-do-cunene-atrav%C3%A9s-do-canal-do-cafu",
+      "source": "Jornal de Angola",
+      "_key": "360e9f1e23c00384"
+    },
+    {
+      "title": "Cultura Livro “Angola: 50 Anos, 50 Vozes” apresentado hoje em Lisboa ",
+      "url": "https://www.jornaldeangola.ao/noticias/5/cultura/700931/livro-%E2%80%9Cangola:-50-anos-50-vozes%E2%80%9D-apresentado-hoje-em-lisboa",
+      "source": "Jornal de Angola",
+      "_key": "de1421344aba122b"
+    },
+    {
+      "title": "Economia SONILS e NAMPORT acordam criação de base logística para o sector petrolífero ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/700923/sonils-e-namport-acordam-cria%C3%A7%C3%A3o-de-base-log%C3%ADstica-para-o-sector-petrol%C3%ADfero",
+      "source": "Jornal de Angola",
+      "_key": "5c90c91f062f4f5a"
+    },
+    {
+      "title": "Sociedade MINSA avalia capacidades laboratoriais para reforçar resposta do sistema nacional de saúde ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/700919/minsa-avalia-capacidades-laboratoriais-para-refor%C3%A7ar-resposta-do-sistema-nacional-de-sa%C3%BAde",
+      "source": "Jornal de Angola",
+      "_key": "9cc792bf2173448e"
+    },
+    {
+      "title": "Regiões Huambo acolhe VI Jornadas Nacionais da Pessoa com Deficiência ",
+      "url": "https://www.jornaldeangola.ao/noticias/2/regi%C3%B5es/700913/huambo-acolhe-vi-jornadas-nacionais-da-pessoa-com-defici%C3%AAncia",
+      "source": "Jornal de Angola",
+      "_key": "fbaac4a6abbfe150"
+    },
+    {
+      "title": "Regiões Mais de 200 efectivos garantem asseguramento da quadra festiva em Malanje ",
+      "url": "https://www.jornaldeangola.ao/noticias/2/regi%C3%B5es/700912/mais-de-200-efectivos-garantem-asseguramento-da-quadra-festiva-em-malanje",
+      "source": "Jornal de Angola",
+      "_key": "16ab5262d4020bc2"
+    },
+    {
+      "title": "Política Téte António chega à Índia para reforçar cooperação bilateral ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/700911/t%C3%A9te-ant%C3%B3nio-chega-%C3%A0-%C3%ADndia-para-refor%C3%A7ar-coopera%C3%A7%C3%A3o-bilateral",
+      "source": "Jornal de Angola",
+      "_key": "c6dee036362d772f"
+    },
+    {
+      "title": "Política Auzílio Jacob: Quilonga Grande “vai transformar a vida das populações” ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/700895/auz%C3%ADlio-jacob:-quilonga-grande-%E2%80%9Cvai-transformar-a-vida-das-popula%C3%A7%C3%B5es%E2%80%9D",
+      "source": "Jornal de Angola",
+      "_key": "165a510404eab081"
+    },
+    {
+      "title": "Tempo para balanços",
+      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/700904/tempo-para-balan%C3%A7os",
+      "source": "Jornal de Angola",
+      "_key": "1c6ac171fe37142d"
+    },
+    {
+      "title": "Reflexões sobre a participação/abstenção eleitoral em Angola",
+      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/700903/reflex%C3%B5es-sobre--a-participa%C3%A7%C3%A3oabsten%C3%A7%C3%A3o--eleitoral-em-angola",
+      "source": "Jornal de Angola",
+      "_key": "de35aac24f9cadb6"
+    },
+    {
+      "title": "Actualização do Código de Estrada",
+      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/700893/actualiza%C3%A7%C3%A3o--do-c%C3%B3digo-de-estrada",
+      "source": "Jornal de Angola",
+      "_key": "b4cecfe11a430dc9"
+    },
+    {
+      "title": "Sociedade Premium 04/12/2026Destacada importância da investigação científica",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/700879/destacada-import%C3%A2ncia-da-investiga%C3%A7%C3%A3o-cient%C3%ADfica",
+      "source": "Jornal de Angola",
+      "_key": "065b63599a4ddce9"
+    },
+    {
+      "title": "Sociedade Premium 04/12/2026Centro Regional melhora detecção de interferências nas comunicações",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/700877/centro-regional-melhora-detec%C3%A7%C3%A3o--de-interfer%C3%AAncias--nas-comunica%C3%A7%C3%B5es",
+      "source": "Jornal de Angola",
+      "_key": "24cc00600022c86d"
+    },
+    {
+      "title": "PR critica construção de habitações sobre conduta de...",
+      "url": "https://www.novojornal.co.ao/politica/detalhe/pr-critica-construcao-de-habitacoes-sobre-conduta-de-agua-em-luanda-76475.html",
       "source": "Novo Jornal",
-      "_key": "606896083709180c"
+      "_key": "a81ff3d03727496a"
     },
     {
-      "title": "LUANDA DOWNTOWN: NEGÓCIOS E EMPRESAS.  ",
-      "url": "https://marginal.co.ao/programas/luanda-downtown?ep=76461",
+      "title": "Eleições 2027: CNE aprova instrutivo que estabelece...",
+      "url": "https://www.novojornal.co.ao/politica/detalhe/eleicoes-2027-cne-aprova-instrutivo-que-estabelece-regras-para-a-eleicao-dos-presidentes-das-comissoes-municipais-76471.html",
       "source": "Novo Jornal",
-      "_key": "9889b8d2e6466456"
+      "_key": "e71c51b1357ea6bd"
     },
     {
-      "title": "DOMINGO NA MARGINAL: NOVEMBRO AZUL. Entretenimento e Informação.",
-      "url": "https://marginal.co.ao/programas/domingo-na-marginal?ep=76460",
+      "title": "PR inaugura esta sexta-feira o maior sistema de abastecimento...",
+      "url": "https://www.novojornal.co.ao/politica/detalhe/pr-inaugura-esta-sexta-feira-o-maior-sistema-de-abastecimento-de-agua-construido-no-pais-depois-da-independencia-nacional-76465.html",
       "source": "Novo Jornal",
-      "_key": "5c33234ca64e87ac"
+      "_key": "633b33562e7694bd"
     },
     {
-      "title": "MAKKAS NA SANZALA: OPINIÃO DESALINHADA. PROPOSTA DE LEI QUE ALTERA O CÓDIGO PENAL ANGOLANO A CAMINHO DO PARLAMENTO. ",
-      "url": "https://marginal.co.ao/programas/makkas-na-sanzala?ep=76459",
+      "title": "Caso 500 milhões morre em última instância no Tribunal...",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/caso-500-milhoes-morre-em-ultima-instancia-no-tribunal-constitucional---valter-filipe-zenu-dos-santos-bule-e-jorge-gaudens-livres-da-justica-76473.html",
       "source": "Novo Jornal",
-      "_key": "a8cd1524031cfe80"
+      "_key": "308c8102bb732f8c"
     },
     {
-      "title": "IX CONGRESSO DO MPLA: Analistas divergem sobre riscos da separação entre liderança do MPLA e Presidência da República",
-      "url": "https://opais.ao/politica/ix-congresso-do-mpla-analistas-divergem-sobre-riscos-da-separacao-entre-lideranca-do-mpla-e-presidencia-da-republica/",
-      "source": "O País",
-      "_key": "18d455769568b51f"
+      "title": "Candidatos admitidos no concurso público do Ministério...",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/candidatos-admitidos-no-concurso-publico-do-ministerio-da-saude-tomam-posse-esta-sexta-feira-76474.html",
+      "source": "Novo Jornal",
+      "_key": "5cc2f447dbdfd07c"
     },
     {
-      "title": "Governo de Benguela e MINJUD ‘travam’ pretensão do Wiliete de gerir Estádio Nacional de Ombaka",
-      "url": "https://opais.ao/desporto/governo-de-benguela-e-minjud-travam-pretensao-do-wiliete-de-gerir-estadio-nacional-de-ombaka/",
-      "source": "O País",
-      "_key": "7732c3d64373a69b"
+      "title": "Caso efectivo da DIIP: Sentença será lida na próxima...",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/caso-efectivo-da-diip-sentenca-sera-lida-na-proxima-semana-e-mp-pede-pena-maxima-para-o-policia-que-matou-jovem-no-morro-bento-76472.html",
+      "source": "Novo Jornal",
+      "_key": "2b4908d2c2b58d80"
     },
     {
-      "title": "Trocar importados por produtos nacionais reduz custos da Ceia de Natal e impulsiona produção local",
-      "url": "https://opais.ao/economia/trocar-importados-por-produtos-nacionais-reduz-custos-da-ceia-de-natal-e-impulsiona-producao-local/",
-      "source": "O País",
-      "_key": "0e79f516387488d4"
+      "title": "Cartoon da semana: A galinha e os patos",
+      "url": "https://www.novojornal.co.ao/opiniao/cartoon/detalhe/cartoon-da-semana-a-galinha-e-os-patos-76470.html",
+      "source": "Novo Jornal",
+      "_key": "89a3cb4f30d72f8d"
     },
     {
-      "title": "Fome e falta de medicamentos agravam drama de pacientes com VIH/SIDA",
-      "url": "https://opais.ao/ultima_hora/fome-e-falta-de-medicamentos-agravam-drama-de-pacientes-com-vih-sida/",
-      "source": "O País",
-      "_key": "e6fa6fbce47dfed4"
+      "title": "A estabilidade macroeconómica começa na confiança dos...",
+      "url": "https://www.novojornal.co.ao/opiniao/detalhe/a-estabilidade-macroeconomica-comeca-na-confianca-dos-agentes-economicos-dos-ensinamentos-dos-laureados-com-o-premio-nobel-de-economia-de-2026-a-realidade-angolana-76448.html",
+      "source": "Novo Jornal",
+      "_key": "e308c63bdf483c9e"
     },
     {
-      "title": "MPLA expulsa Valdir Cónego e aprova lista de candidatos ao Comité Central",
-      "url": "https://opais.ao/politica/mpla-expulsa-valdir-conego-e-aprova-lista-de-candidatos-ao-comite-central/",
-      "source": "O País",
-      "_key": "a506423cf436136b"
+      "title": "Semba é nossa bandeira",
+      "url": "https://www.novojornal.co.ao/opiniao/editorial/detalhe/semba-e-nossa-bandeira-76449.html",
+      "source": "Novo Jornal",
+      "_key": "a1f0b102a32f3648"
     },
     {
-      "title": "SÉRGIO DUNDÃO: “A expectativa de todo o angolano quanto ao 9.º Congresso Ordinário do MPLA é saber quem será o candidato”",
-      "url": "https://opais.ao/ultima_hora/sergio-dundao-a-expectativa-de-todo-o-angolano-quanto-ao-9-o-congresso-ordinario-do-mpla-e-saber-quem-sera-o-candidato/",
-      "source": "O País",
-      "_key": "b4fff5968719f264"
+      "title": "Pilotos da TAAG avançam para greve de um mês a partir de 15 de Dezembro",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/pilotos-da-taag-avancam-para-greve-de-um-mes-a-partir-de-15-de-dezembro-76467.html",
+      "source": "Novo Jornal",
+      "_key": "769523ce42262870"
     },
     {
-      "title": "É de hoje… O quase fim do enigma no MPLA",
-      "url": "https://opais.ao/opiniao/e-de-hoje-o-quase-fim-do-enigma-no-mpla/",
-      "source": "O País",
-      "_key": "71f1eabe959060d4"
+      "title": "ELAS EM FOCO: POLÍTICA E SOCIEDADE. DÍVIDA À CHINA OBRIGA GOVERNO ANGOLANO A ENTREGAR MAIS PETRÓLEO.",
+      "url": "https://marginal.co.ao/programas/elas-em-foco?ep=76463",
+      "source": "Novo Jornal",
+      "_key": "2e72b9aba90dc922"
     },
     {
-      "title": "Editorial: Transformação digital",
-      "url": "https://opais.ao/editorial/editorial-transformacao-digital-2/",
-      "source": "O País",
-      "_key": "b97b129cdced660a"
+      "title": "/ Semanário Novo Jornal",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/primeira-infancia-ganha-mais-de-700-milhoes-de-usd-no-oge-e-passa-a-ter-maior-relevancia-orcamental-76469.html",
+      "source": "Novo Jornal",
+      "_key": "197736b556d05720"
     },
     {
-      "title": "Moxico acolhe 4.ª edição da Taça 10 de Dezembro em Taekwondo",
-      "url": "https://opais.ao/desporto/moxico-acolhe-4-a-edicao-da-taca-10-de-dezembro-em-taekwondo/",
-      "source": "O País",
-      "_key": "26b2716bdd359ac1"
+      "title": "PN desmantela 16 focos de contrabando e apreende mais de 67 mil litros de combustível",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/pn-desmantela-16-focos-de-contrabando-e-apreende-mais-de-67-mil-litros-de-combustivel-76468.html",
+      "source": "Novo Jornal",
+      "_key": "86b180a204f18e1b"
     },
     {
-      "title": "Angola busca qualificação inédita para a final do CAN diante do Senegal",
-      "url": "https://opais.ao/desporto/angola-busca-qualificacao-inedita-para-a-final-do-can-diante-do-senegal/",
-      "source": "O País",
-      "_key": "3165277bc738e129"
+      "title": "\"Man Genas\" conhece terceira sentença esta sexta-feira no Tribunal \"Dona Ana Joaquina\"",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/man-genas-conhece-terceira-sentenca-esta-sexta-feira-no-tribunal-dona-ana-joaquina-76466.html",
+      "source": "Novo Jornal",
+      "_key": "fdad4049177b4ba6"
     },
     {
-      "title": "Ernesto Boma financia com 4 milhões de kwanzas projectos de educação infantil",
-      "url": "https://opais.ao/ultima_hora/ernesto-boma-financia-com-4-milhoes-de-kwanzas-projectos-de-educacao-infantil/",
-      "source": "O País",
-      "_key": "e81a1694e1053fe8"
+      "title": "Mulheres \"dominam\" futuro Comité Central do MPLA, com 50,08% – Lista dos excluídos ainda não é conhecida oficialmente",
+      "url": "https://www.novojornal.co.ao/politica/detalhe/mulheres-dominam-futuro-comite-central-do-mpla-com-5008-lista-dos-excluidos-ainda-nao-e-conhecida-oficialmente-76464.html",
+      "source": "Novo Jornal",
+      "_key": "e743a308976b683b"
     },
     {
-      "title": "Conselho de Ministros da AUSC Região 5 reúne-se hoje na véspera dos Jogos da Juventude",
-      "url": "https://opais.ao/desporto/conselho-de-ministros-da-ausc-regiao-5-reune-se-hoje-na-vespera-dos-jogos-da-juventude/",
+      "title": "SIC detém homem de 54 anos por roubo de viatura no Bengo",
+      "url": "https://opais.ao/ultima_hora/sic-detem-homem-de-54-anos-por-roubo-de-viatura-no-bengo/",
       "source": "O País",
-      "_key": "be862fe3423b310e"
+      "_key": "ee588e2b56d878ee"
+    },
+    {
+      "title": "DIIP detém seis suspeitos e apreende motorizadas, botijas de gás e telemóveis no Moxico",
+      "url": "https://opais.ao/ultima_hora/diip-detem-seis-suspeitos-e-apreende-motorizadas-botijas-de-gas-e-telemoveis-no-moxico/",
+      "source": "O País",
+      "_key": "e57eebd322321bde"
+    },
+    {
+      "title": "Operação “Stop Pambala” detém dez cidadãos e apreende mais de 67 mil litros de combustível em Cabinda",
+      "url": "https://opais.ao/ultima_hora/operacao-stop-pambala-detem-dez-cidadaos-e-apreende-mais-de-67-mil-litros-de-combustivel-em-cabinda/",
+      "source": "O País",
+      "_key": "671f04bc9f54347e"
+    },
+    {
+      "title": "PRA-JA anuncia morte do vice-presidente Xavier Jaime Manuel",
+      "url": "https://opais.ao/politica/pra-ja-anuncia-morte-do-vice-presidente-xavier-jaime-manuel/",
+      "source": "O País",
+      "_key": "a4073c14880ab222"
+    },
+    {
+      "title": "Quilonga Grande e Bita vão mais do que duplicar produção de água em Luanda",
+      "url": "https://opais.ao/ultima_hora/quilonga-grande-e-bita-vao-mais-do-que-duplicar-producao-de-agua-em-luanda/",
+      "source": "O País",
+      "_key": "939afc3b55580533"
+    },
+    {
+      "title": "Luanda acolhe 19.ª edição do SILÓ dedicada à oração por Angola",
+      "url": "https://opais.ao/ultima_hora/luanda-acolhe-19-a-edicao-do-silo-dedicada-a-oracao-por-angola/",
+      "source": "O País",
+      "_key": "e2f939fabe8e3a3b"
+    },
+    {
+      "title": "OGE 2027 vai à votação final global no dia 15 deste mês",
+      "url": "https://opais.ao/politica/oge-2027-vai-a-votacao-final-global-no-dia-15-deste-mes/",
+      "source": "O País",
+      "_key": "8685a6b23b10718a"
+    },
+    {
+      "title": "Banco Sol inaugura centro de atendimento dedicado às PME",
+      "url": "https://opais.ao/economia/banco-sol-inaugura-centro-de-atendimento-dedicado-as-pme/",
+      "source": "O País",
+      "_key": "0316ca5c208c928e"
+    },
+    {
+      "title": "Jornalistas de órgãos privados na Huíla recebem formação sobre saúde mental",
+      "url": "https://opais.ao/sociedade/jornalistas-de-orgaos-privados-na-huila-recebem-formacao-sobre-saude-mental/",
+      "source": "O País",
+      "_key": "97fcf65f9d4b1e98"
+    },
+    {
+      "title": "Governo quer acelerar ligações domiciliárias e reduzir perdas no sistema de distribuição de água",
+      "url": "https://opais.ao/sociedade/governo-quer-acelerar-ligacoes-domiciliarias-e-reduzir-perdas-no-sistema-de-distribuicao-de-agua/",
+      "source": "O País",
+      "_key": "f1654550aed924df"
+    },
+    {
+      "title": "Filipe Mukenga distinguido com Medalha Thomé de Souza no Brasil",
+      "url": "https://opais.ao/cultura/filipe-mukenga-distinguido-com-medalha-thome-de-souza-no-brasil/",
+      "source": "O País",
+      "_key": "f39895965717d309"
+    },
+    {
+      "title": "Israel inaugura nova sede da Embaixada em Luanda",
+      "url": "https://opais.ao/politica/israel-inaugura-nova-sede-da-embaixada-em-luanda/",
+      "source": "O País",
+      "_key": "91716d5628655009"
+    },
+    {
+      "title": "Paula Simons estreia-se na literatura infantil com “Ilunda à Procura do Super poder”",
+      "url": "https://opais.ao/cultura/paula-simons-estreia-se-na-literatura-infantil-com-ilunda-a-procura-do-super-poder/",
+      "source": "O País",
+      "_key": "f01c1c623cf6ff32"
+    },
+    {
+      "title": "Angola tem 57 espécies de borboletas ameaçadas pela perda de habitats",
+      "url": "https://opais.ao/sociedade/angola-tem-57-especies-de-borboletas-ameacadas-pela-perda-de-habitats/",
+      "source": "O País",
+      "_key": "31e83e0db4ec160f"
+    },
+    {
+      "title": "Arlete Borges assume responsabilidades na liderança do Parlamento Pan-Africano",
+      "url": "https://opais.ao/politica/arlete-borges-assume-responsabilidades-na-lideranca-do-parlamento-pan-africano/",
+      "source": "O País",
+      "_key": "ba053451bf2bc8fc"
+    },
+    {
+      "title": "Falta de financiamento ameaça meta de Angola de concluir desminagem até 2030",
+      "url": "https://opais.ao/politica/falta-de-financiamento-ameaca-meta-de-angola-de-concluir-desminagem-ate-2030/",
+      "source": "O País",
+      "_key": "c233068ba39a8e60"
+    },
+    {
+      "title": "Quilonga Grande entra em funcionamento e vai abastecer cinco milhões de habitantes",
+      "url": "https://opais.ao/ultima_hora/quilonga-grande-entra-em-funcionamento-e-vai-abastecer-cinco-milhoes-de-habitantes/",
+      "source": "O País",
+      "_key": "252bf72bbd0dcfa3"
+    },
+    {
+      "title": "TS marca para 10 de Dezembro leitura do acórdão do magistrado acusado de violência doméstica",
+      "url": "https://opais.ao/ultima_hora/ts-marca-para-10-de-dezembro-leitura-do-acordao-do-magistrado-acusado-de-violencia-domestica/",
+      "source": "O País",
+      "_key": "cc27c6a5759f51d4"
+    },
+    {
+      "title": "UNESCO defende inclusão comunitária e geração de rendimentos na valorização do Semba",
+      "url": "https://opais.ao/cultura/unesco-defende-inclusao-comunitaria-e-geracao-de-rendimentos-na-valorizacao-do-semba/",
+      "source": "O País",
+      "_key": "12e5fc1d03203b61"
+    },
+    {
+      "title": "CSMJ prevê gastar 530 milhões de kwanzas na aquisição de...",
+      "url": "https://valoreconomico.co.ao/artigo/csmj-preve-gastar-530-milhoes-de-kwanzas-na-aquisicao-de-nove-viaturas",
+      "source": "Valor Económico",
+      "_key": "cb4741539f6483bb"
+    },
+    {
+      "title": "Kilonga Grande duplica capacidade de produção, apesar do desafio das...",
+      "url": "https://valoreconomico.co.ao/artigo/kilonga-grande-duplica-capacidade-de-producao-apesar-do-desafio-das-ligacoes-domiciliares",
+      "source": "Valor Económico",
+      "_key": "8cd0f4450c8455f1"
+    },
+    {
+      "title": "MPLA nega ausência de campanha de João Lourenço e anuncia...",
+      "url": "https://valoreconomico.co.ao/artigo/mpla-nega-ausencia-de-campanha-de-joao-lourenco-e-anuncia-acto-na-vila-70",
+      "source": "Valor Económico",
+      "_key": "d0deb280726a8433"
+    },
+    {
+      "title": "Governo e Ibersol procuram soluções para travar crise de abastecimento...",
+      "url": "https://valoreconomico.co.ao/artigo/governo-e-ibersol-procuram-solucoes-para-travar-crise-de-abastecimento-no-kfc",
+      "source": "Valor Económico",
+      "_key": "d75ca4997bfd9fde"
+    },
+    {
+      "title": "Inflação ultrapassa meta no Quénia e no Uganda, enquanto bancos...",
+      "url": "https://valoreconomico.co.ao/artigo/inflacao-ultrapassa-meta-no-quenia-e-no-uganda-enquanto-bancos-centrais-ajustam-taxas-de-juro",
+      "source": "Valor Económico",
+      "_key": "1b3897a3aa054b7a"
+    },
+    {
+      "title": "Aumento dos stocks nos EUA pressiona petróleo e coloca Brent...",
+      "url": "https://valoreconomico.co.ao/artigo/aumento-dos-stocks-nos-eua-pressiona-petroleo-e-coloca-brent-em-queda-semanal-de-5",
+      "source": "Valor Económico",
+      "_key": "3cb79729f1f222be"
+    },
+    {
+      "title": "Rússia amplia instalações militares junto à fronteira com a Finlândia...",
+      "url": "https://valoreconomico.co.ao/artigo/russia-amplia-instalacoes-militares-junto-a-fronteira-com-a-finlandia-e-reforca-presenca-no-flanco-da-nato",
+      "source": "Valor Económico",
+      "_key": "452ea79dd6269b20"
+    },
+    {
+      "title": "Justiça britânica dá luz verde a novos pedidos da Unitel contra Isabel...",
+      "url": "https://valoreconomico.co.ao/artigo/justica-britanica-da-luz-verde-a-novos-pedidos-da-unitel-contra-isabel-dos-santos",
+      "source": "Valor Económico",
+      "_key": "b38da726d4fbbb11"
     }
   ]
 }
