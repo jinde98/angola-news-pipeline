@@ -1,424 +1,592 @@
 {
-  "date": "2026-12-08",
-  "total_new": 81,
-  "total_filtered": 52,
+  "date": "2026-12-09",
+  "total_new": 175,
+  "total_filtered": 73,
   "scored_by": "gemini-flash",
   "articles": [
     {
-      "title": "Interligação Soyo-Cabinda: Presidente autoriza 853,5 milhões de dólares para cabos submarinos de alta tensão",
-      "url": "https://diariodosnegocios.com/interligacao-soyo-cabinda-presidente-autoriza-8535-milhoes-de-dolares-para-cabos-submarinos-de-alta-tensao/",
-      "source": "Diário dos Negócios",
-      "_key": "aacf4fd9a9b65c3a",
+      "title": "Executivo alarga oportunidades de investimento no sector petrolífero",
+      "url": "https://correiokianda.info/executivo-alarga-oportunidades-de-investimento-no-sector-petrolifero/",
+      "source": "Correio Kianda",
+      "_key": "878f9fa4994fe916",
       "score": 9,
-      "title_cn": "索约至卡宾达输电：总统批准8.535亿美元用于海底高压电缆"
+      "title_cn": "行政当局扩大石油行业投资机会"
     },
     {
-      "title": "Petróleo: Brent cai para 89,52 dólares, mas mantém...",
-      "url": "https://www.novojornal.co.ao/economia/detalhe/petroleo-brent-cai-para-8952-dolares-mas-mantem-folga-face-ao-oge-76507.html",
-      "source": "Novo Jornal",
-      "_key": "c40e2f9e29e922af",
+      "title": "Ataques a petroleiros reacendem riscos sobre a oferta, mas crude mantém estabilidade",
+      "url": "https://expansao.co.ao/economia/detalhe/ataques-a-petroleiros-reacendem-riscos-sobre-a-oferta-mas-crude-mantem-estabilidade-76537.html",
+      "source": "Expansão",
+      "_key": "5f5458f9f652d5c3",
       "score": 9,
-      "title_cn": "石油：布伦特原油跌至89.52美元，但仍维持..."
+      "title_cn": "油轮遇袭重燃供应风险，但原油价格保持稳定"
     },
     {
-      "title": "Certificado de Habitabilidade deixa de ser obrigatório para as empresas",
-      "url": "https://expansao.co.ao/angola/detalhe/certificado-de-habitabilidade-deixa-de-ser-obrigatorio-para-as-empresas-76520.html",
-      "source": "Expansão",
-      "_key": "784ab257b9103559",
-      "score": 8,
-      "title_cn": "企业不再强制要求提供适居证书"
-    },
-    {
-      "title": "Governo e Banco Mundial preparam novo projecto de 1.700 milhões USD",
-      "url": "",
-      "source": "Expansão",
-      "_key": "t_78aa8684e4a53a",
-      "score": 8,
-      "title_cn": "政府与世界银行筹备17亿美元新项目"
-    },
-    {
-      "title": "A inflação desceu. E a do seu negócio também?",
-      "url": "",
-      "source": "Expansão",
-      "_key": "t_9dfa6c486b1b55",
-      "score": 8,
-      "title_cn": "通胀下降了，你的生意呢？"
-    },
-    {
-      "title": "Fazenda Planeta Verde projecta produzir sete mil toneladas de arroz por ano em Angola",
-      "url": "https://forbesafricalusofona.com/azenda-planeta-verde-projecta-produzir-sete-mil-toneladas-de-arroz-por-ano-em-angola/",
-      "source": "Forbes África",
-      "_key": "937bc927d45dbeac",
-      "score": 8,
-      "title_cn": "绿星农场计划每年在安哥拉生产七千吨大米"
-    },
-    {
-      "title": "ARCCLA e Invest International assinam acordo para desenvolver plataforma logística em Angola",
-      "url": "https://forbesafricalusofona.com/arccla-e-invest-international-assinam-acordo-para-desenvolver-plataforma-logistica-em-angola/",
-      "source": "Forbes África",
-      "_key": "0dd148bc95834589",
-      "score": 8,
-      "title_cn": "ARCCLA与Invest International签署在安哥拉开发物流平台协议"
-    },
-    {
-      "title": "OGE 2027 segue para votação final a 15 de Dezembro...",
-      "url": "https://www.novojornal.co.ao/politica/detalhe/oge-2027-segue-para-votacao-final-a-15-de-dezembro-apos-aprovacao-na-especialidade-com-43-recomendacoes-76513.html",
-      "source": "Novo Jornal",
-      "_key": "946bbf6b1ce99e95",
-      "score": 8,
-      "title_cn": "2027年国家预算法案将于12月15日进入最终表决..."
-    },
-    {
-      "title": "Efectivo da DIIP que matou a tiro o jovem Fernando...",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/efectivo-da-diip-que-matou-a-tiro-o-jovem-fernando-castelo-no-morro-bento-condenado-a-24-anos-de-prisao-76523.html",
-      "source": "Novo Jornal",
-      "_key": "edcc44f19219c68c",
-      "score": 8,
-      "title_cn": "枪杀青年费尔南多（Fernando）的DIIP警员..."
-    },
-    {
-      "title": "Luanda: Homem encontrado morto com sinais de violência num tanque de água em Viana",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/luanda-homem-encontrado-morto-com-sinais-de-violencia-num-tanque-de-agua-em-viana-76510.html",
-      "source": "Novo Jornal",
-      "_key": "de8b9acfe2a6b7de",
-      "score": 8,
-      "title_cn": "罗安达：维亚纳一水池中发现一具带有暴力痕迹的男子尸体"
-    },
-    {
-      "title": "OGE2027: Executivo recua e baixa taxas máximas do Imposto sobre Veículos Motorizados",
-      "url": "https://www.novojornal.co.ao/politica/detalhe/oge2027-executivo-recua-e-baixa-taxas-maximas-do-imposto-sobre-veiculos-motorizados-76509.html",
-      "source": "Novo Jornal",
-      "_key": "7dbedd3ba9301169",
-      "score": 8,
-      "title_cn": "2027年国家预算：行政部门退让并下调机动车税最高税率"
-    },
-    {
-      "title": "Ex-agente do DIIP condenado a 24 anos por homicídio no Morro Bento",
-      "url": "https://opais.ao/ultima_hora/ex-agente-do-diip-condenado-a-24-anos-por-homicidio-no-morro-bento/",
-      "source": "O País",
-      "_key": "807572a846997adc",
-      "score": 8,
-      "title_cn": "前DIIP特工因莫罗本托（Morro Bento）谋杀案被判24年监禁"
-    },
-    {
-      "title": "Angola e Omã assinam memorando para projecto energético de 500 MW",
-      "url": "https://opais.ao/politica/angola-e-oma-assinam-memorando-para-projecto-energetico-de-500-mw/",
-      "source": "O País",
-      "_key": "630b8c4f4a5ea401",
-      "score": 8,
-      "title_cn": "安哥拉与阿曼签署500兆瓦能源项目备忘录"
-    },
-    {
-      "title": "Executivo revê proposta do IVM para veículos ligeiros e pesados",
-      "url": "https://opais.ao/economia/executivo-reve-proposta-do-ivm-para-veiculos-ligeiros-e-pesados/",
-      "source": "O País",
-      "_key": "f0e1a4b252e22941",
-      "score": 8,
-      "title_cn": "行政部门修改轻型和重型车辆IVM提案"
-    },
-    {
-      "title": "Antigo jogador da selecção de futebol encontrado morto em tanque de água em Viana",
-      "url": "https://opais.ao/desporto/antigo-jogador-da-seleccao-de-futebol-encontrado-morto-em-tanque-de-agua-em-viana/",
-      "source": "O País",
-      "_key": "9deb812e4e8d434e",
-      "score": 8,
-      "title_cn": "前国家足球队队员被发现死于维亚纳水池中"
-    },
-    {
-      "title": "BDA financia cerca de 17 mil milhões de kwanzas para produção de arroz em Malanje",
-      "url": "https://opais.ao/economia/bda-financia-cerca-de-17-mil-milhoes-de-kwanzas-para-producao-de-arroz-em-malanje/",
-      "source": "O País",
-      "_key": "094c39365de32f00",
-      "score": 8,
-      "title_cn": "马拉热省水稻生产获BDA约170亿宽扎融资"
-    },
-    {
-      "title": "Inflação abranda para 8,05%, mas alimentação continua a pesar",
-      "url": "https://valoreconomico.co.ao/artigo/inflacao-abranda-para-8-05-mas-alimentacao-continua-a-pesar",
+      "title": "Fabricante indiana entra no mercado angolano com triciclos de carga...",
+      "url": "https://valoreconomico.co.ao/artigo/fabricante-indiana-entra-no-mercado-angolano-com-triciclos-de-carga-de-2-2-milhoes-kz",
       "source": "Valor Económico",
-      "_key": "762a5a704f6207e8",
-      "score": 8,
-      "title_cn": "通胀放缓至8.05%，但食品价格依然沉重"
+      "_key": "535ee3c218624da3",
+      "score": 9,
+      "title_cn": "印度制造商携货运三轮车进入安哥拉市场..."
     },
     {
-      "title": "Redes chinesas recorrem à Europa para contrabandear chips avançados da...",
-      "url": "https://valoreconomico.co.ao/artigo/redes-chinesas-recorrem-a-europa-para-contrabandear-chips-avancados-da-nvidia-para-a-china",
+      "title": "Governo recua e volta a negociar construção da Refinaria do...",
+      "url": "https://valoreconomico.co.ao/artigo/governo-recua-e-volta-a-negociar-construcao-da-refinaria-do-soyo-com-norte-americanos-mas-chineses-adiantam-se-com-outro-projecto",
       "source": "Valor Económico",
-      "_key": "773f42c8a5561cd0",
-      "score": 8,
-      "title_cn": "中国网络利用欧洲走私先进芯片..."
+      "_key": "a0e8c268b4e56c15",
+      "score": 9,
+      "title_cn": "政府态度回撤，重新谈判建设...炼油厂"
     },
     {
-      "title": "PR autoriza mais de 10,6 mil milhões de kwanzas para água e energia em quatro hospitais militares",
-      "url": "https://diariodosnegocios.com/pr-autoriza-mais-de-106-mil-milhoes-de-kwanzas-para-agua-e-energia-em-quatro-hospitais-militares/",
+      "title": "Peso do dólar na economia do país recua 23 pontos...",
+      "url": "https://valoreconomico.co.ao/artigo/peso-do-dolar-na-economia-do-pais-recua-23-pontos-percentuais-apesar-de-depositos-em-moeda-estrangeira-aumentarem-11",
+      "source": "Valor Económico",
+      "_key": "dcf56103f9d20313",
+      "score": 9,
+      "title_cn": "美元在国家经济中的比重下降23个点..."
+    },
+    {
+      "title": "Inflação volta a desacelerar e fica abaixo dos 9% em Angola",
+      "url": "https://correiokianda.info/inflacao-volta-a-desacelerar-e-fica-abaixo-dos-9-em-angola/",
+      "source": "Correio Kianda",
+      "_key": "1a8290f2942c9043",
+      "score": 8,
+      "title_cn": "安哥拉通胀再次放缓，降至9%以下"
+    },
+    {
+      "title": "Tribunal aplica 24 anos de prisão a polícia que matou jovem a tiro",
+      "url": "https://correiokianda.info/tribunal-aplica-24-anos-de-prisao-a-policia-que-matou-jovem-a-tiro/",
+      "source": "Correio Kianda",
+      "_key": "172d24cc0553b58f",
+      "score": 8,
+      "title_cn": "法院判处枪杀青年警察24年监禁"
+    },
+    {
+      "title": "Irão anuncia incêndios em quatro petroleiros no estreito de Ormuz",
+      "url": "https://correiokianda.info/irao-anuncia-incendios-em-quatro-petroleiros-no-estreito-de-ormuz/",
+      "source": "Correio Kianda",
+      "_key": "435a0b1d9329978d",
+      "score": 8,
+      "title_cn": "伊朗宣布霍尔木兹海峡四艘油轮起火"
+    },
+    {
+      "title": "Falhas na plataforma da AGT e custos de adaptação travam facturação electrónica",
+      "url": "https://diariodosnegocios.com/falhas-na-plataforma-da-agt-e-custos-de-adaptacao-travam-facturacao-electronica/",
       "source": "Diário dos Negócios",
-      "_key": "fee7eeec163b5003",
-      "score": 7,
-      "title_cn": "总统批准超106亿宽扎用于四所军事医院的水电供应"
+      "_key": "f8888cacad13cebc",
+      "score": 8,
+      "title_cn": "AGT平台故障与适配成本阻碍电子发票普及"
     },
     {
-      "title": "Inflação homóloga mantém trajectória descendente e cai para 8,05% em Novembro",
-      "url": "https://expansao.co.ao/economia/detalhe/inflacao-homologa-mantem-trajectoria-descendente-e-cai-para-805-em-novembro-76524.html",
-      "source": "Expansão",
-      "_key": "ee440b17f8611b16",
-      "score": 7,
-      "title_cn": "11月同比通胀延续下降趋势，降至8.05%"
+      "title": "Inflação volta a desacelerar fixando-se nos 8,05% em novembro",
+      "url": "https://jornaloguardiao.com/2026/12/09/inflacao-em-angola-volta-a-desacelerar-fixando-se-nos-805-em-novembro/",
+      "source": "Jornal O Guardião",
+      "_key": "96861f26706a137b",
+      "score": 8,
+      "title_cn": "11月通货膨胀再次放缓，降至8.05%"
     },
     {
-      "title": "Angola confirma 26 novos casos de Mpox nas últimas...",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/angola-confirma-26-novos-casos-de-mpox-nas-ultimas-24-horas-oito-dos-quais-em-luanda-76529.html",
+      "title": " Inflação volta a desacelerar fixando-se nos 8,05% em novembro ",
+      "url": "",
+      "source": "Jornal O Guardião",
+      "_key": "t_e63011f6540ee8",
+      "score": 8,
+      "title_cn": "11月通货膨胀再次放缓，降至8.05%"
+    },
+    {
+      "title": "Economia Indianos desafiados a produzir localmente ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701244/indianos-desafiados-a-produzir-localmente",
+      "source": "Jornal de Angola",
+      "_key": "ef5cfbd31bd6a17f",
+      "score": 8,
+      "title_cn": "印度经济学家被敦促进行本土生产"
+    },
+    {
+      "title": "Inflação desacelera para 8,05 por centoA taxa de inflação homóloga do mês de Novembro fixou-se nos 8,05 por cento, mantendo a trajectória de desaceleração consecutiva que se regista há 28 meses no Índice de Preços no Consumidor Nacional (IPCN).",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701211/infla%C3%A7%C3%A3o-desacelera-para-805-por-cento",
+      "source": "Jornal de Angola",
+      "_key": "bc57a71b9a10fb7f",
+      "score": 8,
+      "title_cn": "通胀放缓至8.05%：11月同比通胀率定为8.05%，延续了28个月的连续下降趋势"
+    },
+    {
+      "title": "Economia / Há 1 dia Angola pode ser um país exportador de referência ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701169/angola-pode--ser-um-pa%C3%ADs-exportador--de-refer%C3%AAncia",
+      "source": "Jornal de Angola",
+      "_key": "cd81e27a42edec27",
+      "score": 8,
+      "title_cn": "经济 / 1天前 安哥拉可成为基准出口国"
+    },
+    {
+      "title": "Economia / Há 1 dia Reservas Internacionais encorajam investidores ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701165/reservas-internacionais-encorajam-investidores",
+      "source": "Jornal de Angola",
+      "_key": "4f221aeeb3ac3010",
+      "score": 8,
+      "title_cn": "经济 / 1天前 国际储备令投资者备受鼓舞"
+    },
+    {
+      "title": "O VALOR DO KUMBU: PETRÓLEO EM ALTA. Que desafios coloca a avaliação pós-financiamento do FMI à economia.",
+      "url": "https://marginal.co.ao/programas/o-valor-do-kumbu?ep=76553",
       "source": "Novo Jornal",
-      "_key": "18f41b66e26c8dd1",
-      "score": 7,
-      "title_cn": "安哥拉确认近期新增26例Mpox病例..."
+      "_key": "f0f6b60d562386d1",
+      "score": 8,
+      "title_cn": "宽扎的价值：石油上涨。IMF后融资评估对经济带来哪些挑战。"
     },
     {
-      "title": "Cabinda: SIC desmantela fábrica de produção de armas...",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/cabinda-sic-desmantela-fabrica-de-producao-de-armas-artesanais-e-detem-proprietario-76525.html",
-      "source": "Novo Jornal",
-      "_key": "9717d4c8357b165c",
-      "score": 7,
-      "title_cn": "卡宾达：SIC捣毁武器制造工厂..."
-    },
-    {
-      "title": "Tribunal dita esta terça-feira a sentença do julgamento do \"caso efectivo da DIIP\"",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/tribunal-dita-esta-terca-feira-a-sentenca-do-julgamento-do-caso-efectivo-da-diip-76512.html",
-      "source": "Novo Jornal",
-      "_key": "f1a7641b3cf12d50",
-      "score": 7,
-      "title_cn": "法院将于本周二对“DIIP警员案”作出判决"
-    },
-    {
-      "title": "Desmantelada oficina clandestina de fabrico de armas artesanais em Cabinda",
-      "url": "https://opais.ao/ultima_hora/desmantelada-oficina-clandestina-de-fabrico-de-armas-artesanais-em-cabinda/",
+      "title": "DIIP detém primeiro suspeito de assalto que vitimou fazendeiro na Huíla",
+      "url": "https://opais.ao/ultima_hora/diip-detem-primeiro-suspeito-de-assalto-que-vitimou-fazendeiro-na-huila/",
       "source": "O País",
-      "_key": "ee72b7238313365b",
-      "score": 7,
-      "title_cn": "卡宾达捣毁一处制造土制武器的地下作坊"
+      "_key": "d9c94c57fa87dc67",
+      "score": 8,
+      "title_cn": "DIIP逮捕威拉省农场主遇害案的首名嫌疑人"
     },
     {
-      "title": "FGC aproxima-se dos 25 mil projectos assegurados em 2026",
-      "url": "https://opais.ao/economia/fgc-aproxima-se-dos-25-mil-projectos-assegurados-em-2026/",
-      "source": "O País",
-      "_key": "b1db7a9543c2cd57",
-      "score": 7,
-      "title_cn": "FGC在2026年保障的项目数量接近2.5万个"
-    },
-    {
-      "title": "Oficiais de Justiça iniciam greve nacional de 15 dias por incumprimento de acordos",
-      "url": "https://opais.ao/politica/oficiais-de-justica-iniciam-greve-nacional-de-15-dias-por-incumprimento-de-acordos/",
-      "source": "O País",
-      "_key": "2c679e6bbf496226",
-      "score": 7,
-      "title_cn": "因协议未履行的司法官员开始15天全国罢工"
-    },
-    {
-      "title": "Economistas alertam para fragilidades na projecção de crescimento de Angola",
-      "url": "https://valoreconomico.co.ao/artigo/economistas-alertam-para-fragilidades-na-projeccao-de-crescimento-de-angola",
+      "title": "Empresários queixam-se de falhas de internet, custos de adaptação e...",
+      "url": "https://valoreconomico.co.ao/artigo/empresarios-queixam-se-de-falhas-de-internet-custos-de-adaptacao-e-limitacoes-do-sistema-de-facturacao-electronica",
       "source": "Valor Económico",
-      "_key": "3c0baddda35a04a4",
-      "score": 7,
-      "title_cn": "经济学家警告安哥拉经济增长预测存在脆弱性"
+      "_key": "f4d6ea8322b952ff",
+      "score": 8,
+      "title_cn": "企业家抱怨网络故障、适配成本以及..."
     },
     {
-      "title": "APASIL alerta para desvio de pescado e exige maior fiscalização portuária",
-      "url": "https://valoreconomico.co.ao/artigo/apasil-alerta-para-desvio-de-pescado-e-exige-maior-fiscalizacao-portuaria",
+      "title": "Fretes agropecuários sobem até 150% com falhas no abastecimento de...",
+      "url": "https://valoreconomico.co.ao/artigo/fretes-agropecuarios-sobem-ate-150-com-falhas-no-abastecimento-de-combustiveis-e-degradacao-das-estradas",
       "source": "Valor Económico",
-      "_key": "ec665cfc5a9bd779",
+      "_key": "402c1fa78be10c64",
+      "score": 8,
+      "title_cn": "由于供应中断，农产品运费暴涨高达150%..."
+    },
+    {
+      "title": "Volume do investimento estrangeiro no sector não petrolífero encolhe 60,08%",
+      "url": "https://valoreconomico.co.ao/artigo/volume-do-investimento-estrangeiro-no-sector-nao-petrolifero-encolhe-60-08",
+      "source": "Valor Económico",
+      "_key": "d1adcdaad702395c",
+      "score": 8,
+      "title_cn": "非石油领域外国投资额大幅缩水60.08%"
+    },
+    {
+      "title": "Pagar lá fora com o cartão que usamos cá",
+      "url": "https://correiokianda.info/pagar-la-fora-com-o-cartao-que-usamos-ca/",
+      "source": "Correio Kianda",
+      "_key": "513bdc2005c9fb81",
       "score": 7,
-      "title_cn": "APASIL警告存在渔获挪用并要求加强港口监督"
+      "title_cn": "用我们在本地使用的卡在境外付款"
     },
     {
-      "title": "Unidade de Informação Financeira \"esconde\" quanto dinheiro bloqueou em 2025",
-      "url": "https://expansao.co.ao/angola/detalhe/unidade-de-informacao-financeira-esconde-quanto-dinheiro-bloqueou-em-2025-76517.html",
-      "source": "Expansão",
-      "_key": "eb7a6234bc69ab04",
-      "score": 6,
-      "title_cn": "金融情报单元“隐瞒”其在2025年冻结的资金数额"
+      "title": "Angola perde mais de 900 milhões de dólares por ano com fortunas escondidas em offshores",
+      "url": "https://diariodosnegocios.com/angola-perde-mais-de-900-milhoes-de-dolares-por-ano-com-fortunas-escondidas-em-offshores/",
+      "source": "Diário dos Negócios",
+      "_key": "5e7d07d56fe01aee",
+      "score": 7,
+      "title_cn": "安哥拉每年因离岸隐匿资产损失超9亿美元"
     },
     {
-      "title": "\"A nova estrutura remuneratória procurará trazer um processo mais transparente e equitativo\"",
-      "url": "https://expansao.co.ao/grande-entrevista/detalhe/a-nova-estrutura-remuneratoria-procurara-trazer-um-processo-mais-transparente-e-equitativo-76519.html",
-      "source": "Expansão",
-      "_key": "5cb7dbec3c98baf5",
-      "score": 6,
-      "title_cn": "“新的薪酬结构将力求带来更透明、更公平的流程”"
+      "title": "Despacho presidencial libera 21,7 mil milhões para obras em três avenidas de Luanda",
+      "url": "https://diariodosnegocios.com/despacho-presidencial-libera-217-mil-milhoes-para-obras-em-tres-avenidas-de-luanda/",
+      "source": "Diário dos Negócios",
+      "_key": "45a2b690d097c016",
+      "score": 7,
+      "title_cn": "总统令释放217亿资金用于罗安达三条大道的施工"
     },
     {
-      "title": "\"Temos a ambição de aumentar o capital para 55 mil milhões de kwanzas em quatro anos\"Carlos Duarte, PCA da Mulemba Re, revela que a primeira resseguradora angolana pretende mais do que triplicar o seu capital social nos próximos quatro anos. Confirma o interesse de investidores institucionais nacionais e de resseguradoras africanas em entrar na estrutura accionista da companhia, que arrancou com um capital de 15 mil milhões Kz.",
-      "url": "https://expansao.co.ao/multimedia/detalhe/temos-a-ambicao-de-aumentar-o-capital-para-55-mil-milhoes-de-kwanzas-em-quatro-anos-76526.html",
-      "source": "Expansão",
-      "_key": "5fb0dacf3ba2a336",
-      "score": 6,
-      "title_cn": "Carlos Duarte， PCA da Mulemba Re透露，安哥拉第一家保险公司计划在未来四年将股本增加两倍以上，他说：“我们担心未来四年将增加5.5亿宽萨的资本。它证实了国内机构投资者和非"
+      "title": "Cooperativa angolana WEA quer chegar às 500 associadas e construir carteira de crédito de 1000 milhões de kwanzas",
+      "url": "https://forbesafricalusofona.com/cooperativa-angolana-wea-quer-chegar-as-500-associadas-e-construir-carteira-de-credito-de-1000-milhoes-de-kwanzas/",
+      "source": "Forbes África",
+      "_key": "a2e685cbc1362d2e",
+      "score": 7,
+      "title_cn": "安哥拉WEA合作社力争达到500名会员并建立10亿宽扎信贷组合"
     },
     {
-      "title": "PGR, Tribunal Supremo e UIF reforçam cooperação no combate à escravatura moderna",
-      "url": "https://holdonangola.com/pgr-tribunal-supremo-e-uif-reforcam-cooperacao-no-combate-a-escravatura-moderna/",
-      "source": "Hold On Angola",
-      "_key": "89bc5c5879201e3b",
-      "score": 6,
-      "title_cn": "总检察院、最高法院和金融情报单元加强合作打击现代奴隶制"
+      "title": "Economia FMI traz a Luanda “Thomson Reuters” ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701243/fmi-traz-a-luanda-%E2%80%9Cthomson-reuters%E2%80%9D",
+      "source": "Jornal de Angola",
+      "_key": "c0b4f834b260362c",
+      "score": 7,
+      "title_cn": "经济：国际货币基金组织将“汤森路透”引入罗安达"
     },
     {
-      "title": "INAC: Professor acusado de abusar sexualmente de aluna da creche, no Namibe",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/inac-professor-acusado-de-abusar-sexualmente-de-aluna-da-creche-no-namibe-76511.html",
+      "title": "Economia Turismo mostra projectos ao Omã Investment Bank ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701239/turismo-mostra-projectos-ao-om%C3%A3-investment-bank",
+      "source": "Jornal de Angola",
+      "_key": "c49aadbadfbb2850",
+      "score": 7,
+      "title_cn": "经济：旅游业向阿曼投资银行展示项目"
+    },
+    {
+      "title": "Angola e o combate aos diamantes de conflito",
+      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/701245/angola-e-o-combate--aos-diamantes-de-conflito",
+      "source": "Jornal de Angola",
+      "_key": "730327ed6ee7baee",
+      "score": 7,
+      "title_cn": "安哥拉与打击冲突钻石"
+    },
+    {
+      "title": "Economia / Há 1 dia Indústria automóvel: Crescimento depende de áreas estratégicas ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701167/ind%C3%BAstria-autom%C3%B3vel:--crescimento-depende-de-%C3%A1reas-estrat%C3%A9gicas",
+      "source": "Jornal de Angola",
+      "_key": "69ab7c1c369a874e",
+      "score": 7,
+      "title_cn": "经济 / 1天前 汽车工业：增长取决于战略领域"
+    },
+    {
+      "title": "A refinaria de ouro de Angola precisa de uma estratégia...",
+      "url": "https://www.novojornal.co.ao/opiniao/detalhe/a-refinaria-de-ouro-de-angola-precisa-de-uma-estrategia-industrial-nao-de-uma-volta-de-consagracao-76532.html",
       "source": "Novo Jornal",
-      "_key": "777d7a7c4a93f3bb",
-      "score": 6,
-      "title_cn": "INAC：纳米贝省一教师被指控猥亵托儿所女学生"
+      "_key": "49e1c03b0e0d038d",
+      "score": 7,
+      "title_cn": "安哥拉黄金精炼厂需要一项战略..."
     },
     {
-      "title": "Mais de 100 mortos por acidentes rodoviários registados no Bié",
-      "url": "https://opais.ao/ultima_hora/mais-de-100-mortos-por-acidentes-rodoviarios-registados-no-bie/",
+      "title": "BODIVA regista queda de 40,66% no número de negócios realizados",
+      "url": "https://opais.ao/economia/bodiva-regista-queda-de-4066-no-numero-de-negocios-realizados/",
       "source": "O País",
-      "_key": "0b93acc74ec49575",
-      "score": 6,
-      "title_cn": "比亚省记录的道路交通事故死亡人数超100人"
+      "_key": "4f85947a2e1471e4",
+      "score": 7,
+      "title_cn": "BODIVA交易量下跌40.66%"
     },
     {
-      "title": "Tribunal Supremo e PGR reforçam coordenação no combate à escravatura moderna e ao branqueamento de capitais",
-      "url": "https://opais.ao/politica/tribunal-supremo-e-pgr-reforcam-coordenacao-no-combate-a-escravatura-moderna-e-ao-branqueamento-de-capitais/",
+      "title": "Lunda-Sul ganha fábrica de lapidação de diamantes",
+      "url": "https://opais.ao/economia/lunda-sul-ganha-fabrica-de-lapidacao-de-diamantes/",
       "source": "O País",
-      "_key": "b2650d2107406696",
-      "score": 6,
-      "title_cn": "最高法院与总检察院加强协调打击现代奴隶制和洗钱活动"
+      "_key": "588cb34701a3481f",
+      "score": 7,
+      "title_cn": "南隆达省新增一家钻石切割厂"
     },
     {
-      "title": "Comandante-geral encerra curso de gestão de multidões em Benguela",
-      "url": "https://opais.ao/ultima_hora/comandante-geral-encerra-curso-de-gestao-de-multidoes-em-benguela/",
+      "title": "Malanje terá fábrica de descasque de arroz com capacidade para 45 mil toneladas",
+      "url": "https://opais.ao/economia/malanje-tera-fabrica-de-descasque-de-arroz-com-capacidade-para-45-mil-toneladas/",
       "source": "O País",
-      "_key": "feaa6c22b2da79f4",
-      "score": 6,
-      "title_cn": "总司令在本格拉闭幕人群管理课程"
+      "_key": "3593e24544369a96",
+      "score": 7,
+      "title_cn": "马兰热将拥有年产能4.5万吨的大米脱壳厂"
     },
     {
-      "title": "Angola e Maurícia assinam dois acordos para reforçar cooperação bilateral",
-      "url": "https://opais.ao/politica/angola-e-mauricia-assinam-dois-acordos-para-reforcar-cooperacao-bilateral/",
+      "title": "Comando Provincial da Lunda-Norte esclarece morte de civis durante operação no Lucapa",
+      "url": "https://opais.ao/sociedade/comando-provincial-da-lunda-norte-esclarece-morte-de-civis-durante-operacao-no-lucapa/",
       "source": "O País",
-      "_key": "853a9668b6f72407",
-      "score": 6,
-      "title_cn": "安哥拉与毛里求斯签署两项协议以深化双边合作"
+      "_key": "5ce06892518a41a9",
+      "score": 7,
+      "title_cn": "北隆达省省指挥部澄清卢卡帕行动中平民死亡事件"
     },
     {
-      "title": "Fortunas escondidas em offshores lesam Estado em mais de 900...",
-      "url": "https://valoreconomico.co.ao/artigo/fortunas-escondidas-em-offshores-lesam-estado-em-mais-de-900-milhoes-de-dolares-por-ano",
+      "title": "Cidadão detido com 116 pedras de crack na Lunda-Norte",
+      "url": "https://opais.ao/ultima_hora/cidadao-detido-com-116-pedras-de-crack-na-lunda-norte/",
+      "source": "O País",
+      "_key": "4b7ac517f55e02b8",
+      "score": 7,
+      "title_cn": "一公民在北隆达省携带116块快克可卡因被捕"
+    },
+    {
+      "title": "Tentativa de furto de cabos eléctricos leva à detenção de menor no Cazenga",
+      "url": "https://opais.ao/ultima_hora/tentativa-de-furto-de-cabos-electricos-leva-a-detencao-de-menor-no-cazenga/",
+      "source": "O País",
+      "_key": "ddb7cbb54f70dd7e",
+      "score": 7,
+      "title_cn": "卡曾加未成年人因企图盗窃电缆被捕"
+    },
+    {
+      "title": "Ex-agente da DIIP condenado a 24 anos de prisão e à multa de 10 milhões de kwanz",
+      "url": "https://opais.ao/ultima_hora/ex-agente-da-diip-condenado-a-24-anos-de-prisao-e-a-multa-de-10-milhoes-de-kwanz/",
+      "source": "O País",
+      "_key": "6348ba4649f6d66a",
+      "score": 7,
+      "title_cn": "前DIIP特工被判处24年监禁并处罚金1000万宽扎"
+    },
+    {
+      "title": "IGAE reforça combate à corrupção e promoção da transparência no...",
+      "url": "https://valoreconomico.co.ao/artigo/igae-reforca-combate-a-corrupcao-e-promocao-da-transparencia-no-sector-publico",
       "source": "Valor Económico",
-      "_key": "18fff198251594e6",
-      "score": 6,
-      "title_cn": "离岸避税港隐藏财富致国家损失逾9亿..."
+      "_key": "26f611f01d6e6c36",
+      "score": 7,
+      "title_cn": "IGAE加强反腐败并促进...透明度"
     },
     {
-      "title": "Angola não precisa de inventar a Inteligência Artificial mas precisa de saber pô-la a render",
+      "title": "Bancos portugueses encaixam 66 milhões de euros das sucursais em...",
+      "url": "https://valoreconomico.co.ao/artigo/bancos-portugueses-encaixam-66-milhoes-de-euros-das-sucursais-em-angola-no-iii-trimestre",
+      "source": "Valor Económico",
+      "_key": "53c761d5aa953d0d",
+      "score": 7,
+      "title_cn": "葡萄牙银行从...分行获得66欧元利润"
+    },
+    {
+      "title": "Autoridade Reguladora aponta entraves à concorrência nos sectores...",
+      "url": "https://valoreconomico.co.ao/artigo/autoridade-reguladora-aponta-entraves-a-concorrencia-nos-sectores-alimentar-e-mineiro-e-nas-pescas",
+      "source": "Valor Económico",
+      "_key": "f99e586b80bafde1",
+      "score": 7,
+      "title_cn": "监管机构指出...领域的竞争障碍"
+    },
+    {
+      "title": "Custos de certificação, rastreabilidade e insumos condicionam valorização de...",
+      "url": "https://valoreconomico.co.ao/artigo/custos-de-certificacao-rastreabilidade-e-insumos-condicionam-valorizacao-de-produtos-nos-mercados-internacionais",
+      "source": "Valor Económico",
+      "_key": "56c26c46acd27cab",
+      "score": 7,
+      "title_cn": "认证、可追溯性和投入成本制约了...的价值实现"
+    },
+    {
+      "title": "“Este ano, poderemos produzir menos 40%, face a 2026. Isto é muito preocupante, pois vai significar...",
+      "url": "https://valoreconomico.co.ao/artigo/este-ano-poderemos-produzir-menos-40-face-a-2026-isto-e-muito-preocupante-pois-vai-significar-desemprego-e-menos-impostos",
+      "source": "Valor Económico",
+      "_key": "ad219654fdec9ee7",
+      "score": 7,
+      "title_cn": "“今年我们的产量可能比2026年减少40%。这非常令人担忧，因为这意味着……”"
+    },
+    {
+      "title": "Especialista defende maior fiscalização para travar venda irregular de terrenos em Angola",
+      "url": "https://correiokianda.info/especialista-defende-maior-fiscalizacao-para-travar-venda-irregular-de-terrenos-em-angola/",
+      "source": "Correio Kianda",
+      "_key": "ee48d7fbf8f61bee",
+      "score": 6,
+      "title_cn": "专家主张加大监督力度以遏制安哥拉土地违规买卖"
+    },
+    {
+      "title": "Mercado segurador continua com presença \"tímida\" no mercado de capitais",
+      "url": "https://expansao.co.ao/empresas/detalhe/mercado-segurador-continua-com-presenca-timida-no-mercado-de-capitais-76534.html",
+      "source": "Expansão",
+      "_key": "82c1103833659667",
+      "score": 6,
+      "title_cn": "保险市场在资本市场中依然表现“羞涩”"
+    },
+    {
+      "title": "\"Temos a ambição de aumentar o capital para 55 mil milhões de kwanzas em quatro anos\"",
       "url": "",
       "source": "Expansão",
-      "_key": "t_0eb97d06550c00",
-      "score": 5,
-      "title_cn": "安哥拉不需要发明人工智能，但需要懂得如何使其产生效益"
+      "_key": "t_03d11ab609e83f",
+      "score": 6,
+      "title_cn": "“我们雄心勃勃，计划在四年内将资本增加到550亿宽扎”"
     },
     {
-      "title": "Pneu furado da TAAGEsta semana descobrimos mais uma das particularidades de organizar eventos em Angola. Para além da logística habitual, é preciso saber se os aviões têm os pneus em condições. O orador que deveria abrir o Fórum do Expansão não conseguiu chegar a Luanda porque o avião da TAAG que o deveria trazer do Lubango teve um furo num pneu e não havia forma de resolver o problema em tempo útil e a viagem passou para o dia seguinte. Uma companhia aérea que atravessa oceanos e compra aviões ",
-      "url": "https://expansao.co.ao/multimedia/detalhe/pneu-furado-da-taag-76528.html",
+      "title": "Pequenos investidores, grandes riscos | Proteger a confiança no mercado de capitais angolano",
+      "url": "https://expansao.co.ao/analise/detalhe/pequenos-investidores-grandes-riscos-proteger-a-confianca-no-mercado-de-capitais-angolano-76563.html",
       "source": "Expansão",
-      "_key": "8a2623a1fc7171af",
-      "score": 5,
-      "title_cn": "Pneu furado da TAAGE本周，我们发现了在安哥拉组织活动的更多特色。除了通常的物流，有必要知道"
+      "_key": "2fb500e6bfd289dc",
+      "score": 6,
+      "title_cn": "小投资者，大风险 | 维护对安哥拉资本市场的信心"
     },
     {
-      "title": "Soberania e desenvolvimento económico",
-      "url": "https://forbesafricalusofona.com/soberania-e-desenvolvimento-economico/",
+      "title": "Fraudes bancárias em Angola: o inimigo não é a tecnologia, é o processo",
+      "url": "https://forbesafricalusofona.com/fraudes-bancarias-em-angola-o-inimigo-nao-e-a-tecnologia-e-o-processo/",
       "source": "Forbes África",
-      "_key": "51aa011fc0906980",
-      "score": 5,
-      "title_cn": "主权与经济发展"
+      "_key": "bf9cb5a68ba6205b",
+      "score": 6,
+      "title_cn": "安哥拉银行欺诈：敌人不是技术，而是流程"
     },
     {
-      "title": "Quem ensina IA ao mercado angolano?",
-      "url": "https://forbesafricalusofona.com/quem-ensina-ia-ao-mercado-angolano/",
+      "title": "Investimentos agrícolas em Malanje impulsionam estratégia de segurança alimentar de Angola",
+      "url": "https://forbesafricalusofona.com/investimentos-agricolas-em-malanje-impulsionam-estrategia-de-seguranca-alimentar-de-angola/",
       "source": "Forbes África",
-      "_key": "1a36ade68c8643da",
-      "score": 5,
-      "title_cn": "谁在向安哥拉市场教授人工智能？"
+      "_key": "e7d6c7c33b8bfb8f",
+      "score": 6,
+      "title_cn": "马兰热的农业投资助力安哥拉粮食安全战略"
     },
     {
-      "title": "Angola e FNUAP avaliam resultados do 9.º Programa de País e definem prioridades até 2028",
-      "url": "https://forbesafricalusofona.com/angola-e-fnuap-avaliam-resultados-do-9-o-programa-de-pais-e-definem-prioridades-ate-2028/",
+      "title": "Economia / Há 1 dia Lunda-Sul espera colher acima de 670 mil toneladas de produtos diversos ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701171/lunda-sul-espera-colher-acima-de-670-mil-toneladas-de-produtos-diversos",
+      "source": "Jornal de Angola",
+      "_key": "d0f98aec75420444",
+      "score": 6,
+      "title_cn": "经济 / 1天前 南隆达省预计收获各类产品超过67万吨"
+    },
+    {
+      "title": "Economia / Há 1 dia Projectado reforço da produção para garantir segurança alimentar ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701170/projectado-refor%C3%A7o-da-produ%C3%A7%C3%A3o-para-garantir-seguran%C3%A7a-alimentar",
+      "source": "Jornal de Angola",
+      "_key": "162a6f35f5ba6154",
+      "score": 6,
+      "title_cn": "经济 / 1天前 计划加强生产以确保粮食安全"
+    },
+    {
+      "title": "Economia / Há 1 dia Negócios de peixe rendem 10 milhões ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701168/neg%C3%B3cios-de-peixe-rendem-10-milh%C3%B5es",
+      "source": "Jornal de Angola",
+      "_key": "e75ab71025fdbe4d",
+      "score": 6,
+      "title_cn": "经济 / 1天前 渔业交易收益达1000万"
+    },
+    {
+      "title": "Economia / Há 1 dia BPC e Banco Sol lideram lista dos menos atractivos ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701166/bpc-e-banco-sol-lideram-lista-dos-menos-atractivos",
+      "source": "Jornal de Angola",
+      "_key": "bcce6fada3c72dd1",
+      "score": 6,
+      "title_cn": "经济 / 1天前 BPC与索尔银行位列最具吸引力榜单倒数"
+    },
+    {
+      "title": "Mundo08/12/2026Brasil aguarda reinclusão na lista de exportadores",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/701179/brasil-aguarda-reinclus%C3%A3o--na-lista-de-exportadores",
+      "source": "Jornal de Angola",
+      "_key": "25c532abadf38db5",
+      "score": 6,
+      "title_cn": "全球 2026-12-08 巴西等待重新列入出口商名单"
+    },
+    {
+      "title": "Sociedade07/12/2026Polícia Nacional regista cinco mortes por acidentes de viação no fim-de-semana",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701127/pol%C3%ADcia-nacional-regista-cinco-mortes-por-acidentes-de-via%C3%A7%C3%A3o-no-fim-de-semana",
+      "source": "Jornal de Angola",
+      "_key": "76e272757d9a4823",
+      "score": 6,
+      "title_cn": "社会 2026-12-07 国家警察周末记录到五起交通事故死亡人数"
+    },
+    {
+      "title": "Número 1 da Polícia orienta comandantes municipais...",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/numero-1-da-policia-orienta-comandantes-municipais-a-apostar-no-planeamento-preventivo-para-garantir-eleicoes-seguras-em-2027-76552.html",
+      "source": "Novo Jornal",
+      "_key": "84f5e00d91753cd9",
+      "score": 6,
+      "title_cn": "警察一号人物指导市镇指挥官..."
+    },
+    {
+      "title": "Lunda-Norte: Tumulto por garimpo de diamantes provoca...",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/lunda-norte-tumulto-por-garimpo-de-diamantes-provoca-duas-mortes-e-dois-feridos--tres-efectivos-da-pn-e-das-faa-detidos-76546.html",
+      "source": "Novo Jornal",
+      "_key": "f368924de71085de",
+      "score": 6,
+      "title_cn": "北隆达省：钻石非法开采引发骚乱导致..."
+    },
+    {
+      "title": "Presidência autoriza mais de 41 mil milhões kz para reabilitação de estradas em Luanda",
+      "url": "https://www.novojornal.co.ao/politica/detalhe/presidencia-autoriza-mais-de-41-mil-milhoes-kz-para-reabilitacao-de-estradas-em-luanda-76544.html",
+      "source": "Novo Jornal",
+      "_key": "70592f864b212d22",
+      "score": 6,
+      "title_cn": "总统府批准逾410亿宽扎用于罗安达道路修复"
+    },
+    {
+      "title": "Executado antigo gestor público suspeito de subornos e branqueamento de capitais na China",
+      "url": "https://opais.ao/mundo/executado-antigo-gestor-publico-suspeito-de-subornos-e-branqueamento-de-capitais-na-china/",
+      "source": "O País",
+      "_key": "4382a8c893098a21",
+      "score": 6,
+      "title_cn": "在华涉嫌受贿和洗钱的前公共管理者被处决"
+    },
+    {
+      "title": "Banco Sol recebe licença para exercer actividade de mediação de seguros",
+      "url": "https://opais.ao/ultima_hora/banco-sol-recebe-licenca-para-exercer-actividade-de-mediacao-de-seguros/",
+      "source": "O País",
+      "_key": "e9878421df183498",
+      "score": 6,
+      "title_cn": "索尔银行获得保险中介业务牌照"
+    },
+    {
+      "title": "Mário Oliveira defende continuidade da transformação digital em Angola",
+      "url": "https://opais.ao/ultima_hora/mario-oliveira-defende-continuidade-da-transformacao-digital-em-angola/",
+      "source": "O País",
+      "_key": "3667b3c854a9759f",
+      "score": 6,
+      "title_cn": "马里奥·奥利维拉（Mário Oliveira）主张安哥拉数字转型持续推进"
+    },
+    {
+      "title": "MPLA defende diversificação da economia para melhorar rendimento das famílias",
+      "url": "https://opais.ao/politica/mpla-defende-diversificacao-da-economia-para-melhorar-rendimento-das-familias/",
+      "source": "O País",
+      "_key": "781dc9bfc0f46ccb",
+      "score": 6,
+      "title_cn": "安人运主张经济多元化以改善家庭收入"
+    },
+    {
+      "title": "SignalOkay identifica falhas de funcionamento das plataformas digitais em...",
+      "url": "https://valoreconomico.co.ao/artigo/signalokay-identifica-falhas-de-funcionamento-das-plataformas-digitais-em-angola",
+      "source": "Valor Económico",
+      "_key": "34b5abd516de955f",
+      "score": 6,
+      "title_cn": "SignalOkay识别出...数字平台运行故障"
+    },
+    {
+      "title": "Combate à corrupção ‘encalha’ na propaganda e juristas consideram-no \"um...",
+      "url": "https://valoreconomico.co.ao/artigo/combate-a-corrupcao-encalha-na-propaganda-e-juristas-consideram-no-um-fiasco",
+      "source": "Valor Económico",
+      "_key": "2b959309e2977ffb",
+      "score": 6,
+      "title_cn": "打击腐败“搁浅”于宣传，法学家认为其“...等同于”"
+    },
+    {
+      "title": "Falhas de coordenação entre SIC e PGR preocupam Unidade de Informação Financeira",
+      "url": "https://correiokianda.info/falhas-de-coordenacao-entre-sic-e-pgr-preocupam-unidade-de-informacao-financeira/",
+      "source": "Correio Kianda",
+      "_key": "9e73dee5ba5db778",
+      "score": 5,
+      "title_cn": "SIC与PGR之间缺乏协调令金融情报局担忧"
+    },
+    {
+      "title": "        Politica13 horas atrás  Presidente da República destaca desafios dos serviços de Inteligência perante novas ameaças à segurança nacional O Presidente da República, João Lourenço, defendeu o reforço da capacidade de antecipação, análise e resposta dos serviços de Inteligência, face à crescente complexidade das ameaças...   ",
+      "url": "https://correiokianda.info/presidente-da-republica-destaca-desafios-dos-servicos-de-inteligencia-perante-novas-ameacas-a-seguranca-nacional/",
+      "source": "Correio Kianda",
+      "_key": "198f9d70dd4a198e",
+      "score": 5,
+      "title_cn": "政治 13小时前 共和国总统强调情报部门面对国家安全新威胁的挑战。若昂·洛伦索（João Lourenço）总统主张加强..."
+    },
+    {
+      "title": "Gestão de risco: do cumprimento à decisão estratégica",
+      "url": "https://forbesafricalusofona.com/gestao-de-risco-do-cumprimento-a-decisao-estrategica/",
       "source": "Forbes África",
-      "_key": "788ef7cbb4e378b5",
+      "_key": "360fa3357b770504",
       "score": 5,
-      "title_cn": "安哥拉与联合国人口基金评估第九期国别规划成果并确定至2028年优先事项"
+      "title_cn": "风险管理：从合规到战略决策"
     },
     {
-      "title": "Mais de mil casos de hipertensão arterial registados mensalmente em Benguela",
-      "url": "https://opais.ao/ultima_hora/mais-de-mil-casos-de-hipertensao-arterial-registados-mensalmente-em-benguela/",
-      "source": "O País",
-      "_key": "8375f79ef2d971c4",
+      "title": "Sociedade Panguila ganha nova imagem com a actual requalificação ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701223/panguila-ganha-nova-imagem-com-a-actual-requalifica%C3%A7%C3%A3o-",
+      "source": "Jornal de Angola",
+      "_key": "6732f622e4866e34",
       "score": 5,
-      "title_cn": "本格拉每月记录的动高血压病例超千起"
+      "title_cn": "社会：潘基拉经近期改造焕然一新"
     },
     {
-      "title": "Mais de 900 novos agentes reforçam quadro administrativo do GPL",
-      "url": "https://opais.ao/politica/mais-de-900-novos-agentes-reforcam-quadro-administrativo-do-gpl/",
-      "source": "O País",
-      "_key": "5c117db78bb3aaa3",
+      "title": "FÓRMULA DE SUCESSO: COMO CONSTRUIR MARCAS QUE GERAM OPORTUNIDADES? Oportunidades Da Semana: Cursos & Especializações - Academia de Gestão Tecnológica e Administração (ACAGETA).",
+      "url": "https://marginal.co.ao/programas/formula-de-sucesso?ep=76559",
+      "source": "Novo Jornal",
+      "_key": "8f56b2c709542e6f",
       "score": 5,
-      "title_cn": "900多名新特工充实GPL行政队伍"
+      "title_cn": "成功方程式：如何打造创造机遇的品牌？本周机遇：课程与专业化 - 技术管理与行政学院（ACAGETA）。"
     },
     {
-      "title": "Sector da Saúde na Huíla ganha 478 novos profissionais",
-      "url": "https://opais.ao/ultima_hora/sector-da-saude-na-huila-ganha-478-novos-profissionais/",
-      "source": "O País",
-      "_key": "9469e99a9ec8f483",
+      "title": "MPLA/Congresso: Mais de 1.500 efectivos das forças de defesa e segurança em prontidão para proteger conclave",
+      "url": "https://www.novojornal.co.ao/politica/detalhe/mais-de-1500-efectivos-das-forcas-de-defesa-e-seguranca-em-prontidao-para-proteger-o-maior-conclave-do-mpla-76540.html",
+      "source": "Novo Jornal",
+      "_key": "2bd09dddb2217f06",
       "score": 5,
-      "title_cn": "宽多库邦戈省/威拉省卫生部门新增478名专业人员"
+      "title_cn": "安人运/大会：1500多名国防和安全部队人员严阵以待保护闭门会议"
     },
     {
-      "title": "Quando a comunicação interna falha, o cliente paga a factura",
-      "url": "https://opais.ao/opiniao/quando-a-comunicacao-interna-falha-o-cliente-paga-a-factura/",
+      "title": "Angola defende mais financiamento internacional para reforçar segurança hídrica",
+      "url": "https://opais.ao/economia/angola-defende-mais-financiamento-internacional-para-reforcar-seguranca-hidrica/",
       "source": "O País",
-      "_key": "35c3cfda4133d9c8",
+      "_key": "d7fc31684a0c1f63",
       "score": 5,
-      "title_cn": "当内部沟通失败时，由客户买单"
+      "title_cn": "安哥拉主张获得更多国际融资以加强水安全"
     },
     {
-      "title": "É de hoje… ‘Pirâmide invertida’ dos nossos problemas",
-      "url": "https://opais.ao/opiniao/e-de-hoje-piramide-invertida-dos-nossos-problemas/",
+      "title": "Programa Kwenda abrange 200 municípios do país",
+      "url": "https://opais.ao/sociedade/programa-kwenda-abrange-200-municipios-do-pais/",
       "source": "O País",
-      "_key": "ef0db423aead22ea",
+      "_key": "337724dcdcbc6269",
       "score": 5,
-      "title_cn": "今日之见… 我们问题的“倒金字塔”"
+      "title_cn": "宽达计划覆盖全国200个市镇"
     },
     {
-      "title": "Editorial: Papel da aviação",
-      "url": "https://opais.ao/editorial/editorial-papel-da-aviacao/",
+      "title": "Academia Pumangol lança programa de desenvolvimento de pessoas",
+      "url": "https://opais.ao/economia/academia-pumangol-lanca-programa-de-desenvolvimento-de-pessoas/",
       "source": "O País",
-      "_key": "e8dc38c4854598cf",
+      "_key": "230a54c1653442ad",
       "score": 5,
-      "title_cn": "社论：航空业的作用"
+      "title_cn": "普曼高尔学院推出人才发展计划"
     },
     {
-      "title": "MINSA prevê iniciar segundo ciclo de especialização em enfermagem em Janeiro",
-      "url": "https://opais.ao/ultima_hora/minsa-preve-iniciar-segundo-ciclo-de-especializacao-em-enfermagem-em-janeiro/",
+      "title": "MINSA e Banco Mundial avaliam processo de preparação e resposta a emergências sanitárias",
+      "url": "https://opais.ao/economia/minsa-e-banco-mundial-avaliam-processo-de-preparacao-e-resposta-a-emergencias-sanitarias/",
       "source": "O País",
-      "_key": "3da27c0127073462",
+      "_key": "dfe5f1782586afa0",
       "score": 5,
-      "title_cn": "卫生部计划于1月启动第二轮护理专业化周期"
+      "title_cn": "卫生部与世界银行评估卫生紧急情况筹备与响应程序"
     },
     {
-      "title": "Angola transforma presença na ONU em influência diplomática, considera especialista",
-      "url": "https://opais.ao/politica/angola-transforma-presenca-na-onu-em-influencia-diplomatica-considera-especialista/",
-      "source": "O País",
-      "_key": "a06c5531ffd7c4cf",
+      "title": "Valor Económico",
+      "url": "https://valoreconomico.co.ao/autor/valoreconomico",
+      "source": "Valor Económico",
+      "_key": "0ae63fe9f900f745",
       "score": 5,
-      "title_cn": "专家认为安哥拉正将联合国存在转化为外交影响力"
-    },
-    {
-      "title": "Ministério da Saúde e Ordem dos Médicos reforçam mecanismos de cooperação",
-      "url": "https://opais.ao/sociedade/ministerio-da-saude-e-ordem-dos-medicos-reforcam-mecanismos-de-cooperacao/",
-      "source": "O País",
-      "_key": "e2b3d1ff978c6210",
-      "score": 5,
-      "title_cn": "卫生部与医师协会加强合作机制"
+      "title_cn": "经济价值报"
     }
   ]
 }
