@@ -1,240 +1,360 @@
 {
-  "date": "2026-12-11",
-  "total_new": 128,
-  "total_filtered": 29,
+  "date": "2026-12-12",
+  "total_new": 120,
+  "total_filtered": 44,
   "scored_by": "gemini-flash",
   "articles": [
     {
-      "title": "ANPG apresentou um plano de 600 mil milhões USD para contrariar o declínio petrolífero",
-      "url": "https://expansao.co.ao/economia/detalhe/anpg-apresentou-um-plano-de-600-mil-milhoes-usd-para-contrariar-o-declinio-petrolifero-76588.html",
-      "source": "Expansão",
-      "_key": "4b80261049822cf7",
+      "title": "Angola beneficiará de investimento superior a USD 120 milhões para impulsionar a indústria",
+      "url": "https://correiokianda.info/angola-beneficiara-de-investimento-superior-a-usd-120-milhoes-para-impulsionar-a-industria/",
+      "source": "Correio Kianda",
+      "_key": "162628f91a7649b8",
       "score": 9,
-      "title_cn": "ANPG推出6000亿美元计划以应对石油产量下降"
+      "title_cn": "安哥拉将获超1.2亿美元投资以推动工业发展"
     },
     {
-      "title": "Custo de vida em Angola aumentou 8,05% no mês de Novembro",
-      "url": "https://forbesafricalusofona.com/custo-de-vida-em-angola-aumentou-805-no-mes-de-novembro/",
+      "title": "BNA injecta 200 milhões de dólares no mercado cambial para liquidar operações de companhias aéreas e particulares",
+      "url": "https://diariodosnegocios.com/bna-injecta-200-milhoes-de-dolares-no-mercado-cambial-para-liquidar-operacoes-de-companhias-aereas-e-particulares/",
+      "source": "Diário dos Negócios",
+      "_key": "98591254ee88b565",
+      "score": 9,
+      "title_cn": "安哥拉国家银行向外汇市场注入2亿美元，用于结算航空公司及个人业务"
+    },
+    {
+      "title": "BNA injecta 200 milhões USD no mercado para liquidar...",
+      "url": "https://www.novojornal.co.ao/economia/detalhe/bna-injecta-200-milhoes-usd-no-mercado-para-liquidar-operacoes-de-companhias-aereas-e-particulares-76602.html",
+      "source": "Novo Jornal",
+      "_key": "3a8fb890b96fd762",
+      "score": 9,
+      "title_cn": "安哥拉国家银行向市场注入2亿美元用于结算..."
+    },
+    {
+      "title": "PR autoriza mais de 60,5 mil milhões de Kwanzas para dragagem no Porto de Luanda",
+      "url": "https://www.novojornal.co.ao/politica/detalhe/pr-autoriza-mais-de-605-mil-milhoes-de-kwanzas-para-dragagem-no-porto-de-luanda-76605.html",
+      "source": "Novo Jornal",
+      "_key": "8ed79d8b94360305",
+      "score": 9,
+      "title_cn": "总统批准逾605亿宽扎用于罗安达港疏浚工程"
+    },
+    {
+      "title": "WAYNE ANGOLA investe mais de 100 milhões de dólares para estimular indústria petroquímica no país",
+      "url": "https://opais.ao/economia/wayne-angola-investe-mais-de-100-milhoes-de-dolares-para-estimular-industria-petroquimica-no-pais/",
+      "source": "O País",
+      "_key": "75c7c84e17729336",
+      "score": 9,
+      "title_cn": "WAYNE ANGOLA投资逾1亿美元以刺激国内石化工业"
+    },
+    {
+      "title": "João Lourenço autoriza contratação para dragagem do Porto de Luanda",
+      "url": "https://correiokianda.info/joao-lourenco-autoriza-contratacao-para-dragagem-do-porto-de-luanda/",
+      "source": "Correio Kianda",
+      "_key": "9b566898e177afa2",
+      "score": 8,
+      "title_cn": "若昂·洛伦索（João Lourenço）批准罗安达港疏浚承包合同"
+    },
+    {
+      "title": "Antigo jogador do Petro de Luanda encontrado morto no interior de um tanque de água em Viana",
+      "url": "https://correiokianda.info/antigo-jogador-do-petro-de-luanda-encontrado-morto-no-interior-de-um-tanque-de-agua-em-viana/",
+      "source": "Correio Kianda",
+      "_key": "8576f2dfd2913210",
+      "score": 8,
+      "title_cn": "罗安达石油前球员被发现死于维亚纳水箱内"
+    },
+    {
+      "title": "Política Orçamento Geral do Estado 2027 vai à votação final global na próxima terça-feira ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701398/or%C3%A7amento-geral-do-estado-2027-vai-%C3%A0-vota%C3%A7%C3%A3o-final-global-na-pr%C3%B3xima-ter%C3%A7a-feira",
+      "source": "Jornal de Angola",
+      "_key": "4bc3fbd82ec868f5",
+      "score": 8,
+      "title_cn": "2027年国家预算政策将于下周二进行最终全体表决"
+    },
+    {
+      "title": "Mundo China confirma viagem de Xi Jinping a Miami na próxima semana ",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/701395/china-confirma-viagem-de-xi-jinping-a-miami-na-pr%C3%B3xima-semana",
+      "source": "Jornal de Angola",
+      "_key": "f3519abecb6703a9",
+      "score": 8,
+      "title_cn": "国际：中国确认习近平将于下周访问迈阿密"
+    },
+    {
+      "title": "Mulher e três crianças morrem atropeladas na Estrada Nacional 100",
+      "url": "https://correiokianda.info/mulher-e-tres-criancas-morrem-atropeladas-na-estrada-nacional-100/",
+      "source": "Correio Kianda",
+      "_key": "d83fa79a270b38cb",
+      "score": 7,
+      "title_cn": "一女子及三名儿童在100国道被撞身亡"
+    },
+    {
+      "title": "Bancos portugueses encaixam 66 milhões de euros das operações em Angola no III trimestre",
+      "url": "https://diariodosnegocios.com/bancos-portugueses-encaixam-66-milhoes-de-euros-das-operacoes-em-angola-no-iii-trimestre/",
+      "source": "Diário dos Negócios",
+      "_key": "be371088c49a568f",
+      "score": 7,
+      "title_cn": "葡萄牙银行第三季度在安哥拉业务中斩获6600万欧元"
+    },
+    {
+      "title": "TAAG fecha acordo com tripulantes de cabine, mas impasse com pilotos mantém-se",
+      "url": "",
+      "source": "Expansão",
+      "_key": "t_557e8c02bc3b38",
+      "score": 7,
+      "title_cn": "TAAG航空与客舱乘务员达成协议，但与飞行员僵局持续"
+    },
+    {
+      "title": "TAAG fecha acordo com tripulantes de cabine, mas impasse com pilotos mantém-seSe, por um lado, a administração conseguiu avançar nas negociações com os técnicos de manutenção e os tripulantes de cabine, por outro, o diferendo com os pilotos continua por resolver. Até ao momento, não foi anunciado qualquer entendimento com o Sindicato dos Pilotos de Linha Aérea da TAAG (SPLA), que mantém um calendário de paralisações susceptível de afectar a operação da companhia durante o período de Natal e Ano ",
+      "url": "https://expansao.co.ao/empresas/detalhe/taag-fecha-acordo-com-tripulantes-de-cabine-mas-impasse-com-pilotos-mantem-se-76617.html",
+      "source": "Expansão",
+      "_key": "d762ff6ddda01ed3",
+      "score": 7,
+      "title_cn": "TAAG航空与客舱乘务员达成协议，与飞行员僵局持续"
+    },
+    {
+      "title": "Luís Teles deixa liderança executiva do Standard Bank AngolaPorFrancisco de Andrade",
+      "url": "https://forbesafricalusofona.com/luis-teles-deixa-lideranca-executiva-do-standard-bank-angola/",
       "source": "Forbes África",
-      "_key": "4ae0cb845ce435be",
-      "score": 9,
-      "title_cn": "安哥拉11月生活成本上涨8.05%"
-    },
-    {
-      "title": "Angola quer triplicar o aproveitamento comercial do gás natural produzido",
-      "url": "https://expansao.co.ao/economia/detalhe/angola-quer-triplicar-o-aproveitamento-comercial-do-gas-natural-produzido-76589.html",
-      "source": "Expansão",
-      "_key": "4eb8d57d5a7f98de",
-      "score": 8,
-      "title_cn": "安哥拉希望将天然气商业利用率提高两倍"
-    },
-    {
-      "title": "Produzir medicamentos em Angola é investir na soberania nacional",
-      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/701311/produzir-medicamentos-em-angola-%C3%A9-investir--na-soberania-nacional",
-      "source": "Jornal de Angola",
-      "_key": "934ea0ed3da501b4",
-      "score": 8,
-      "title_cn": "在安哥拉生产药品就是投资国家主权"
-    },
-    {
-      "title": "Huíla: Detido soba e um comparsa acusados do rapto...",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/huila-detido-soba-e-um-comparsa-acusados-do-rapto-e-assassinato-de-um-homem-76584.html",
-      "source": "Novo Jornal",
-      "_key": "947ec7302f0b2857",
+      "_key": "cc9f439fada98101",
       "score": 7,
-      "title_cn": "伊拉省：一名村长及同伙因涉嫌绑架被捕"
+      "title_cn": "路易斯·特莱斯（Luís Teles）卸任安哥拉标准银行执行长"
     },
     {
-      "title": "TAAG anuncia acordo com sindicato de tripulantes de cabine - Pilotos mantêm aviso de greve para 15 de Dezembro",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/taag-anuncia-acordo-com-sindicato-de-tripulantes-de-cabine---pilotos-mantem-aviso-de-greve-para-15-de-dezembro-76572.html",
-      "source": "Novo Jornal",
-      "_key": "eb1daa5267fa62a1",
-      "score": 7,
-      "title_cn": "TAAG航空与客舱乘务员工会达成协议，飞行员仍维持12月15日罢工通知"
-    },
-    {
-      "title": "Cabinda impõe videovigilância obrigatória nos postos de combustível",
-      "url": "https://correiokianda.info/cabinda-impoe-videovigilancia-obrigatoria-nos-postos-de-combustivel/",
-      "source": "Correio Kianda",
-      "_key": "9b956d8fcf3ad98e",
-      "score": 6,
-      "title_cn": "卡宾达强制加油站安装视频监控"
-    },
-    {
-      "title": "Chuvas no Huambo provocam 68 mortos e deixam milhares de desalojados",
-      "url": "https://correiokianda.info/chuvas-no-huambo-provocam-68-mortos-e-deixam-milhares-de-desalojados/",
-      "source": "Correio Kianda",
-      "_key": "b47e0c864cefa028",
-      "score": 6,
-      "title_cn": "万博省暴雨导致68人死亡、数千人流离失所"
-    },
-    {
-      "title": "Municípios voltam a fiscalizar actividades económicas",
-      "url": "https://expansao.co.ao/angola/detalhe/municipios-voltam-a-fiscalizar-actividades-economicas-76591.html",
-      "source": "Expansão",
-      "_key": "d8f6938268f4408d",
-      "score": 6,
-      "title_cn": "各市镇恢复对经济活动的监督检查"
-    },
-    {
-      "title": "IRPC de \"olho\" nos negócios digitais e prevê período de adaptação até 2 anos",
-      "url": "https://expansao.co.ao/angola/detalhe/irpc-de-olho-nos-negocios-digitais-e-preve-periodo-de-adaptacao-ate-2-anos-76590.html",
-      "source": "Expansão",
-      "_key": "338b8e5256860108",
-      "score": 6,
-      "title_cn": "IRPC“盯上”数字业务并预计长达2年的适应期"
-    },
-    {
-      "title": "Chuvas no Huambo deixam 68 mortos e 4.825 pessoas desalojadas",
-      "url": "https://holdonangola.com/chuvas-no-huambo-deixam-68-mortos-e-4-825-pessoas-desalojadas/",
-      "source": "Hold On Angola",
-      "_key": "b539142c740c7a6b",
-      "score": 6,
-      "title_cn": "万博省暴雨致68人死亡、4825人流离失所"
-    },
-    {
-      "title": "Política Polícia quer antecipar formação dos efectivos ",
-      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701303/pol%C3%ADcia-quer-antecipar-forma%C3%A7%C3%A3o-dos-efectivos",
+      "title": "Economia Procura mundial de petróleo cai e oferta recua devido às guerras ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701397/procura-mundial-de-petr%C3%B3leo-cai-e-oferta-recua-devido-%C3%A0s-guerras",
       "source": "Jornal de Angola",
-      "_key": "c4d5b062f1002d22",
-      "score": 6,
-      "title_cn": "警察部门希望提前开展警员培训"
+      "_key": "63fd4fe1b6943cde",
+      "score": 7,
+      "title_cn": "经济：受战争影响全球石油需求下降且供应回落"
     },
     {
-      "title": "Cuanza-Sul: PN apreende quase 19 toneladas de sucata e detém oito homens no prazo de um mês",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/cuanza-sul-pn-apreende-quase-19-toneladas-de-sucata-e-detem-oito-homens-no-prazo-de-um-mes-76574.html",
+      "title": "Economia TAAG recebe oitavo Airbus para reforço das operações ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701385/taag-recebe-oitavo-airbus-para-refor%C3%A7o-das-opera%C3%A7%C3%B5es",
+      "source": "Jornal de Angola",
+      "_key": "9dfdb4d3df01c717",
+      "score": 7,
+      "title_cn": "经济：TAAG航空接收第八架空客以加强运营"
+    },
+    {
+      "title": "Cazenga: Rotura da tubagem de combustível na linha...",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/cazenga-rotura-da-tubagem-de-combustivel-na-linha-refinaria---aeroporto-4-de-fevereiro-condiciona-av-dos-comandos-76621.html",
       "source": "Novo Jornal",
-      "_key": "70e0ea12524ff9cd",
-      "score": 6,
-      "title_cn": "南宽扎省：国家警察一个月内查获近19吨废旧金属并拘留8人"
+      "_key": "741ba3f6449faad8",
+      "score": 7,
+      "title_cn": "卡泽恩加：燃油管道破裂..."
     },
     {
-      "title": "Jovem detida por tentativa de introdução de liamba na cadeia do Lubango",
-      "url": "https://opais.ao/ultima_hora/jovem-detida-por-tentativa-de-introducao-de-liamba-na-cadeia-do-lubango/",
+      "title": "Acidente rodoviário causa morte de quatro membros da mesma família em Cabinda",
+      "url": "https://opais.ao/ultima_hora/acidente-rodoviario-causa-morte-de-quatro-membros-da-mesma-familia-em-cabinda/",
       "source": "O País",
-      "_key": "5140822d083e5528",
-      "score": 6,
-      "title_cn": "一名年轻女子因试图向卢班戈监狱运送大麻被捕"
+      "_key": "d1b3d2850aa91339",
+      "score": 7,
+      "title_cn": "卡宾达发生交通事故导致同一家庭四人死亡"
     },
     {
-      "title": "Ferrovia do Huambo paralisa trabalhos por atraso salarial",
-      "url": "https://opais.ao/desporto/ferrovia-do-huambo-paralisa-trabalhos-por-atraso-salarial/",
+      "title": "Contabilistas contra a entrada em vigor do IRPS em Janeiro de 2027",
+      "url": "https://opais.ao/economia/contabilistas-contra-a-entrada-em-vigor-do-irps-em-janeiro-de-2027/",
       "source": "O País",
-      "_key": "197e8d677db72987",
-      "score": 6,
-      "title_cn": "万博省铁路因工资拖欠暂停施工"
+      "_key": "c0189bccd9b3a7a5",
+      "score": 7,
+      "title_cn": "会计师反对2027年1月起实施个人所得税（IRPS）"
     },
     {
-      "title": "IGAE leva debate sobre corrupção às escolas e universidades",
-      "url": "https://correiokianda.info/igae-leva-debate-sobre-corrupcao-as-escolas-e-universidades/",
+      "title": "UNITEL leva rede 2G, 3G e 4G a localidades do Namibe e Malanje",
+      "url": "https://correiokianda.info/unitel-leva-rede-2g-3g-e-4g-a-localidades-do-namibe-e-malanje/",
       "source": "Correio Kianda",
-      "_key": "95f94a528b5913b9",
-      "score": 5,
-      "title_cn": "IGAE将反腐败辩论引入学校和大学"
+      "_key": "166bc8cffca1d3c2",
+      "score": 6,
+      "title_cn": "UNITEL为纳米贝和马兰热部分地区带来2G、3G和4G网络"
     },
     {
-      "title": "Cabazes de Natal com mais oferta nos segmentos elevados",
+      "title": "ENDE quer novos investimentos para a expansão do sistema pré-pago em todo o país",
+      "url": "https://correiokianda.info/ende-quer-novos-investimentos-para-a-expansao-do-sistema-pre-pago-em-todo-o-pais/",
+      "source": "Correio Kianda",
+      "_key": "5f1187d4a571ab81",
+      "score": 6,
+      "title_cn": "ENDE寻求新投资以在全国推广预付费系统"
+    },
+    {
+      "title": "Sustentabilidade entra nas contas das grandes empresas e ganha peso nas decisões de financiamento",
       "url": "",
       "source": "Expansão",
-      "_key": "t_4a4665bc1416ee",
-      "score": 5,
-      "title_cn": "高端市场的圣诞礼篮供应更加丰富"
+      "_key": "t_89befd308d1ce3",
+      "score": 6,
+      "title_cn": "可持续发展纳入大企业财报并在融资决策中权量加重"
     },
     {
-      "title": "Unidade de Informação Financeira \"esconde\" quanto dinheiro bloqueou em 2025",
-      "url": "",
+      "title": "Sustentabilidade entra nas contas das grandes empresas e ganha peso nas decisões de financiamentoA sustentabilidade está a deixar de ser apenas um capítulo dos relatórios institucionais para ganhar espaço nas contas, nas decisões de investimento e nas estratégias de financiamento das grandes empresas. Em todo o mundo, 83% das 100 maiores empresas de 55 geografias já divulgam informação sobre o impacto ambiental, social e de governação (ESG) das suas actividades, confirmando que o relato de suste",
+      "url": "https://expansao.co.ao/empresas/detalhe/sustentabilidade-entra-nas-contas-das-grandes-empresas-e-ganha-peso-nas-decisoes-de-financiamento-76616.html",
       "source": "Expansão",
-      "_key": "t_937800a4127c47",
-      "score": 5,
-      "title_cn": "金融情报单元“隐瞒”2025年冻结资金金额"
+      "_key": "3918d14e26426a39",
+      "score": 6,
+      "title_cn": "可持续发展纳入大企业财报并在融资决策中权重增加"
     },
     {
-      "title": "LAM entregue à Ethiopian Airlines após parcerias falhadas",
-      "url": "",
-      "source": "Expansão",
-      "_key": "t_440ca5de00eb31",
-      "score": 5,
-      "title_cn": "莫桑比克航空在多次合作失败后交由埃塞俄比亚航空托管"
+      "title": "Angola regista 184 milhões de facturas electrónicas reportadas à AGT até Novembro",
+      "url": "https://forbesafricalusofona.com/angola-regista-184-milhoes-de-facturas-electronicas-reportadas-a-agt-ate-novembro/",
+      "source": "Forbes África",
+      "_key": "6c4b96f4ade1c3b7",
+      "score": 6,
+      "title_cn": "截至11月安哥拉向AGT上报电子发票达1.84亿张"
     },
     {
-      "title": "Função actuarial e a confiança no sector segurador",
-      "url": "",
-      "source": "Expansão",
-      "_key": "t_d3821f77f01d41",
-      "score": 5,
-      "title_cn": "精算职能与保险业的信任度"
+      "title": "De 50 para 1.500 hectares: Jovem quadro da Bonsae destaca papel do BDA e FGC no crescimento da produção agrícola",
+      "url": "https://forbesafricalusofona.com/acompanhamento-do-crescimento/",
+      "source": "Forbes África",
+      "_key": "6d35549dfdbbd06b",
+      "score": 6,
+      "title_cn": "从50到1500公顷：Bonsae青年骨干凸显BDA和FGC对农业增产的作用"
     },
     {
-      "title": "Mercado segurador continua com presença \"tímida\" no mercado de capitais",
-      "url": "",
-      "source": "Expansão",
-      "_key": "t_72053e5b593a94",
-      "score": 5,
-      "title_cn": "保险市场在资本市场中继续保持“羞怯”的参与度"
+      "title": "Fundação BAI investe 4,52 mil milhões de kwanzas em projectos sociais e alcança mais de 52 mil beneficiários",
+      "url": "https://forbesafricalusofona.com/fundacao-bai-investe-452-mil-milhoes-de-kwanzas-em-projectos-sociais-e-alcanca-mais-de-52-mil-beneficiarios/",
+      "source": "Forbes África",
+      "_key": "1823b6879afa4ddf",
+      "score": 6,
+      "title_cn": "BAI基金会投资45.2亿宽扎用于社会项目并惠及逾5.2万人"
     },
     {
-      "title": "Cabazes de Natal com mais oferta nos segmentos elevadosEcoserv é a empresa com os cabazes mais caros do mercado na província de Luanda. Já a Angomart oferece o cabaz mais barato. Deskontão disponibiliza apenas cartões carregáveis, há quatro anos, uma tendência que se vem consolidando no mercado das ofertas de Natal.",
-      "url": "https://expansao.co.ao/angola/detalhe/cabazes-de-natal-com-mais-oferta-nos-segmentos-elevados-76564.html",
-      "source": "Expansão",
-      "_key": "5e146871539ac8ac",
-      "score": 5,
-      "title_cn": "高端圣诞礼篮供应增加，Ecoserv成罗安达省最贵礼篮企业，Angomart提供最便宜礼篮"
+      "title": "Sociedade ENDE assegura fornecimento de energia eléctrica durante a quadra festiva ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701399/ende-assegura-fornecimento-de-energia-el%C3%A9ctrica-durante-a-quadra-festiva",
+      "source": "Jornal de Angola",
+      "_key": "b5e48bbfff746191",
+      "score": 6,
+      "title_cn": "社会：ENDE确保节日期间的电力供应"
     },
     {
-      "title": "LAM entregue à Ethiopian Airlines após parcerias falhadasA parceria com a Ethiopian Airlines irá focar-se na estabilização financeira, modernização da frota, pontualidade e reorganização das rotas da LAM, que fechou o exercício de 2025 com um lucro superior a 82 milhões USD, revertendo um ciclo de contas no vermelho. Valor financeiro do acordo não foi revelado.",
-      "url": "https://expansao.co.ao/mundo/africa/detalhe/lam-entregue-a-ethiopian-airlines-apos-parcerias-falhadas-76597.html",
-      "source": "Expansão",
-      "_key": "739e78e7ee57f70f",
-      "score": 5,
-      "title_cn": "莫桑比克航空合作失败后交由埃塞俄比亚航空接管，重点关注财务稳定、机队现代化及航线重组"
+      "title": "12:02 / 11 dez. 2026 Bombeiros registam três mortos e três feridos em 31 ocorrências ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701396/bombeiros-registam-tr%C3%AAs-mortos-e-tr%C3%AAs-feridos-em-31-ocorr%C3%AAncias",
+      "source": "Jornal de Angola",
+      "_key": "2c4bb23655ec9f5b",
+      "score": 6,
+      "title_cn": "12月11日12:02 / 消防部门记录31起事故致3死3伤"
     },
     {
-      "title": "Função actuarial e a confiança no sector seguradorA confiança numa seguradora resume-se a uma promessa: a garantia de que, no momento em que o sinistro ocorre, a companhia terá capacidade financeira e operacional para honrar os seus compromissos. É exactamente na proteção desta promessa que reside a natureza da Função Actuarial.",
-      "url": "https://expansao.co.ao/gestao/detalhe/funcao-actuarial-e-a-confianca-no-sector-segurador-76565.html",
-      "source": "Expansão",
-      "_key": "c001251074fbbcf3",
-      "score": 5,
-      "title_cn": "精算职能与保险业信任：对保险公司的信任归结为一个承诺，即事故发生时公司具备财务履约能力"
+      "title": "Luanda: homem de 52 anos em julgamento sob acusação...",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/luanda-homem-de-52-anos-em-julgamento-sob-acusacao-de-matar-oito-jovens-em-2024-no-bairro-belo-monte-cacuaco-76614.html",
+      "source": "Novo Jornal",
+      "_key": "cbecdb57c92984be",
+      "score": 6,
+      "title_cn": "罗安达：52岁男子受审面临指控..."
     },
     {
-      "title": "Comandante-geral da PNA destaca importância da DCII na imagem da corporação",
-      "url": "https://opais.ao/sociedade/comandante-geral-da-pna-destaca-importancia-da-dcii-na-imagem-da-corporacao/",
+      "title": "Cuanza-Sul: Detida mulher acusada de espancar até à morte a filha de três anos",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/cuanza-sul-detida-mulher-acusada-de-espancar-ate-a-mortte-a-filha-de-tres-anos-76613.html",
+      "source": "Novo Jornal",
+      "_key": "33f8e06c45bb3ab5",
+      "score": 6,
+      "title_cn": "南宽扎：一女子涉嫌虐打三岁女儿致死被捕"
+    },
+    {
+      "title": "Carlos Cambuta: “Defendo que o OGE coloque o combate à pobreza no centro da agenda política”",
+      "url": "https://opais.ao/entrevista/carlos-cambuta-defendo-que-o-oge-coloque-o-combate-a-pobreza-no-centro-da-agenda-politica/",
       "source": "O País",
-      "_key": "8a4ba4f05ad57b65",
-      "score": 5,
-      "title_cn": "安哥拉国家警察总司令强调DCII对维护机构形象的重要性"
+      "_key": "6373dc97934d81dd",
+      "score": 6,
+      "title_cn": "卡洛斯·坎布塔（Carlos Cambuta）：主张将国家预算（OGE）扶贫置于政治议程核心"
     },
     {
-      "title": "Cabinda obriga bombas de combustível a instalar câmaras para travar contrabando",
-      "url": "https://opais.ao/ultima_hora/cabinda-obriga-bombas-de-combustivel-a-instalar-camaras-para-travar-contrabando/",
+      "title": "Tributar até matar?",
+      "url": "https://opais.ao/opiniao/tributar-ate-matar/",
       "source": "O País",
-      "_key": "42cc1081e7a5d11f",
-      "score": 5,
-      "title_cn": "卡宾达强制加油站安装摄像头以打击走私"
+      "_key": "fc678246cab18267",
+      "score": 6,
+      "title_cn": "重税至死？"
     },
     {
-      "title": "Angola defende acesso a mecanismos de financiamento para o sector das águas em Abu Dhabi",
-      "url": "https://opais.ao/politica/angola-defende-acesso-a-mecanismos-de-financiamento-para-o-sector-das-aguas-em-abu-dhabi/",
+      "title": "Balanço do ano: 5 perguntas para fechar 2026 no verde e abrir 2027 com plano",
+      "url": "https://opais.ao/opiniao/balanco-do-ano-5-perguntas-para-fechar-2026-no-verde-e-abrir-2027-com-plano/",
       "source": "O País",
-      "_key": "d62b38888e9e9a40",
-      "score": 5,
-      "title_cn": "安哥拉在阿布扎比主张水务领域获取融资机制"
+      "_key": "0544baa784b00292",
+      "score": 6,
+      "title_cn": "年度总结：2026年收官盈利、2027年规划开局的5个问题"
     },
     {
-      "title": "Chuvas matam mais de 60 pessoas e deixam 43 feridos nos últimos três meses no Huambo",
-      "url": "https://opais.ao/ultima_hora/chuvas-matam-mais-de-60-pessoas-e-deixam-43-feridos-nos-ultimos-tres-meses-no-huambo/",
+      "title": "China insta UE a evitar adopção de medidas restritivas e discriminatórias nos laços comerciais",
+      "url": "https://opais.ao/mundo/china-insta-ue-a-evitar-adopcao-de-medidas-restritivas-e-discriminatorias-nos-lacos-comerciais/",
       "source": "O País",
-      "_key": "6e3fc3a845ca5d9a",
-      "score": 5,
-      "title_cn": "万博省近三个月暴雨造成60多人死亡、43人受伤"
+      "_key": "05e4655ef1cd8eaf",
+      "score": 6,
+      "title_cn": "中国敦促欧盟避免在经贸关系中采取限制性和歧视性措施"
     },
     {
-      "title": "Colisão entre motorizada e camião provoca quatro mortos e seis feridos na EN-280",
-      "url": "https://opais.ao/ultima_hora/colisao-entre-motorizada-e-camiao-provoca-quatro-mortos-e-seis-feridos-na-en-280/",
-      "source": "O País",
-      "_key": "2a4dcf5eccce63ee",
+      "title": "Gás natural absorve 77% da carteira de investimentos de 54,6 mil milhões de dólares em Moçambique até 2030",
+      "url": "https://forbesafricalusofona.com/gas-natural-absorve-77-da-carteira-de-investimentos-de-546-mil-milhoes-de-dolares-em-mocambique-ate-2030/",
+      "source": "Forbes África",
+      "_key": "1d4d48e64b11ea03",
       "score": 5,
-      "title_cn": "EN-280国道发生摩托车与卡车相撞事故，造成四人死亡、六人受伤"
+      "title_cn": "到2030年天然气占莫桑比克546亿美元投资组合的77%"
+    },
+    {
+      "title": "Destaque MINSA e Ordem dos Médicos abordam valorização dos profissionais A valorização dos profissionais, o fortalecimento da formação especializada e a melhoria da qualidade dos cuidados de saúde estiveram no centro da audiência concedida, hoje, em Luanda, pela ministra da Saúde, Sílvia Lutucuta, à bastonária da Ordem dos Médicos de Angola, Jovita André.",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701403/minsa-e-ordem-dos-m%C3%A9dicos-abordam-valoriza%C3%A7%C3%A3o-dos-profissionais",
+      "source": "Jornal de Angola",
+      "_key": "322726dc9e58c625",
+      "score": 5,
+      "title_cn": "焦点：卫生部（MINSA）与医师协会探讨提升专业人员价值及医疗质量"
+    },
+    {
+      "title": "Sociedade Mário Oliveira distinguido como Melhor Ministro de Ciência e Tecnologia de África ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701376/m%C3%A1rio-oliveira-distinguido-como-melhor-ministro-de-ci%C3%AAncia-e-tecnologia-de-%C3%A1frica",
+      "source": "Jornal de Angola",
+      "_key": "a27b8e699ebb07c6",
+      "score": 5,
+      "title_cn": "社会：马里奥·奥利韦拉（Mário Oliveira）被评为非洲最佳科技部长"
+    },
+    {
+      "title": "18:05 / 11 dez. 2026 José de Lima Massano defende maior ligação entre ciência e desenvolvimento económico ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701401/jos%C3%A9-de-lima-massano-defende-maior-liga%C3%A7%C3%A3o-entre-ci%C3%AAncia-e-desenvolvimento-econ%C3%B3mico",
+      "source": "Jornal de Angola",
+      "_key": "c500e87d563783ed",
+      "score": 5,
+      "title_cn": "12月11日18:05 / 若泽·德利马·马萨诺（José de Lima Massano）主张加强科学与经济发展联系"
+    },
+    {
+      "title": "Moxico: Falta de medicamentos obriga mais de 400 doentes...",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/moxico-falta-de-medicamentos-obriga-mais-de-400-doentes-com-tuberculose-a-abandonar-tratamento-76619.html",
+      "source": "Novo Jornal",
+      "_key": "b22517ee90922081",
+      "score": 5,
+      "title_cn": "莫希科：药品短缺迫使400多名患者..."
+    },
+    {
+      "title": "Com as pedonais à vista, peões preferem expor-se ao perigo na travessia das estradas de Luanda",
+      "url": "https://opais.ao/sociedade/com-as-pedonais-a-vista-peoes-preferem-expor-se-ao-perigo-na-travessia-das-estradas-de-luanda/",
+      "source": "O País",
+      "_key": "52216591052b0fcd",
+      "score": 5,
+      "title_cn": "人行天桥近在眼前，罗安达行人过马路时仍冒险暴露于危险中"
+    },
+    {
+      "title": "Falta de provas leva à absolvição do procurador Luís Manuel dos crimes de violência e ameaças",
+      "url": "https://opais.ao/sociedade/falta-de-provas-leva-a-absolvicao-do-procurador-luis-manuel-dos-crimes-de-violencia-e-ameacas/",
+      "source": "O País",
+      "_key": "fff1b4ac54571ed7",
+      "score": 5,
+      "title_cn": "证据不足导致检察官路易斯·曼努埃尔（Luís Manuel）被判暴力和恐吓罪名不成立"
+    },
+    {
+      "title": "Mário Oliveira ganha distinção de “Melhor Ministro de Ciência e Tecnologia de África”",
+      "url": "https://opais.ao/ultima_hora/mario-oliveira-ganha-distincao-de-melhor-ministro-de-ciencia-e-tecnologia-de-africa/",
+      "source": "O País",
+      "_key": "5d11ec8d11bbcda4",
+      "score": 5,
+      "title_cn": "马里奥·奥利韦拉（Mário Oliveira）荣获“非洲最佳科技部长”称号"
+    },
+    {
+      "title": "15 bancos angolanos assumem compromisso com financiamento sustentável",
+      "url": "https://opais.ao/economia/15-bancos-angolanos-assumem-compromisso-com-financiamento-sustentavel/",
+      "source": "O País",
+      "_key": "1ac14889a22ac872",
+      "score": 5,
+      "title_cn": "15家安哥拉银行承诺支持可持续融资"
+    },
+    {
+      "title": "Quase 60% das famílias angolanas não conseguem poupar e adiam...",
+      "url": "https://valoreconomico.co.ao/artigo/quase-60-das-familias-angolanas-nao-conseguem-poupar-e-adiam-compra-de-carro",
+      "source": "Valor Económico",
+      "_key": "88137f5549bc3a09",
+      "score": 5,
+      "title_cn": "近60%的安哥拉家庭无法储蓄并推迟..."
     }
   ]
 }
