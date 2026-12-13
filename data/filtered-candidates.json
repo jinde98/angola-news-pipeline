@@ -1,245 +1,98 @@
 {
-  "date": "2026-12-12",
-  "total_new": 93,
-  "total_filtered": 34,
+  "date": "2026-12-13",
+  "total_new": 59,
+  "total_filtered": 13,
   "scored_by": "gemini-flash",
   "articles": [
     {
-      "title": "João Lourenço anuncia interligação dos três caminhos de ferro de Angola",
-      "url": "https://correiokianda.info/joao-lourenco-anuncia-interligacao-dos-tres-caminhos-de-ferro-de-angola/",
-      "source": "Correio Kianda",
-      "_key": "468497edac3c8446",
-      "score": 8
-    },
-    {
-      "title": "Inflação desce para 8,05% em Novembro, mas alimentação pesa cerca de 70% na subida de preços",
-      "url": "https://diariodosnegocios.com/inflacao-desce-para-805-em-novembro-mas-alimentacao-pesa-cerca-de-70-na-subida-de-precos/",
-      "source": "Diário dos Negócios",
-      "_key": "a01c7a95a853682d",
-      "score": 8
-    },
-    {
-      "title": "Destaque Colisão entre camião e autocarro provoca nove mortos e 13 feridos no Cabo LedoUm acidente de viação, envolvendo um camião e um autocarro de passageiros, provocou nove mortos e 13 feridos, cinco dos quais em estado grave, as primeiras horas deste sábado, 12, no município de Cabo Ledo, província de Icolo e Bengo.",
-      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701410/colis%C3%A3o-entre-cami%C3%A3o-e-autocarro-provoca-nove-mortos-e-13-feridos-no-cabo-ledo",
+      "title": "Economia / Há 14 horas TotalEnergies ajuda a manter níveis de produção petrolífera ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701542/totalenergies-ajuda-a-manter-n%C3%ADveis-de-produ%C3%A7%C3%A3o-petrol%C3%ADfera",
       "source": "Jornal de Angola",
-      "_key": "d68a161d165da935",
-      "score": 8
+      "_key": "bfcb8721b026580a",
+      "score": 9
     },
     {
-      "title": "Política OGE 2027 vai à votação final global na próxima terça-feira ",
-      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701417/oge-2027-vai-%C3%A0-vota%C3%A7%C3%A3o-final-global-na-pr%C3%B3xima-ter%C3%A7a-feira",
-      "source": "Jornal de Angola",
-      "_key": "2787e050cc4a261c",
-      "score": 8
-    },
-    {
-      "title": "Subida de preços nos supermercados antevê Natal mais...",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/subida-de-precos-nos-supermercados-anteve-natal-mais-pobre-76644.html",
-      "source": "Novo Jornal",
-      "_key": "bbc035f3aea8e8e3",
-      "score": 8
-    },
-    {
-      "title": "Colisão entre camião e autocarro mata nove pessoas e fere outras 13 em Cabo Ledo",
-      "url": "https://opais.ao/ultima_hora/colisao-entre-camiao-e-autocarro-mata-nove-pessoas-e-fere-outras-13-em-cabo-ledo/",
+      "title": "Grandes contribuintes pedem à AGT moratória da obrigatoriedade da facturação electrónica para os pequenos contribuintes",
+      "url": "https://opais.ao/economia/grandes-contribuintes-pedem-a-agt-moratoria-da-obrigatoriedade-da-facturacao-electronica-para-os-pequenos-contribuintes/",
       "source": "O País",
-      "_key": "e26abcf84bae0cf3",
+      "_key": "e30a49b18fba1a00",
+      "score": 9
+    },
+    {
+      "title": "Mais de 80 cidadãos detidos por exploração ilegal de ouro no Bengo",
+      "url": "https://opais.ao/ultima_hora/mais-de-80-cidadaos-detidos-por-exploracao-ilegal-de-ouro-no-bengo/",
+      "source": "O País",
+      "_key": "de9cfb4fdbc53d4c",
       "score": 8
     },
     {
-      "title": "João Lourenço anuncia construção de mais três barragens hidroeléctricas",
-      "url": "https://opais.ao/politica/joao-lourenco-anuncia-construcao-de-mais-tres-barragens-hidroelectricas/",
+      "title": "João Lourenço garante continuidade dos investimentos na saúde e nas infra-estruturas rodoviárias",
+      "url": "https://correiokianda.info/joao-lourenco-garante-continuidade-dos-investimentos-na-saude-e-nas-infra-estruturas-rodoviarias/",
+      "source": "Correio Kianda",
+      "_key": "9156b1c41a8b29ee",
+      "score": 7
+    },
+    {
+      "title": "Economia / Há 15 horas Índice de Preços Grossistas varia 7,69 por cento em Novembro ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701523/%C3%ADndice-de-pre%C3%A7os-grossistas-varia-769-por-cento-em-novembro",
+      "source": "Jornal de Angola",
+      "_key": "05c2a94fe97b4bf4",
+      "score": 7
+    },
+    {
+      "title": "Sociedade Vandalização dos comboios preocupa direcção do Caminho-de-Ferro de Benguela ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701554/vandaliza%C3%A7%C3%A3o-dos-comboios-preocupa-direc%C3%A7%C3%A3o-do-caminho-de-ferro-de-benguela",
+      "source": "Jornal de Angola",
+      "_key": "81fd980f9538cea6",
+      "score": 6
+    },
+    {
+      "title": "Economia / Há 15 horas INE identifica 6.828 obras em todo o país ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701522/ine-identifica-6.828-obras-em-todo-o-pa%C3%ADs",
+      "source": "Jornal de Angola",
+      "_key": "fcf0f7d86e49cb2e",
+      "score": 6
+    },
+    {
+      "title": "Economia / Há 15 horas Frango nacional com mais saída na Shoprite ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701521/frango-nacional-com-mais-sa%C3%ADda-na-shoprite",
+      "source": "Jornal de Angola",
+      "_key": "412e13014be20970",
+      "score": 6
+    },
+    {
+      "title": "Polícia desmantela grupo que realizava ligações clandestinas de energia na Caála",
+      "url": "https://opais.ao/ultima_hora/policia-desmantela-grupo-que-realizava-ligacoes-clandestinas-de-energia-na-caala/",
       "source": "O País",
-      "_key": "bca45bb8a7db363e",
-      "score": 8
+      "_key": "ab3b34a0d59837f7",
+      "score": 6
     },
     {
-      "title": "Avicultura em Angola - proibir importações ou construir competitividade?",
-      "url": "https://valoreconomico.co.ao/artigo/avicultura-em-angola-proibir-importacoes-ou-construir-competitividade",
-      "source": "Valor Económico",
-      "_key": "9e846a209b302e78",
-      "score": 8
-    },
-    {
-      "title": "João Lourenço anuncia expansão da rede eléctrica para Norte e Sul do país",
-      "url": "https://correiokianda.info/joao-lourenco-anuncia-expansao-da-rede-electrica-para-norte-e-sul-do-pais/",
+      "title": "Extracção de pedras termina com a morte de um homem em Malanje",
+      "url": "https://correiokianda.info/extraccao-de-pedras-termina-com-a-morte-de-um-homem-em-malanje/",
       "source": "Correio Kianda",
-      "_key": "90f0d836df4e6716",
-      "score": 7
+      "_key": "642d1145db53e5b5",
+      "score": 5
     },
     {
-      "title": "Sonangol prepara nova emissão de títulos de dívida para financiar projectos",
-      "url": "https://correiokianda.info/sonangol-prepara-nova-emissao-de-titulos-de-divida-para-financiar-projectos/",
-      "source": "Correio Kianda",
-      "_key": "d3536a46ed9a4fc1",
-      "score": 7
-    },
-    {
-      "title": "Aumento do vandalismo força novos investimentos no CFB",
-      "url": "https://correiokianda.info/aumento-do-vandalismo-forca-novos-investimentos-no-cfb/",
-      "source": "Correio Kianda",
-      "_key": "cdd01d680d0c74b5",
-      "score": 7
-    },
-    {
-      "title": "PR autoriza mais de 60,5 mil milhões de kwanzas para dragagem no Porto de Luanda",
-      "url": "https://diariodosnegocios.com/pr-autoriza-mais-de-605-mil-milhoes-de-kwanzas-para-dragagem-no-porto-de-luanda/",
-      "source": "Diário dos Negócios",
-      "_key": "0ab149681e3ba95f",
-      "score": 7
-    },
-    {
-      "title": "Bancos em Angola comprometem-se a avaliar riscos climáticos nos investimentos — KPMG",
-      "url": "https://jornaloguardiao.com/2026/12/12/bancos-em-angola-comprometem-se-a-avaliar-riscos-climaticos-nos-investimentos-kpmg/",
-      "source": "Jornal O Guardião",
-      "_key": "73f339d37683c3f5",
-      "score": 7
-    },
-    {
-      "title": " Bancos em Angola comprometem-se a avaliar riscos climáticos nos investimentos — KPMG ",
-      "url": "",
-      "source": "Jornal O Guardião",
-      "_key": "t_92010b48d04474",
-      "score": 7
-    },
-    {
-      "title": "Destaque João Lourenço satisfeito com resposta positiva dos empresários no crescimento da economiaO presidente do MPLA, João Lourenço, afirmou, hoje, que o Executivo está a apostar no papel do sector privado para o crescimento da economia e o desenvolvimento do país, tendo manifestado satisfação com a resposta positiva dos empresários.",
-      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701464/jo%C3%A3o-louren%C3%A7o-satisfeito-com-resposta-positiva-dos-empres%C3%A1rios-no-crescimento-da-economia",
+      "title": "Política Plataforma digital do Diário da República lançada na segunda-feira ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701551/plataforma-digital-do-di%C3%A1rio-da-rep%C3%BAblica-lan%C3%A7ada-na-segunda-feira",
       "source": "Jornal de Angola",
-      "_key": "ebbbd7b101157534",
-      "score": 7
+      "_key": "328d9601a722f355",
+      "score": 5
     },
     {
-      "title": "Sociedade Apreendidos 12 mil litros de combustível no Luau ",
-      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701452/apreendidos-12-mil-litros-de-combust%C3%ADvel-no-luau",
+      "title": "A imprensa na rota da produção nacional",
+      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/701512/a-imprensa-na-rota--da-produ%C3%A7%C3%A3o-nacional",
       "source": "Jornal de Angola",
-      "_key": "b903d6bded9c3bdd",
-      "score": 7
+      "_key": "e33be79c522fcdf8",
+      "score": 5
     },
     {
-      "title": "Economia Facturas electrónicas registam 147 mil milhões de kwanzas em volume de negócios ",
-      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701434/facturas-electr%C3%B3nicas-registam-147-mil-milh%C3%B5es-de-kwanzas-em-volume-de-neg%C3%B3cios",
-      "source": "Jornal de Angola",
-      "_key": "672cb57d4a5182e6",
-      "score": 7
-    },
-    {
-      "title": "PONTO & CONTRAPONTO: TURBULÊNCIA SEVERA NA TAAG. GREVE DOS PILOTOS NA QUADRA FESTIVA.",
-      "url": "https://marginal.co.ao/programas/ponto-e-contraponto?ep=76641",
-      "source": "Novo Jornal",
-      "_key": "21c0ec2449fc4b3c",
-      "score": 7
-    },
-    {
-      "title": "Faturação electrónica movimenta 147 biliões de kwanzas desde Janeiro",
-      "url": "https://valoreconomico.co.ao/artigo/faturacao-electronica-movimenta-147-bilioes-de-kwanzas-desde-janeiro",
-      "source": "Valor Económico",
-      "_key": "c19c999f813dbe40",
-      "score": 7
-    },
-    {
-      "title": "Sociólogo aponta comércio de sucata como incentivo ao vandalismo no Caminho-de-Ferro de Benguela",
-      "url": "https://correiokianda.info/sociologo-aponta-comercio-de-sucata-como-incentivo-ao-vandalismo-no-caminho-de-ferro-de-benguela/",
-      "source": "Correio Kianda",
-      "_key": "d84d926896980e4d",
-      "score": 6
-    },
-    {
-      "title": "5 em cada 10 angolanos tiveram de pagar \"gasosa\" para obter um documento",
-      "url": "https://expansao.co.ao/angola/detalhe/5-em-cada-10-angolanos-tiveram-de-pagar-gasosa-para-obter-um-documento-76628.html",
-      "source": "Expansão",
-      "_key": "6b241b21f4268f29",
-      "score": 6
-    },
-    {
-      "title": "Municípios voltam a fiscalizar actividades económicas",
-      "url": "",
-      "source": "Expansão",
-      "_key": "t_a58fad75cf5510",
-      "score": 6
-    },
-    {
-      "title": "IRPC de \"olho\" nos negócios digitais e prevê período de adaptação até 2 anos",
-      "url": "",
-      "source": "Expansão",
-      "_key": "t_27cea4abc04ca1",
-      "score": 6
-    },
-    {
-      "title": "Venda de carros novos cresce 62% para 6.776 unidades à \"boleia\" dos táxis por aplicativo",
-      "url": "https://expansao.co.ao/empresas/detalhe/venda-de-carros-novos-cresce-62-para-6776-unidades-a-boleia-dos-taxis-por-aplicativo-76623.html",
-      "source": "Expansão",
-      "_key": "9b9a6a8fcf771779",
-      "score": 6
-    },
-    {
-      "title": "Governo \"risca\" Vamed e entrega obras do Hospital da...",
-      "url": "https://www.novojornal.co.ao/politica/detalhe/governo-risca-vamed-e-entrega-obras-do-hospital-da-catumbela-a-mitrelli---contrato-simplificado-terminou-em-ajuste-de-contas-76642.html",
-      "source": "Novo Jornal",
-      "_key": "808ac8084642665a",
-      "score": 6
-    },
-    {
-      "title": "João Lourenço destaca investimentos no sector da Saúde",
-      "url": "https://opais.ao/politica/joao-lourenco-destaca-investimentos-no-sector-da-saude/",
+      "title": "Saúde prepara 20 profissionais para formação especializada no Brasil e em Portugal",
+      "url": "https://opais.ao/ultima_hora/saude-prepara-20-profissionais-para-formacao-especializada-no-brasil-e-em-portugal/",
       "source": "O País",
-      "_key": "fd7243381186ed55",
-      "score": 6
-    },
-    {
-      "title": "Ministério dos Transportes aperta na fiscalização automóvel para combater sinistralidade ",
-      "url": "https://correiokianda.info/ministerio-dos-transportes-aperta-na-fiscalizacao-automovel-para-combater-sinistralidade/",
-      "source": "Correio Kianda",
-      "_key": "bc06e72f4e7d6f01",
-      "score": 5
-    },
-    {
-      "title": "Burkina Faso, Botswana e Gana: três caminhos para uma nova estratégia de soberania económica em África ",
-      "url": "https://correiokianda.info/burkina-faso-botswana-e-gana-tres-caminhos-para-uma-nova-estrategia-de-soberania-economica-em-africa/",
-      "source": "Correio Kianda",
-      "_key": "d8b849cb69baa5f3",
-      "score": 5
-    },
-    {
-      "title": "Quando a comunidade ajuda a decidir onde investir",
-      "url": "https://holdonangola.com/quando-a-comunidade-ajuda-a-decidir-onde-investir/",
-      "source": "Hold On Angola",
-      "_key": "eed7f28048ded09b",
-      "score": 5
-    },
-    {
-      "title": "Regiões Cidadão morre soterrado durante extracção de inertes em Malanje ",
-      "url": "https://www.jornaldeangola.ao/noticias/2/regi%C3%B5es/701473/cidad%C3%A3o-morre-soterrado-durante-extrac%C3%A7%C3%A3o-de-inertes-em-malanje",
-      "source": "Jornal de Angola",
-      "_key": "9c12591583afef05",
-      "score": 5
-    },
-    {
-      "title": "12:35 / 12 dez. 2026 Quénia destaca laços de amizade e cooperação com Angola ",
-      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701422/qu%C3%A9nia-destaca-la%C3%A7os-de-amizade-e-coopera%C3%A7%C3%A3o-com-angola",
-      "source": "Jornal de Angola",
-      "_key": "6a4649d83e9f4bfd",
-      "score": 5
-    },
-    {
-      "title": "Mais de 500 angolanos em situação de vulnerabilidade...",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/mais-de-500-angolanos-em-situacao-de-vulnerabilidade-acolhidos-na-namibia-76643.html",
-      "source": "Novo Jornal",
-      "_key": "4b184521939d6c94",
-      "score": 5
-    },
-    {
-      "title": "Pedidos de asilo de angolanos em França atingem recorde...",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/pedidos-de-asilo-de-angolanos-em-franca-atingem-recorde-de-mais-de-3000-em-2025-76620.html",
-      "source": "Novo Jornal",
-      "_key": "539125509ad99d33",
-      "score": 5
-    },
-    {
-      "title": "Cidadão morre soterrado durante extracção de pedras no Quêssua",
-      "url": "https://opais.ao/ultima_hora/cidadao-morre-soterrado-durante-extraccao-de-pedras-no-quessua/",
-      "source": "O País",
-      "_key": "d893416eee998bf4",
+      "_key": "99cdd3f4298a5f20",
       "score": 5
     }
   ]
