@@ -1,112 +1,536 @@
 {
-  "date": "2026-12-13",
-  "total_new": 59,
-  "total_filtered": 13,
+  "date": "2026-12-15",
+  "total_new": 151,
+  "total_filtered": 66,
   "scored_by": "gemini-flash",
   "articles": [
     {
-      "title": "Economia / Há 14 horas TotalEnergies ajuda a manter níveis de produção petrolífera ",
-      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701542/totalenergies-ajuda-a-manter-n%C3%ADveis-de-produ%C3%A7%C3%A3o-petrol%C3%ADfera",
+      "title": "Destaque Consulado do Brasil em Luanda alerta contra intermediários na obtenção de vistosO Consulado-Geral do Brasil em Luanda alertou, hoje, os cidadãos para os riscos de recorrerem a agências de viagens e despachantes na tramitação de pedidos de visto, esclarecendo que não licencia nem credencia qualquer intermediário para esse efeito.",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701636/consulado-do-brasil-em-luanda-alerta-contra-intermedi%C3%A1rios-na-obten%C3%A7%C3%A3o-de-vistos",
       "source": "Jornal de Angola",
-      "_key": "bfcb8721b026580a",
+      "_key": "4a097853fd6295c1",
       "score": 9,
-      "title_cn": "经济 / TotalEnergies 助推石油产量保持稳定"
+      "title_cn": "巴西驻罗安达总领事馆警告切勿通过中介办理签证"
+    },
+    {
+      "title": "IDE não petrolífero atinge 1,24 mil milhões de dólares O Investimento Directo Estrangeiro (IDE) não petrolífero atingiu, nos primeiros nove meses de 2026, os 1,24 mil milhões de dólares, segundo dados preliminares do Banco Nacional de Angola (BNA).",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701575/ide-n%C3%A3o-petrol%C3%ADfero-atinge--124-mil-milh%C3%B5es-de-d%C3%B3lares-",
+      "source": "Jornal de Angola",
+      "_key": "3af38ba509acdb00",
+      "score": 9,
+      "title_cn": "2026年前九个月非石油外国直接投资达12.4亿美元"
+    },
+    {
+      "title": "150 lojas da Cidade da China passam a aceitar pagamentos através do código QR KWiK da PayPay",
+      "url": "https://opais.ao/ultima_hora/150-lojas-da-cidade-da-china-passam-a-aceitar-pagamentos-atraves-do-codigo-qr-kwik-da-paypay/",
+      "source": "O País",
+      "_key": "681d62b13ec8f8c5",
+      "score": 9,
+      "title_cn": "中国城150家商铺开始接受PayPay的KWiK二维码支付"
+    },
+    {
+      "title": "Petróleo Brent valoriza 1,18% e negoceia a 85,50 dólares por...",
+      "url": "https://valoreconomico.co.ao/artigo/petroleo-brent-valoriza-1-18-e-negoceia-a-85-50-dolares-por-barril",
+      "source": "Valor Económico",
+      "_key": "b655299e9383a889",
+      "score": 9,
+      "title_cn": "布伦特原油上涨1.18%至每桶85.50美元交易"
+    },
+    {
+      "title": "FMI avisa que adiar reformas vai custar mais dívida e menos reservas",
+      "url": "https://expansao.co.ao/angola/detalhe/fmi-avisa-que-adiar-reformas-vai-custar-mais-divida-e-menos-reservas-76629.html",
+      "source": "Expansão",
+      "_key": "d3470af576fdeee1",
+      "score": 8,
+      "title_cn": "国际货币基金组织警告说，更多的改革将导致更多的困难和更少的外汇储备"
+    },
+    {
+      "title": "FMI quer Governo a separar negócios da Sonangol da política pública",
+      "url": "https://expansao.co.ao/angola/detalhe/fmi-quer-governo-a-separar-negocios-da-sonangol-da-politica-publica-76630.html",
+      "source": "Expansão",
+      "_key": "b2a7aeaa21871ac1",
+      "score": 8,
+      "title_cn": "国际货币基金组织要求政府将国安局业务与公共政策剥离"
+    },
+    {
+      "title": "Produtos importados representam 63% da subida dos preços grossistas em Angola",
+      "url": "https://forbesafricalusofona.com/produtos-importados-representam-63-da-subida-dos-precos-grossistas-em-angola/",
+      "source": "Forbes África",
+      "_key": "5fe9c382b3e5f667",
+      "score": 8,
+      "title_cn": "安哥拉进口商品占批发价格涨幅的63%"
+    },
+    {
+      "title": "Cidade da China terá 150 lojas com pagamentos digitais via KWiK da PayPay",
+      "url": "https://holdonangola.com/cidade-da-china-tera-150-lojas-com-pagamentos-digitais-via-kwik-da-paypay/",
+      "source": "Hold On Angola",
+      "_key": "9f63d6e1cc4946fd",
+      "score": 8,
+      "title_cn": "中国城150家店铺将通过PayPay KWiK实现数字支付"
+    },
+    {
+      "title": "Economia / Há 16 horas Sonangol informa Sobre emissão de Obrigações em 2027 ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701570/--sonangol-informa--sobre-emiss%C3%A3o-de-obriga%C3%A7%C3%B5es-em-2027",
+      "source": "Jornal de Angola",
+      "_key": "a3da7469d9606877",
+      "score": 8,
+      "title_cn": "经济/16小时前：国家石油公司公布2027年债券发行计划"
+    },
+    {
+      "title": "Hoji Ya Henda: Incêndio destrói seis naves na zona dos armazéns e deixa centenas de vendedores sem negócios – Bombeiros lutam para extinguir as chamas",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/hoji-ya-henda-incendio-destroi-seis-naves-na-zona-dos-armazens-e-deixa-centenas-de-vendedores-sem-negocios-bombeiros-lutam-para-extinguir-as-chamas-76660.html",
+      "source": "Novo Jornal",
+      "_key": "bc285198cfcc82ec",
+      "score": 8,
+      "title_cn": "奥吉亚亨达：仓库区大火烧毁六个库房致数百商贩失业——消防员全力灭火"
+    },
+    {
+      "title": "PLANAGEO: Governo autoriza 82,1 milhões USD para concluir mapeamento geológico da Zona 2",
+      "url": "https://www.novojornal.co.ao/politica/detalhe/planageo-governo-autoriza-821-milhoes-usd-para-concluir-mapeamento-geologico-da-zona-2-76659.html",
+      "source": "Novo Jornal",
+      "_key": "5bd324cadaf4ac1a",
+      "score": 8,
+      "title_cn": "国家地质规划局：政府批准8210万美元完成2区地质填图"
+    },
+    {
+      "title": "Incêndio destrói seis armazéns no Hoji-ya-Henda",
+      "url": "https://opais.ao/ultima_hora/incendio-destroi-seis-armazens-no-hoji-ya-henda/",
+      "source": "O País",
+      "_key": "1a73d35be175ec3f",
+      "score": 8,
+      "title_cn": "奥吉亚亨达发生火灾，六个仓库被毁"
+    },
+    {
+      "title": "Pilotos suspendem greve e garantem continuidade dos voos da TAAG",
+      "url": "https://correiokianda.info/pilotos-suspendem-greve-e-garantem-continuidade-dos-voos-da-taag/",
+      "source": "Correio Kianda",
+      "_key": "5e255ff8ee2d4376",
+      "score": 7,
+      "title_cn": "飞行员暂停罢工，保障TAAG航空航班正常运行"
+    },
+    {
+      "title": "Multas às empresas pela falta de tacógrafo podem chegar aos 15 milhões de kwanzas",
+      "url": "https://expansao.co.ao/angola/detalhe/multas-as-empresas-pela-falta-de-tacografo-podem-chegar-aos-15-milhoes-de-kwanzas-76633.html",
+      "source": "Expansão",
+      "_key": "7c1fbb9dd2c23c98",
+      "score": 7,
+      "title_cn": "企业未安装行车记录仪的罚款最高可达1500万宽扎"
+    },
+    {
+      "title": "Certificado de Habitabilidade deixa de ser obrigatório para as empresas",
+      "url": "",
+      "source": "Expansão",
+      "_key": "t_aa47f30a339b31",
+      "score": 7,
+      "title_cn": "企业不再强制要求提供适居证书"
+    },
+    {
+      "title": "Resposta a desastres custa USD 75 milhões por ano a Angola e choque severo pode atingir USD 600 milhões",
+      "url": "https://holdonangola.com/resposta-a-desastres-custa-usd-75-milhoes-por-ano-a-angola-e-choque-severo-pode-atingir-usd-600-milhoes/",
+      "source": "Hold On Angola",
+      "_key": "b5c50c4dc0f24548",
+      "score": 7,
+      "title_cn": "安哥拉每年灾害应对成本达7500万美元，严重冲击或达6亿美元"
+    },
+    {
+      "title": "Mais de 350 empresas preparam entrada no mercado…",
+      "url": "https://holdonangola.com/mais-de-350-empresas-preparam-entrada-no-mercado-de-fusoes-e-aquisicoes-em-angola/",
+      "source": "Hold On Angola",
+      "_key": "adaa351cf525c539",
+      "score": 7,
+      "title_cn": "超350家企业正筹备进入市场…"
+    },
+    {
+      "title": "Sociedade Mobilizados mais de 20 efectivos para travar incêndio nos Armazéns do Arreiou ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701629/mobilizados-mais-de-20-efectivos-para-travar-inc%C3%AAndio-nos-armaz%C3%A9ns-do-arreiou",
+      "source": "Jornal de Angola",
+      "_key": "c0db24f35e395115",
+      "score": 7,
+      "title_cn": "社会：调动20多名警力扑灭阿雷乌仓库火灾"
+    },
+    {
+      "title": "Mundo Cabo Verde quer experiência chinesa para reformar sistema educativo ",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/701625/cabo-verde-quer-experi%C3%AAncia-chinesa-para-reformar-sistema-educativo",
+      "source": "Jornal de Angola",
+      "_key": "eb97f4fa816ddfab",
+      "score": 7,
+      "title_cn": "国际：佛得角希望借鉴中国经验改革教育体制"
+    },
+    {
+      "title": "Economia / Há 16 horas PDAC-Mulher financia Fazenda Aurora na Huíla ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701572/pdac-mulher-financia-fazenda-aurora-na-hu%C3%ADla",
+      "source": "Jornal de Angola",
+      "_key": "51d9de50db62082a",
+      "score": 7,
+      "title_cn": "经济/16小时前：PDAC-妇女项目资助威拉省奥罗拉农场"
+    },
+    {
+      "title": "Pilotos da TAAG suspendem \"temporariamente\" a greve",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/pilotos-da-taag-suspendem-temporariamente-a-greve-76669.html",
+      "source": "Novo Jornal",
+      "_key": "981d5f64c7aef8e5",
+      "score": 7,
+      "title_cn": "安哥拉航空飞行员“暂时”暂停罢工"
+    },
+    {
+      "title": "EXPANSÃO EM DIRECTO: EDIÇÃO 906. FMI avisa que adiar reformas, vai custar mais dívida e menos reservas.",
+      "url": "https://marginal.co.ao/programas/expansao-em-directo?ep=76665",
+      "source": "Novo Jornal",
+      "_key": "ce536e03ef9730f1",
+      "score": 7,
+      "title_cn": "扩张直播：第906期。IMF警告推迟改革将付出更多债务和减少储备的代价。"
+    },
+    {
+      "title": "OGE 2027 vai à votação final global amanhã",
+      "url": "https://opais.ao/politica/oge-2027-vai-a-votacao-final-global-amanha/",
+      "source": "O País",
+      "_key": "2291be6e53816fc6",
+      "score": 7,
+      "title_cn": "2027年国家预算法案将于明天进行最终全体表决"
     },
     {
       "title": "Grandes contribuintes pedem à AGT moratória da obrigatoriedade da facturação electrónica para os pequenos contribuintes",
-      "url": "https://opais.ao/economia/grandes-contribuintes-pedem-a-agt-moratoria-da-obrigatoriedade-da-facturacao-electronica-para-os-pequenos-contribuintes/",
+      "url": "https://opais.ao/economia/grandes-contribuintes-pedem-a-agt-moratoria-da-obrigatoriedade-da-facturacao-electronica-para-os-pequenos-contribuintes-2/",
       "source": "O País",
-      "_key": "e30a49b18fba1a00",
-      "score": 9,
-      "title_cn": "大纳税人请求税务总局（AGT）暂缓对小纳税人强制推行电子发票"
-    },
-    {
-      "title": "Mais de 80 cidadãos detidos por exploração ilegal de ouro no Bengo",
-      "url": "https://opais.ao/ultima_hora/mais-de-80-cidadaos-detidos-por-exploracao-ilegal-de-ouro-no-bengo/",
-      "source": "O País",
-      "_key": "de9cfb4fdbc53d4c",
-      "score": 8,
-      "title_cn": "本戈省超80名公民因非法开采黄金被捕"
-    },
-    {
-      "title": "João Lourenço garante continuidade dos investimentos na saúde e nas infra-estruturas rodoviárias",
-      "url": "https://correiokianda.info/joao-lourenco-garante-continuidade-dos-investimentos-na-saude-e-nas-infra-estruturas-rodoviarias/",
-      "source": "Correio Kianda",
-      "_key": "9156b1c41a8b29ee",
+      "_key": "d9da3689b7cefcc2",
       "score": 7,
-      "title_cn": "若昂·洛伦索（João Lourenço）保证持续投资医疗和公路基础设施"
+      "title_cn": "大纳税人请求总税务局推迟小纳税人强制电子发票期限"
     },
     {
-      "title": "Economia / Há 15 horas Índice de Preços Grossistas varia 7,69 por cento em Novembro ",
-      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701523/%C3%ADndice-de-pre%C3%A7os-grossistas-varia-769-por-cento-em-novembro",
-      "source": "Jornal de Angola",
-      "_key": "05c2a94fe97b4bf4",
+      "title": "A ditadura do NIF suspenso",
+      "url": "https://opais.ao/opiniao/a-ditadura-do-nif-suspenso/",
+      "source": "O País",
+      "_key": "aa0090b81b8965e8",
       "score": 7,
-      "title_cn": "经济 / 11月批发物价指数变动7.69%"
+      "title_cn": "被暂停的税号（NIF）暴政"
     },
     {
-      "title": "Sociedade Vandalização dos comboios preocupa direcção do Caminho-de-Ferro de Benguela ",
-      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701554/vandaliza%C3%A7%C3%A3o-dos-comboios-preocupa-direc%C3%A7%C3%A3o-do-caminho-de-ferro-de-benguela",
-      "source": "Jornal de Angola",
-      "_key": "81fd980f9538cea6",
-      "score": 6,
-      "title_cn": "社会 / 本格拉铁路局对列车遭破坏表示担忧"
-    },
-    {
-      "title": "Economia / Há 15 horas INE identifica 6.828 obras em todo o país ",
-      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701522/ine-identifica-6.828-obras-em-todo-o-pa%C3%ADs",
-      "source": "Jornal de Angola",
-      "_key": "fcf0f7d86e49cb2e",
-      "score": 6,
-      "title_cn": "经济 / 国家统计局（INE）在全国确认6828项工程"
-    },
-    {
-      "title": "Economia / Há 15 horas Frango nacional com mais saída na Shoprite ",
-      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701521/frango-nacional-com-mais-sa%C3%ADda-na-shoprite",
-      "source": "Jornal de Angola",
-      "_key": "412e13014be20970",
-      "score": 6,
-      "title_cn": "经济 / 本土鸡肉在 Shoprite 超市更畅销"
-    },
-    {
-      "title": "Polícia desmantela grupo que realizava ligações clandestinas de energia na Caála",
-      "url": "https://opais.ao/ultima_hora/policia-desmantela-grupo-que-realizava-ligacoes-clandestinas-de-energia-na-caala/",
-      "source": "O País",
-      "_key": "ab3b34a0d59837f7",
-      "score": 6,
-      "title_cn": "警方在卡阿拉捣毁私接电力团伙"
-    },
-    {
-      "title": "Extracção de pedras termina com a morte de um homem em Malanje",
-      "url": "https://correiokianda.info/extraccao-de-pedras-termina-com-a-morte-de-um-homem-em-malanje/",
+      "title": "Acidentes de viação em Luanda fazem 7 mortes durante fim-de-semana",
+      "url": "https://correiokianda.info/acidentes-de-viacao-em-luanda-fazem-7-mortes-durante-fim-de-semana/",
       "source": "Correio Kianda",
-      "_key": "642d1145db53e5b5",
-      "score": 5,
-      "title_cn": "马拉热省采石作业导致一名男子死亡"
+      "_key": "e94d87e40026e346",
+      "score": 6,
+      "title_cn": "罗安达周末交通事故导致7人死亡"
     },
     {
-      "title": "Política Plataforma digital do Diário da República lançada na segunda-feira ",
-      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701551/plataforma-digital-do-di%C3%A1rio-da-rep%C3%BAblica-lan%C3%A7ada-na-segunda-feira",
+      "title": "Casas do Estado passam a ser pagas por débito directo",
+      "url": "https://expansao.co.ao/angola/detalhe/casas-do-estado-passam-a-ser-pagas-por-debito-directo-76636.html",
+      "source": "Expansão",
+      "_key": "1d64e159d892d8a1",
+      "score": 6,
+      "title_cn": "国家住房开始实行直接扣款支付房租"
+    },
+    {
+      "title": "5 em cada 10 angolanos tiveram de pagar \"gasosa\" para obter um documento",
+      "url": "",
+      "source": "Expansão",
+      "_key": "t_3373631c5b790b",
+      "score": 6,
+      "title_cn": "每10名安哥拉人中有5人曾为获取文件支付“小费”"
+    },
+    {
+      "title": "Venda de carros novos cresce 62% para 6.776 unidades à \"boleia\" dos táxis por aplicativo",
+      "url": "",
+      "source": "Expansão",
+      "_key": "t_94e948907ef8c2",
+      "score": 6,
+      "title_cn": "在网约车带动下，新车销量增长62%至6776辆"
+    },
+    {
+      "title": "CEO da PayPay Africa defende expansão dos pagamentos digitais a partir dos centros do comércio informalPorPedro Mbinza",
+      "url": "https://forbesafricalusofona.com/ceo-da-paypay-africa-defende-expansao-dos-pagamentos-digitais-a-partir-dos-centros-do-comercio-informal/",
+      "source": "Forbes África",
+      "_key": "87ccb93a29e6d301",
+      "score": 6,
+      "title_cn": "PayPay非洲首席执行官主张从非正式贸易中心推广数字支付"
+    },
+    {
+      "title": "Angola e Moçambique entre os países com mais casos de malária em 2025",
+      "url": "https://holdonangola.com/angola-e-mocambique-entre-os-paises-com-mais-casos-de-malaria-em-2025/",
+      "source": "Hold On Angola",
+      "_key": "7a70c1f35a1ea85c",
+      "score": 6,
+      "title_cn": "安哥拉和莫桑比克成2025年疟疾病例最多的国家之一"
+    },
+    {
+      "title": "Cônsul-geral de Angola no Rio de Janeiro reforça…",
+      "url": "https://holdonangola.com/consul-geral-de-angola-no-rio-de-janeiro-reforca-cooperacao-academica-com-universidade-brasileira/",
+      "source": "Hold On Angola",
+      "_key": "4ff4ae35e6ed2ea6",
+      "score": 6,
+      "title_cn": "安哥拉驻里约热内卢总领事加强……"
+    },
+    {
+      "title": "Francisco Teixeira comparece ao SIC Geral, mas não…",
+      "url": "https://holdonangola.com/francisco-teixeira-comparece-ao-sic-geral-mas-nao-encontra-processo-nem-queixosos/",
+      "source": "Hold On Angola",
+      "_key": "43d8a98e19fc9727",
+      "score": 6,
+      "title_cn": "弗朗西斯科·特谢拉（Francisco Teixeira）现身刑事调查局总局，但未……"
+    },
+    {
+      "title": "Sociedade Bombeiros registam 24 mortos e 67 feridos durante o fim-de-semana ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701634/bombeiros-registam-24-mortos-e-67-feridos-durante-o-fim-de-semana",
       "source": "Jornal de Angola",
-      "_key": "328d9601a722f355",
-      "score": 5,
-      "title_cn": "政治 / 《共和国日报》数字平台将于周一上线"
+      "_key": "5d9fc99c96114f6e",
+      "score": 6,
+      "title_cn": "社会：消防部门录得周末24人死亡、67人受伤"
     },
     {
-      "title": "A imprensa na rota da produção nacional",
-      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/701512/a-imprensa-na-rota--da-produ%C3%A7%C3%A3o-nacional",
+      "title": "Sociedade Mulher detida suspeita de matar filho recém-nascido em Luanda ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701631/mulher-detida-suspeita-de-matar-filho-rec%C3%A9m-nascido-em-luanda",
       "source": "Jornal de Angola",
-      "_key": "e33be79c522fcdf8",
-      "score": 5,
-      "title_cn": "助力国家生产的媒体之路"
+      "_key": "f293f30e30f2e0c7",
+      "score": 6,
+      "title_cn": "社会：罗安达一名妇女因涉嫌杀害刚出生不久的儿子被捕"
     },
     {
-      "title": "Saúde prepara 20 profissionais para formação especializada no Brasil e em Portugal",
-      "url": "https://opais.ao/ultima_hora/saude-prepara-20-profissionais-para-formacao-especializada-no-brasil-e-em-portugal/",
+      "title": "Economia / Há 16 horas Recredit recupera 58 por cento da carteira de incumprimentos ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701574/recredit-recupera-58-por-cento-da-carteira-de-incumprimentos",
+      "source": "Jornal de Angola",
+      "_key": "1c3b2fba74b50a13",
+      "score": 6,
+      "title_cn": "经济/16小时前：Recredit公司回收58%的不良贷款组合"
+    },
+    {
+      "title": "Economia / Há 16 horas Agricultores do Namibe buscam financiamentos ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701571/agricultores-do-namibe-buscam-financiamentos",
+      "source": "Jornal de Angola",
+      "_key": "8340761604cc8f6d",
+      "score": 6,
+      "title_cn": "经济/16小时前：纳米贝省农民寻求资金支持"
+    },
+    {
+      "title": "Economia / Há 16 horas Caixa Geral Angola. SA indica novos gestores para a administração ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701568/-caixa-geral-angola.-sa-indica-novos-gestores--para-a-administra%C3%A7%C3%A3o",
+      "source": "Jornal de Angola",
+      "_key": "01d4d8849a72439b",
+      "score": 6,
+      "title_cn": "经济/16小时前：安哥拉商业银行股份公司任命新管理层"
+    },
+    {
+      "title": "Economia / Há 16 horas Produção de cacau está acima de 300 mil toneladas ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701567/produ%C3%A7%C3%A3o-de-cacau-est%C3%A1-acima-de-300-mil-toneladas",
+      "source": "Jornal de Angola",
+      "_key": "a2bb36f909bca152",
+      "score": 6,
+      "title_cn": "经济/16小时前：可可产量超过30万吨"
+    },
+    {
+      "title": "Economia / Há 16 horas Reforçada vigilância contra praga do milho ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701565/refor%C3%A7ada-vigil%C3%A2ncia-contra-praga-do-milho",
+      "source": "Jornal de Angola",
+      "_key": "c5a123f5daad2283",
+      "score": 6,
+      "title_cn": "经济/16小时前：加强对玉米害虫的监测防控"
+    },
+    {
+      "title": "Sociedade14/12/2026MINTTICS lança novas plataformas tecnológicas para dinamizar economia digital",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701627/minttics-lan%C3%A7a-novas-plataformas-tecnol%C3%B3gicas-para-dinamizar-economia-digital",
+      "source": "Jornal de Angola",
+      "_key": "6e225affd3906fa9",
+      "score": 6,
+      "title_cn": "社会：电信技术部推出新科技平台以推动数字经济发展"
+    },
+    {
+      "title": "Sociedade14/12/2026Wilson Canete Kamacupa aposta na cibersegurança para responder aos desafios de Angola",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701586/wilson-canete-kamacupa-aposta--na-ciberseguran%C3%A7a-para-responder-aos-desafios-de-angola",
+      "source": "Jornal de Angola",
+      "_key": "22ff0fdf7d440909",
+      "score": 6,
+      "title_cn": "社会：威尔逊·卡内特·卡马库帕（Wilson Canete Kamacupa）押注网络安全以应对安哥拉挑战"
+    },
+    {
+      "title": "Cuanza-Sul: Homem de 35 anos detido por pesca ilegal...",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/cuanza-sul-homem-de-35-anos-detido-por-pesca-ilegal-de-baleia-76667.html",
+      "source": "Novo Jornal",
+      "_key": "36e5fd54c68596ab",
+      "score": 6,
+      "title_cn": "南宽扎省：一名35岁男子因非法捕捞被捕…"
+    },
+    {
+      "title": "Luanda: Cinco arguidos em julgamento no Tribunal de Belas por obtenção de armas e munições proibidas e associação criminosa",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/luanda-cinco-arguidos-em-julgamento-no-tribunal-de-belas-por-obtencao-de-armas-e-municoes-proibidas-e-associacao-criminosa-76656.html",
+      "source": "Novo Jornal",
+      "_key": "dc8f46002d483880",
+      "score": 6,
+      "title_cn": "罗安达：贝拉斯法院正审理五名涉嫌获取违禁武器弹药及犯罪团伙的被告"
+    },
+    {
+      "title": "Executivo reforça compromisso com a redução da burocracia e aproximação dos serviços públicos aos cidadãos",
+      "url": "https://opais.ao/politica/executivo-reforca-compromisso-com-a-reducao-da-burocracia-e-aproximacao-dos-servicos-publicos-aos-cidadaos/",
       "source": "O País",
-      "_key": "99cdd3f4298a5f20",
+      "_key": "1dd3ee2e5f1ec8df",
+      "score": 6,
+      "title_cn": "行政部门重申致力于减少官僚主义并拉近公共服务与公民的距离"
+    },
+    {
+      "title": "Polícia Nacional detém 193 cidadãos em Luanda",
+      "url": "https://opais.ao/ultima_hora/policia-nacional-detem-193-cidadaos-em-luanda/",
+      "source": "O País",
+      "_key": "54d748f28d239ee3",
+      "score": 6,
+      "title_cn": "国家警察在罗安达抓获193名公民"
+    },
+    {
+      "title": "Milca Caquesse é a nova Governadora da província de Icolo e Bengo",
+      "url": "https://correiokianda.info/milca-caquesse-e-a-nova-governadora-da-provincia-de-icolo-e-bengo/",
+      "source": "Correio Kianda",
+      "_key": "a1e4b5aca94c20fb",
       "score": 5,
-      "title_cn": "卫生部为20名专业人员赴巴西和葡萄牙接受专科培训做准备"
+      "title_cn": "米尔卡·卡凯塞（Milca Caquesse）出任伊科洛和本格省新省长"
+    },
+    {
+      "title": "CFL transfere desembarque de passageiros para as plataformas da nova estação ferroviária",
+      "url": "https://correiokianda.info/cfl-transfere-desembarque-de-passageiros-para-as-plataformas-da-nova-estacao-ferroviaria/",
+      "source": "Correio Kianda",
+      "_key": "9cdb11ec340b9354",
+      "score": 5,
+      "title_cn": "安哥拉铁路公司将旅客下客点转移至新火车站站台"
+    },
+    {
+      "title": "Milca Cuesse Caquesse Americano é a nova governadora de Icolo e Bengo",
+      "url": "https://diariodosnegocios.com/milca-cuesse-caquesse-americano-e-a-nova-governadora-de-icolo-e-bengo/",
+      "source": "Diário dos Negócios",
+      "_key": "6e5d6a27d0bd5dc9",
+      "score": 5,
+      "title_cn": "米尔卡·奎塞·卡凯塞·美洲（Milca Cuesse Caquesse Americano）出任伊科洛和本格省新省长"
+    },
+    {
+      "title": "Conferência Nacional da Juventude angolana reúne 3.000 jovens e coloca burocracia no acesso ao financiamento na agenda do Governo",
+      "url": "https://forbesafricalusofona.com/conferencia-nacional-da-juventude-angolana-reune-3-000-jovens-e-coloca-burocracia-no-acesso-ao-financiamento-na-agenda-do-governo/",
+      "source": "Forbes África",
+      "_key": "d651d0b3cede08ea",
+      "score": 5,
+      "title_cn": "安哥拉全国青年会议汇聚3000名青年，将获取资金的官僚主义提上政府议程"
+    },
+    {
+      "title": "Município do Luquembo assegura 62% da produção nacional de arroz numa das safras agrícolas de Angola",
+      "url": "https://forbesafricalusofona.com/municipio-do-luquembo-assegura-62-da-producao-nacional-de-arroz-numa-das-safras-agricolas-de-angola/",
+      "source": "Forbes África",
+      "_key": "0f6607ade1a8a191",
+      "score": 5,
+      "title_cn": "卢肯博市在安哥拉的一个农业季节中保障了全国62%的大米产量"
+    },
+    {
+      "title": "António Guterres destaca transformação de Angola de beneficiário…",
+      "url": "https://holdonangola.com/antonio-guterres-destaca-transformacao-de-angola-de-beneficiario-a-promotor-da-paz/",
+      "source": "Hold On Angola",
+      "_key": "fd7f962a9801610a",
+      "score": 5,
+      "title_cn": "安东尼奥·古特雷斯（António Guterres）强调安哥拉已实现从受援国到……的转变"
+    },
+    {
+      "title": "Diário da República terá acesso gratuito à segunda e terceira séries em 2027",
+      "url": "https://holdonangola.com/diario-da-republica-tera-acesso-gratuito-a-segunda-e-terceira-series-em-2027/",
+      "source": "Hold On Angola",
+      "_key": "bb78a04069af6bb5",
+      "score": 5,
+      "title_cn": "共和国公报将于2027年开放第二和第三系列的免费查阅"
+    },
+    {
+      "title": "Angola fez progressos extraordinários em 50 anos, mas ainda há desafios – UNICEF",
+      "url": "https://jornaloguardiao.com/2026/12/14/angola-fez-progressos-extraordinarios-em-50-anos-mas-ainda-ha-desafios-unicef/",
+      "source": "Jornal O Guardião",
+      "_key": "617191e5185f7ea7",
+      "score": 5,
+      "title_cn": "联合国儿童基金会：安哥拉50年来取得非凡进步，但仍面临挑战"
+    },
+    {
+      "title": " Angola fez progressos extraordinários em 50 anos, mas ainda há desafios – UNICEF ",
+      "url": "",
+      "source": "Jornal O Guardião",
+      "_key": "t_0f2ff5cc001df0",
+      "score": 5,
+      "title_cn": "联合国儿童基金会：安哥拉50年来取得非凡进展，但挑战犹存"
+    },
+    {
+      "title": "Destaque Milca Caquesse nomeada governadora da província de Icolo e BengoO Presidente da República, João Lourenço, exonerou, hoje, Auzilio de Oliveira Martins Jacob, do cargo de governador da Província de Icolo e Bengo.",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701635/milca-caquesse-nomeada-governadora-da-prov%C3%ADncia-de-icolo-e-bengo",
+      "source": "Jornal de Angola",
+      "_key": "e5194335f0927a4b",
+      "score": 5,
+      "title_cn": "焦点：米尔卡·卡凯塞被任命为伊科洛和本格省省长。共和国总统若昂·洛伦索（João Lourenço）今天免去了奥齐利奥·德奥利维拉·马丁斯·雅各布（Auzilio de Oliveira Martin"
+    },
+    {
+      "title": "Sociedade Angola e Banco Mundial reforçam cooperação para investir nos cuidados primários de saúde ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701640/angola-e-banco-mundial-refor%C3%A7am-coopera%C3%A7%C3%A3o-para-investir-nos-cuidados-prim%C3%A1rios-de-sa%C3%BAde",
+      "source": "Jornal de Angola",
+      "_key": "9fcab5144fa8abb5",
+      "score": 5,
+      "title_cn": "社会：安哥拉与世界银行加强合作投资初级卫生保健"
+    },
+    {
+      "title": "Mundo WhatsApp, Instagram e Facebook registam falha mundial ",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/701637/whatsapp-instagram-e-facebook-registam-falha-mundial",
+      "source": "Jornal de Angola",
+      "_key": "fe6cb2fbbfce4577",
+      "score": 5,
+      "title_cn": "国际：WhatsApp、Instagram和Facebook出现全球性故障"
+    },
+    {
+      "title": "Economia Sonangol realiza simulacro de emergência no edifício-sede em Luanda ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701630/sonangol-realiza-simulacro-de-emerg%C3%AAncia-no-edif%C3%ADcio-sede-em-luanda",
+      "source": "Jornal de Angola",
+      "_key": "1a9dc58df132f2da",
+      "score": 5,
+      "title_cn": "经济：安哥拉国家石油公司在罗安达总部大楼举行紧急情况模拟演练"
+    },
+    {
+      "title": "Opinião / Há 16 horas Negociar, recuperar e controlar: o equilíbrio necessário na gestão do crédito malparado ",
+      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/701573/negociar-recuperar--e-controlar:-o-equil%C3%ADbrio-necess%C3%A1rio-na-gest%C3%A3o--do-cr%C3%A9dito-malparado",
+      "source": "Jornal de Angola",
+      "_key": "017ca898b3668f76",
+      "score": 5,
+      "title_cn": "观点/16小时前：谈判、回收与控制：不良贷款管理中必不可少的平衡"
+    },
+    {
+      "title": "Economia / Há 16 horas Bié: Camponeses apostam no cultivo da batata-rena ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701566/bi%C3%A9:-camponeses-apostam-no-cultivo-da-batata-rena",
+      "source": "Jornal de Angola",
+      "_key": "59bd197e37176b01",
+      "score": 5,
+      "title_cn": "经济/16小时前：比埃省：农民大力种植土豆"
+    },
+    {
+      "title": "PR nomeia Milca Cuesse Caquesse para o cargo de governadora...",
+      "url": "https://www.novojornal.co.ao/politica/detalhe/pr-nomeia-milca-cuesse-caquesse-ara-o-cargo-de-governadora-de-icolo-e-bengo-76668.html",
+      "source": "Novo Jornal",
+      "_key": "633dbdd17e847f0f",
+      "score": 5,
+      "title_cn": "总统任命米尔卡·奎塞·卡凯塞（Milca Cuesse Caquesse）为省长…"
+    },
+    {
+      "title": "Acidentes de viação provocam sete mortes e 16 feridos em Luanda",
+      "url": "https://opais.ao/ultima_hora/acidentes-de-viacao-provocam-sete-mortes-e-16-feridos-em-luanda/",
+      "source": "O País",
+      "_key": "e37b5661f587b0af",
+      "score": 5,
+      "title_cn": "罗安达交通事故造成7死16伤"
+    },
+    {
+      "title": "Casa dos Frescos inaugura décima loja e cria 60 postos de trabalho no Futungo",
+      "url": "https://opais.ao/ultima_hora/casa-dos-frescos-inaugura-decima-loja-e-cria-60-postos-de-trabalho-no-futungo/",
+      "source": "O País",
+      "_key": "45b8d86b3c32d943",
+      "score": 5,
+      "title_cn": "新鲜之家在富通戈开设第十家门店并创造60个就业岗位"
+    },
+    {
+      "title": "Bombeiros registam 24 mortes e 67 feridos em 123 ocorrências",
+      "url": "https://opais.ao/ultima_hora/bombeiros-registam-24-mortes-e-67-feridos-em-123-ocorrencias/",
+      "source": "O País",
+      "_key": "ca7c585a60e6580c",
+      "score": 5,
+      "title_cn": "消防部门在123起事故中录得24人死亡、67人受伤"
+    },
+    {
+      "title": "General ‘Dino’ investigado em Portugal por branqueamento de 400 milhões",
+      "url": "https://valoreconomico.co.ao/artigo/general-dino-investigado-em-portugal-por-branqueamento-de-400-milhoes",
+      "source": "Valor Económico",
+      "_key": "84a5473b67a4c69b",
+      "score": 5,
+      "title_cn": "将军“迪诺”（Dino）在葡萄牙因涉嫌洗钱4亿遭调查"
     }
   ]
 }
