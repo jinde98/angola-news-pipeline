@@ -1,184 +1,520 @@
 {
-  "date": "2026-12-16",
-  "total_new": 52,
-  "total_filtered": 22,
+  "date": "2026-12-17",
+  "total_new": 146,
+  "total_filtered": 64,
   "scored_by": "gemini-flash",
   "articles": [
     {
-      "title": "Alta do petróleo dispara trocas comerciais em 8,8 mil milhões USD",
-      "url": "https://expansao.co.ao/economia/detalhe/alta-do-petroleo-dispara-trocas-comerciais-em-88-mil-milhoes-usd-76615.html",
+      "title": "Qatar Energy entra no Bloco 28 com aquisição de 27,5% à Azule Energy",
+      "url": "https://expansao.co.ao/empresas/detalhe/qatar-energy-entra-no-bloco-28-com-aquisicao-de-275-a-azule-energy-76725.html",
       "source": "Expansão",
-      "_key": "58efec468918be20",
-      "score": 8,
-      "title_cn": "油价上涨推动贸易额飙升88亿美元"
+      "_key": "2a9d1626a378d245",
+      "score": 9,
+      "title_cn": "卡塔尔能源收购27.5%阿祖莱能源股份进军28区块"
     },
     {
-      "title": "OGE 2027: Angola prevê gastar 37,3 biliões de kwanzas, mas dívida continua a pesar",
-      "url": "https://forbesafricalusofona.com/oge-2027-angola-preve-gastar-373-bilioes-de-kwanzas-mas-divida-continua-a-pesar/",
-      "source": "Forbes África",
-      "_key": "d09d8245c5373fe5",
-      "score": 8,
-      "title_cn": "2027年国家预算：安哥拉预计支出3.73万亿宽扎，但债务负担依然沉重"
-    },
-    {
-      "title": "Governo persiste em pagar empréstimos feitos ao BNA com títulos...",
-      "url": "https://valoreconomico.co.ao/artigo/governo-persiste-em-pagar-emprestimos-feitos-ao-bna-com-titulos-da-divida-publica-em-violacao-a-lei",
-      "source": "Valor Económico",
-      "_key": "88db8037d8574a1e",
-      "score": 8,
-      "title_cn": "政府坚持以债券偿还向安哥拉国家银行（BNA）的借款..."
-    },
-    {
-      "title": "Governo lança plataforma que permite licenciamento comercial online em até...",
-      "url": "https://valoreconomico.co.ao/artigo/governo-lanca-plataforma-que-permite-licenciamento-comercial-online-em-ate-cinco-dias",
-      "source": "Valor Económico",
-      "_key": "ffe0d3baf272e960",
-      "score": 8,
-      "title_cn": "政府推出平台，实现商业执照在线审批最快可达..."
-    },
-    {
-      "title": "Fundos de companhias aéreas retidos em Angola sobem 34% para...",
-      "url": "https://valoreconomico.co.ao/artigo/fundos-de-companhias-aereas-retidos-em-angola-sobem-34-para-98-milhoes-usd",
-      "source": "Valor Económico",
-      "_key": "8f02b316be35b43f",
-      "score": 8,
-      "title_cn": "滞留安哥拉的航空公司资金大增34%至..."
-    },
-    {
-      "title": "Angola 'desperdiça' ganhos do petróleo com subsídios e salários",
-      "url": "https://valoreconomico.co.ao/artigo/angola-desperdica-ganhos-do-petroleo-com-subsidios-e-salarios",
-      "source": "Valor Económico",
-      "_key": "65913837d1c64c36",
-      "score": 8,
-      "title_cn": "安哥拉因补贴和薪资“浪费”石油收益"
-    },
-    {
-      "title": "Tribunal de Contas lidou com 511 processos de visto...",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/tribunal-de-contas-lidou-com-511-processos-de-visto-e-realizou-100-auditorias-este-ano-76718.html",
+      "title": "Luanda: Detido homem suspeito de assassinar a esposa...",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/luanda-detido-homem-suspeito-de-assassinar-a-esposa-a-facada-76742.html",
       "source": "Novo Jornal",
-      "_key": "88c2f2b4c4bd3b1c",
-      "score": 7,
-      "title_cn": "审计法院处理了511起签证案件..."
+      "_key": "79e17c06a6658f2c",
+      "score": 9,
+      "title_cn": "罗安达：男子被捕涉嫌杀害妻子"
     },
     {
-      "title": "O VALOR DO KUMBU: A BANCA ANGOLANA. FINANÇAS VERDES, A BANCA ANGOLANA JÁ PENSA NO CLIMA? RISCO CLIMÁTICO NAS CARTEIRAS, OBRIGAÇÕES VERDES E EXIGÊNCIAS DOS PARCEIROS INTERNACIONAIS. ",
-      "url": "https://marginal.co.ao/programas/o-valor-do-kumbu?ep=76712",
+      "title": "Projecto de modernização do Porto de Amboim avaliado em cerca de 500 milhões de dólares",
+      "url": "https://opais.ao/economia/projecto-de-modernizacao-do-porto-de-amboim-avaliado-em-cerca-de-500-milhoes-de-dolares/",
+      "source": "O País",
+      "_key": "9f1f09b8102da469",
+      "score": 9,
+      "title_cn": "阿姆博因港现代化项目估值约5亿美元"
+    },
+    {
+      "title": "Fim do gás russo na UE cria oportunidade para Angola...",
+      "url": "https://valoreconomico.co.ao/artigo/fim-do-gas-russo-na-ue-cria-oportunidade-para-angola-aumentar-vendas-de-gnl",
+      "source": "Valor Económico",
+      "_key": "013429cce702f719",
+      "score": 9,
+      "title_cn": "欧盟俄气终结为安哥拉创造机会"
+    },
+    {
+      "title": "Materiais de construção sobem 4,42% em Novembro",
+      "url": "https://correiokianda.info/materiais-de-construcao-sobem-novembro-2026/",
+      "source": "Correio Kianda",
+      "_key": "e1a5a65337856d14",
+      "score": 8,
+      "title_cn": "11月建筑材料价格涨4.42%"
+    },
+    {
+      "title": "Pai acusado de abusar sexualmente da filha de 15 anos na Lunda Norte",
+      "url": "https://correiokianda.info/pai-acusado-de-abusar-sexualmente-da-filha-de-15-anos-na-lunda-norte/",
+      "source": "Correio Kianda",
+      "_key": "86b78b6d5f674261",
+      "score": 8,
+      "title_cn": "北隆达省父亲被控性虐待15岁女儿"
+    },
+    {
+      "title": "CEO da Siemens Mobility recebido por João Lourenço na Cidade Alta",
+      "url": "https://diariodosnegocios.com/ceo-da-siemens-mobility-recebido-por-joao-lourenco-na-cidade-alta/",
+      "source": "Diário dos Negócios",
+      "_key": "dde082a0d40da005",
+      "score": 8,
+      "title_cn": "若昂·洛伦索在上城区接见西门子交通CEO"
+    },
+    {
+      "title": "O EXPLICADOR FISCAL: O IVA nas ofertas a clientes",
+      "url": "https://expansao.co.ao/gestao/detalhe/o-explicador-fiscal-o-iva-nas-ofertas-a-clientes-76721.html",
+      "source": "Expansão",
+      "_key": "e45affa6a26be0b5",
+      "score": 8,
+      "title_cn": "财政解释：客户报价中的增值税"
+    },
+    {
+      "title": "China e EUA reforçaram relações mas persistem desafios comerciais – analistas",
+      "url": "https://jornaloguardiao.com/2026/12/17/china-e-eua-reforcaram-relacoes-mas-persistem-desafios-comerciais-analistas/",
+      "source": "Jornal O Guardião",
+      "_key": "7e8199ca72a0b5a4",
+      "score": 8,
+      "title_cn": "中美加强关系但商业挑战仍存——分析师"
+    },
+    {
+      "title": " China e EUA reforçaram relações mas persistem desafios comerciais – analistas ",
+      "url": "",
+      "source": "Jornal O Guardião",
+      "_key": "t_50fd02d9436c51",
+      "score": 8,
+      "title_cn": "中美加强关系但商业挑战仍存——分析师"
+    },
+    {
+      "title": "Destaque Conselho Superior de Polícia avalia desafios da segurança públicaO Conselho Superior de Polícia realizou, esta quinta-feira, a sua reunião ordinária, em Luanda, sob orientação do ministro do Interior, Manuel Homem, para apreciar questões relacionadas com o funcionamento da Polícia Nacional e avaliar os actuais desafios da segurança pública.",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701846/conselho-superior-de-pol%C3%ADcia-avalia-desafios-da-seguran%C3%A7a-p%C3%BAblica",
+      "source": "Jornal de Angola",
+      "_key": "81d025c3cb2e503a",
+      "score": 8,
+      "title_cn": "高光：最高警察委员会评估公共安全挑战"
+    },
+    {
+      "title": "Destaque Centro Integrado de Segurança Pública recebe 50 viaturas e 18 motorizadasO Centro Integrado de Segurança Pública (CISP) recebeu, esta quinta-feira, 50 novas viaturas e 18 motorizadas, entregues pelo ministro do Interior, Manuel Homem, no quadro do reforço da capacidade operacional e da melhoria das condições de resposta às exigências da segurança pública.",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701852/centro-integrado-de-seguran%C3%A7a-p%C3%BAblica-recebe-50-viaturas-e-18-motorizadas",
+      "source": "Jornal de Angola",
+      "_key": "d3675c7fe3ddd3b6",
+      "score": 8,
+      "title_cn": "高光：公共安全综合中心接收50辆车辆和18辆摩托车"
+    },
+    {
+      "title": "Economia Michelle LaPoint nomeada directora-geral da Chevron para África Austral ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701853/michelle-lapoint-nomeada-directora-geral-da-chevron-para-%C3%A1frica-austral",
+      "source": "Jornal de Angola",
+      "_key": "d0552f6be34bde8b",
+      "score": 8,
+      "title_cn": "米歇尔·拉普恩特出任雪佛龙南部非洲总经理"
+    },
+    {
+      "title": "Economia Japoneses mobilizam USD 499,9 milhões ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701827/japoneses-mobilizam-usd-4999-milh%C3%B5es",
+      "source": "Jornal de Angola",
+      "_key": "96a93a1313f5f0d6",
+      "score": 8,
+      "title_cn": "日本人动员4.999亿美元"
+    },
+    {
+      "title": "Ministro do Interior ordena reforço das acções operativas...",
+      "url": "https://www.novojornal.co.ao/politica/detalhe/ministro-do-interior-ordena-reforco-das-accoes-operativas-para-reduzir-a-criminalidade-violenta-no-pais-76740.html",
       "source": "Novo Jornal",
-      "_key": "32c2e513fcfe487c",
-      "score": 7,
-      "title_cn": "宽扎的价值：安哥拉银行业。绿色金融，安哥拉银行业开始考虑气候问题了吗？投资组合中的气候风险、绿色债券及国际伙伴的要求。"
+      "_key": "416dccc42ab80385",
+      "score": 8,
+      "title_cn": "内政部长下令加强行动"
     },
     {
-      "title": "Contas de custódia na Bodiva disparam quase 298% no...",
-      "url": "https://valoreconomico.co.ao/artigo/contas-de-custodia-na-bodiva-disparam-quase-298-no-iii-trimestre",
-      "source": "Valor Económico",
-      "_key": "69bd59eea64866d8",
-      "score": 7,
-      "title_cn": "安哥拉证券交易所（Bodiva）托管账户暴增近298%..."
+      "title": "Luanda vai ganhar nova fábrica de lubrificantes com capacidade de 24 mil toneladas por ano",
+      "url": "https://opais.ao/economia/luanda-vai-ganhar-nova-fabrica-de-lubrificantes-com-capacidade-de-24-mil-toneladas-por-ano/",
+      "source": "O País",
+      "_key": "d3705eba0478f426",
+      "score": 8,
+      "title_cn": "罗安达将新建年产2.4万吨润滑油厂"
     },
     {
-      "title": "Luís Teles deixa liderança do Standard Bank Angola após mais...",
-      "url": "https://valoreconomico.co.ao/artigo/luis-teles-deixa-lideranca-do-standard-bank-angola-apos-mais-de-oito-anos-no-cargo",
-      "source": "Valor Económico",
-      "_key": "fdc18c1c5e28c3c0",
+      "title": "Porto do Lobito reforça controlo interno na contratação pública",
+      "url": "https://opais.ao/ultima_hora/porto-do-lobito-reforca-controlo-interno-na-contratacao-publica/",
+      "source": "O País",
+      "_key": "4d2317a0ee93e5c6",
+      "score": 8,
+      "title_cn": "洛比托港加强公共采购内部控制"
+    },
+    {
+      "title": "SILAC 2.0: alvará comercial digital sai em até 5 dias",
+      "url": "https://correiokianda.info/silac-2-0-licenciamento-comercial-digital/",
+      "source": "Correio Kianda",
+      "_key": "2b48f5b78958a796",
       "score": 7,
-      "title_cn": "路易斯·特莱斯（Luís Teles）卸任安哥拉标准银行行长职务..."
+      "title_cn": "SILAC 2.0：数字商业许可证5天内签发"
+    },
+    {
+      "title": "Três cidadãos cobravam oito mil kwanzas por falsas inscrições para emprego em Menongue",
+      "url": "https://correiokianda.info/tres-cidadaos-cobravam-oito-mil-kwanzas-por-falsas-inscricoes-para-emprego-em-menongue/",
+      "source": "Correio Kianda",
+      "_key": "0ad90eac00bd6371",
+      "score": 7,
+      "title_cn": "门农格三名公民因虚假就业报名收取8000宽扎"
     },
     {
       "title": "Governo fixa preços dos fertilizantes mas mantém-se o desafio da distribuição",
-      "url": "https://expansao.co.ao/angola/detalhe/governo-fixa-precos-dos-fertilizantes-mas-mantem-se-o-desafio-da-distribuicao-76631.html",
+      "url": "",
       "source": "Expansão",
-      "_key": "afddfcc44cc475da",
-      "score": 6,
-      "title_cn": "政府设定化肥价格，但分销挑战依然存在"
+      "_key": "t_e12555a4ed2bd3",
+      "score": 7,
+      "title_cn": "政府固定化肥价格但分销挑战依旧"
     },
     {
-      "title": "CMC defende maior literacia financeira para dinamizar mercado de capitais em Angola",
-      "url": "https://forbesafricalusofona.com/cmc-defende-maior-literacia-financeira-para-dinamizar-mercado-de-capitais-em-angola/",
-      "source": "Forbes África",
-      "_key": "e6c1534a2320ed9d",
-      "score": 6,
-      "title_cn": "安哥拉资本市场委员会（CMC）倡导提高金融素养以激活资本市场"
+      "title": "Access Bank e Africell lançam pequenos empréstimos pelo telemóvel até 80 mil Kz",
+      "url": "https://expansao.co.ao/empresas/detalhe/access-bank-e-africell-lancam-pequenos-emprestimos-pelo-telemovel-ate-80-mil-kz-76724.html",
+      "source": "Expansão",
+      "_key": "c72ed0485d4b2906",
+      "score": 7,
+      "title_cn": "Access银行和Africell推出最高8万宽扎手机小额贷款"
     },
     {
-      "title": "Cabinda: PN desmantela campo de cultivo de liamba com...",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/cabinda-pn-desmantela-campo-de-cultivo-de-liamba-com-mais-de-dois-hectares-76719.html",
+      "title": "PR autoriza acordo financeiro de 30 milhões de euros com austríaca Kommunalkredit",
+      "url": "https://jornaloguardiao.com/2026/12/17/pr-angolano-autoriza-acordo-financeiro-de-30-me-com-austriaca-kommunalkredit/",
+      "source": "Jornal O Guardião",
+      "_key": "6c8ac5f1f2b420a0",
+      "score": 7,
+      "title_cn": "总统批准与奥地利 Kommunalkredit 银行签署3000万欧元协议"
+    },
+    {
+      "title": " PR autoriza acordo financeiro de 30 milhões de euros com austríaca Kommunalkredit ",
+      "url": "",
+      "source": "Jornal O Guardião",
+      "_key": "t_d4c49cc11f00a8",
+      "score": 7,
+      "title_cn": "总统批准与奥地利 Kommunalkredit 银行签署3000万欧元协议"
+    },
+    {
+      "title": "Sociedade Angola e Coreia exploram oportunidades de cooperação ambiental ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701835/angola-e-coreia-exploram-oportunidades-de-coopera%C3%A7%C3%A3o-ambiental",
+      "source": "Jornal de Angola",
+      "_key": "4e929e435bcbfce4",
+      "score": 7,
+      "title_cn": "安哥拉与韩国探索环保合作机会"
+    },
+    {
+      "title": "Cooperação franco-angolana no ensino superior tecnológico alcança novo marco",
+      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/701797/coopera%C3%A7%C3%A3o-franco-angolana--no-ensino-superior-tecnol%C3%B3gico-alcan%C3%A7a-novo-marco",
+      "source": "Jornal de Angola",
+      "_key": "4dfe7ab7d40b49d1",
+      "score": 7,
+      "title_cn": "法安高等技术教育合作达到新里程碑"
+    },
+    {
+      "title": "Menos caixas, mais inclusão: o futuro financeiro de Angola está no telemóvelDurante muitos anos, medimos o progresso financeiro do país pelo número de caixas automáticos instalados, vulgo ATMs.",
+      "url": "https://www.jornaldeangola.ao/noticias/0/%20/701844/menos-caixas-mais-inclus%C3%A3o:-o-futuro-financeiro-de-angola-est%C3%A1-no-telem%C3%B3vel",
+      "source": "Jornal de Angola",
+      "_key": "3b4c8f6492b0f650",
+      "score": 7,
+      "title_cn": "更少ATM，更多包容：安哥拉金融未来在手机"
+    },
+    {
+      "title": "Forças de defesa e segurança realizam simulacro de...",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/forcas-de-defesa-e-seguranca-realizam-simulacro-de-ameaca-de-bomba-na-sala-de-embarque-do-aiaan-para-testar-prontidao-76773.html",
       "source": "Novo Jornal",
-      "_key": "8e524d7fd54378dc",
-      "score": 6,
-      "title_cn": "卡宾达：国家警察捣毁大麻种植园并缴获..."
+      "_key": "e259a2dd11fd50cd",
+      "score": 7,
+      "title_cn": "国防和安全部队进行演习"
     },
     {
-      "title": "Falso funcionário da Casa Militar do PR engendra burla...",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/falso-funcionario-da-casa-militar-do-pr-engendra-burla-de-515-milhoes-de-euros-76715.html",
-      "source": "Novo Jornal",
-      "_key": "539a7b1f9559dc15",
-      "score": 6,
-      "title_cn": "共和国总统军事办公室假官员策划诈骗..."
+      "title": "Incêndio de médias proporções atinge duas naves de uma fábrica no Sequele",
+      "url": "https://opais.ao/ultima_hora/incendio-de-medias-proporcoes-atinge-duas-naves-de-uma-fabrica-no-sequele/",
+      "source": "O País",
+      "_key": "baed85c3744ba8d8",
+      "score": 7,
+      "title_cn": "塞克勒一工厂两座厂房遭中等规模火灾"
     },
     {
-      "title": "Investimentos de empresas extractivas em responsabilidade social recuam mais de...",
-      "url": "https://valoreconomico.co.ao/artigo/investimentos-de-empresas-extractivas-em-responsabilidade-social-recuam-mais-de-46-15785",
+      "title": "Presidente da República recebe em audiência CEO da Siemens Mobility",
+      "url": "https://opais.ao/politica/presidente-da-republica-recebe-em-audiencia-ceo-da-siemens-mobility/",
+      "source": "O País",
+      "_key": "28828216a47b05b8",
+      "score": 7,
+      "title_cn": "共和国总统接见西门子交通CEO"
+    },
+    {
+      "title": "Falhas técnicas na ENDE impedem recargas eléctricas nos ATM e...",
+      "url": "https://valoreconomico.co.ao/artigo/falhas-tecnicas-na-ende-impedem-recargas-electricas-nos-atm-e-multicaixa-express",
       "source": "Valor Económico",
-      "_key": "f5336d82fc51de97",
+      "_key": "d38f4d8800a5d03b",
+      "score": 7,
+      "title_cn": "ENDE技术故障导致ATM无法充电"
+    },
+    {
+      "title": "Presidente da República autoriza financiamento de 35,4 milhões de euros para aquisição de pontes metálicas",
+      "url": "https://correiokianda.info/presidente-da-republica-autoriza-financiamento-de-354-milhoes-de-euros-para-aquisicao-de-pontes-metalicas/",
+      "source": "Correio Kianda",
+      "_key": "4dde940a6f466baa",
       "score": 6,
-      "title_cn": "采掘业企业在社会责任方面的投资下降超过..."
+      "title_cn": "共和国总统批准3.54亿欧元金属桥梁融资"
     },
     {
-      "title": "RDC retém exportações de 45 empresas mineiras por irregularidades no...",
-      "url": "https://valoreconomico.co.ao/artigo/rdc-retem-exportacoes-de-45-empresas-mineiras-por-irregularidades-no-consumo-de-combustivel",
-      "source": "Valor Económico",
-      "_key": "0424ab3bfbde67f5",
+      "title": "Músicos e fazedores de opinião destacam investimentos do Executivo no Projecto Quilonga Grande",
+      "url": "https://correiokianda.info/musicos-e-fazedores-de-opiniao-destacam-investimentos-do-executivo-no-projecto-quilonga-grande/",
+      "source": "Correio Kianda",
+      "_key": "029f491bd4d49e14",
       "score": 6,
-      "title_cn": "刚果（金）因违规扣留45家矿企出口货物..."
+      "title_cn": "音乐家和意见领袖强调政府在基隆加格兰德项目的投资"
     },
     {
-      "title": "Pescas manda retirar do portal público despacho de 91,3 milhões...",
-      "url": "https://valoreconomico.co.ao/artigo/pescas-manda-retirar-do-portal-publico-despacho-de-91-3-milhoes-de-kwanzas-apos-erro-administrativo",
-      "source": "Valor Económico",
-      "_key": "fd0b792dc960ee61",
+      "title": "BAI Europa desliga canais digitais após ciberataque em Portugal",
+      "url": "https://diariodosnegocios.com/bai-europa-desliga-canais-digitais-apos-ciberataque-em-portugal/",
+      "source": "Diário dos Negócios",
+      "_key": "cf181793dc68b6f3",
       "score": 6,
-      "title_cn": "渔业部下令从公共门户网站撤下9130万的批示..."
+      "title_cn": "BAI欧洲在葡萄牙遭网络攻击后关闭数字频道"
     },
     {
-      "title": "Justiça italiana arresta bens de 60 milhões de euros ligados a Jean-Claude Bastos de Morais",
-      "url": "https://forbesafricalusofona.com/justica-italiana-arresta-bens-de-60-milhoes-de-euros-ligados-a-jean-claude-bastos-de-morais/",
-      "source": "Forbes África",
-      "_key": "d3dcac8d082e0bd9",
-      "score": 5,
-      "title_cn": "意大利司法机关查封与让-克洛德·巴斯托斯·德莫赖斯（Jean-Claude Bastos de Morais）相关的6000万欧元资产"
+      "title": "Jornalistas e sociedade civil visitam projectos estruturantes do GovernoJornalistas, influenciadores de opinião, músicos e representantes da sociedade civil, realizaram, neste momento, uma visita de constatação a alguns projectos estruturantes do Executivo. ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701832/jornalistas-e-sociedade-civil-visitam-projectos-estruturantes-do-governo",
+      "source": "Jornal de Angola",
+      "_key": "4c89f03156c97001",
+      "score": 6,
+      "title_cn": "记者和公民社会参观政府结构性项目"
     },
     {
-      "title": "Tribunal de Contas de Angola conclui 52 auditorias e mantém 42 processos de responsabilidade financeira em tramitação",
-      "url": "https://forbesafricalusofona.com/fiscalizacao-das-contas-publicassponsabi/",
-      "source": "Forbes África",
-      "_key": "730544ff22979ce5",
-      "score": 5,
-      "title_cn": "安哥拉审计法院完成52项审计，并继续审理42起财政责任案件"
+      "title": "Política MIREX debate inserção de quadros angolanos em organizações internacionais ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701848/mirex-debate-inser%C3%A7%C3%A3o-de-quadros-angolanos-em-organiza%C3%A7%C3%B5es-internacionais",
+      "source": "Jornal de Angola",
+      "_key": "84fbb8a8bdf73848",
+      "score": 6,
+      "title_cn": "MIREX政策讨论安哥拉人员在国际组织的安置"
     },
     {
-      "title": "PGR lança guia de combate ao financiamento do terrorismo",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/pgr-lanca-guia-de-combate-ao-financiamento-do-terrorismo-76710.html",
+      "title": "Sociedade Centro Nacional de Desminagem avalia actividades e define estratégias ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701845/centro-nacional-de-desminagem-avalia-actividades-e-define-estrat%C3%A9gias",
+      "source": "Jornal de Angola",
+      "_key": "890bae34082f9fb8",
+      "score": 6,
+      "title_cn": "国家排雷中心协会评估活动并制定战略"
+    },
+    {
+      "title": "Sociedade Angola reduz em 59% evacuações médicas para o exterior ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701842/angola-reduz-em-59%25-evacua%C3%A7%C3%B5es-m%C3%A9dicas-para-o-exterior",
+      "source": "Jornal de Angola",
+      "_key": "c3297aa01cd79854",
+      "score": 6,
+      "title_cn": "安哥拉向国外医疗疏散减少59%"
+    },
+    {
+      "title": "Economia Angola conquista cinco prémios internacionais ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701830/angola-conquista-cinco-pr%C3%A9mios-internacionais",
+      "source": "Jornal de Angola",
+      "_key": "24ecf6f0b4e32e7b",
+      "score": 6,
+      "title_cn": "安哥拉经济赢得五个国际奖项"
+    },
+    {
+      "title": "KWANDA: quando a responsabilidade social transforma vidas",
+      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/701798/kwanda:-quando--a-responsabilidade-social-transforma-vidas",
+      "source": "Jornal de Angola",
+      "_key": "04d625aa88347838",
+      "score": 6,
+      "title_cn": "KWANDA：社会责任如何改变生活"
+    },
+    {
+      "title": "O valor que fica em Angola",
+      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/701796/o-valor-que-fica-em-angola",
+      "source": "Jornal de Angola",
+      "_key": "11ad2d61b0b941c9",
+      "score": 6,
+      "title_cn": "留在安哥拉的价值"
+    },
+    {
+      "title": "Última hora Presidente da Irlanda reconhece papel de Angola na resolução de conflitos em África",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701783/presidente-da-irlanda-reconhece-papel-de-angola-na-resolu%C3%A7%C3%A3o-de-conflitos-em-%C3%A1frica",
+      "source": "Jornal de Angola",
+      "_key": "125e2d27d7e9d8b6",
+      "score": 6,
+      "title_cn": "最新消息：爱尔兰总统承认安哥拉在非洲冲突解决中的作用"
+    },
+    {
+      "title": "Bengo: Dívida de mais de 600 milhões Kz condiciona abastecimento de energia ao município do Panguila",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/bengo-divida-de-mais-de-600-milhoes-kz-condiciona-abastecimento-de-energia-ao-municipio-do-panguila-76734.html",
       "source": "Novo Jornal",
-      "_key": "1d68655bb34c1646",
-      "score": 5,
-      "title_cn": "总检察长发布打击资助恐怖主义的指南"
+      "_key": "e3ebca47fc4b4f0c",
+      "score": 6,
+      "title_cn": "本戈省：6亿宽扎债务制约庞吉拉市供电"
     },
     {
-      "title": "Luanda: Mais de 950 efectivos do Serviço de Protecção Civil e Bombeiros promovidos",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/luanda-mais-de-950-efectivos-do-servico-de-proteccao-civil-e-bombeiros-promovidos-76706.html",
-      "source": "Novo Jornal",
-      "_key": "bc30081f14000ee6",
-      "score": 5,
-      "title_cn": "罗安达：950多名民防和消防局人员获得晋升"
+      "title": "Tribunal de Contas chumba 249 contas públicas e estreia auditorias externas em 2026",
+      "url": "https://opais.ao/reportagem/tribunal-de-contas-chumba-249-contas-publicas-e-estreia-auditorias-externas-em-2026/",
+      "source": "O País",
+      "_key": "eca6002684c4d421",
+      "score": 6,
+      "title_cn": "审计法院驳回249份公共账目并将于2026年首次开展外部审计"
     },
     {
-      "title": "Cuanza-Sul: Detidas vendedoras de carne que integravam rede de roubo de gado",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/cuanza-sul-detidas-vendedoras-de-carne-que-integravam-rede-de-roubo-de-gado-76709.html",
-      "source": "Novo Jornal",
-      "_key": "ce6d78c25feba231",
+      "title": "Angola e Argélia preparam cooperação nos domínios da Protecção Civil e Bombeiros",
+      "url": "https://opais.ao/politica/angola-e-argelia-preparam-cooperacao-nos-dominios-da-proteccao-civil-e-bombeiros/",
+      "source": "O País",
+      "_key": "b4811db2a551b42d",
+      "score": 6,
+      "title_cn": "安哥拉和阿尔及利亚准备在民防和消防领域合作"
+    },
+    {
+      "title": "Ministro do Interior apela à colaboração dos cidadãos na denúncia de crimes",
+      "url": "https://opais.ao/ultima_hora/ministro-do-interior-apela-a-colaboracao-dos-cidadaos-na-denuncia-de-crimes/",
+      "source": "O País",
+      "_key": "deb1d6483fb17e5d",
+      "score": 6,
+      "title_cn": "内政部长呼吁公民配合犯罪举报"
+    },
+    {
+      "title": "Angola lança Diário da República Online e SILAC 2.0 para reduzir burocracia",
+      "url": "https://opais.ao/politica/angola-lanca-diario-da-republica-online-e-silac-2-0-para-reduzir-burocracia/",
+      "source": "O País",
+      "_key": "9d387bac39ab1f2c",
+      "score": 6,
+      "title_cn": "安哥拉推出共和国日报在线版和SILAC 2.0以减少官僚主义"
+    },
+    {
+      "title": "VIVA Seguros rejeita ter comprado acções do BFA «por metade do preço»",
+      "url": "https://opais.ao/economia/viva-seguros-rejeita-ter-comprado-accoes-do-bfa-por-metade-do-preco/",
+      "source": "O País",
+      "_key": "30f52367ddb397a4",
+      "score": 6,
+      "title_cn": "VIVA保险公司否认以半价购买BFA银行股份"
+    },
+    {
+      "title": "Carlos Amorim Guerra lança livro sobre macroeconomia e sistema financeiro angolano",
+      "url": "https://correiokianda.info/carlos-amorim-guerra-lanca-livro-sobre-macroeconomia-e-sistema-financeiro-angolano/",
+      "source": "Correio Kianda",
+      "_key": "d43a1daedcea6ec1",
       "score": 5,
-      "title_cn": "南宽扎省：贩卖牛肉的女贩因涉嫌盗牛网络被捕"
+      "title_cn": "卡洛斯·阿莫林·格马拉出版安哥拉金融体系与宏观经济著作"
+    },
+    {
+      "title": "FIFA aprova 30 milhões de dólares para apoiar clubes africanos",
+      "url": "https://correiokianda.info/fifa-aprova-30-milhoes-de-dolares-para-apoiar-clubes-africanos/",
+      "source": "Correio Kianda",
+      "_key": "9cca44b78032ec26",
+      "score": 5,
+      "title_cn": "国际足联批准3000万美元支持非洲俱乐部"
+    },
+    {
+      "title": "Milca Caquesse toma posse como governadora do Icolo e Bengo e promete proximidade",
+      "url": "https://diariodosnegocios.com/milca-caquesse-toma-posse-como-governadora-do-icolo-e-bengo-e-promete-proximidade/",
+      "source": "Diário dos Negócios",
+      "_key": "3286d9a6dbd386b1",
+      "score": 5,
+      "title_cn": "米尔卡·卡凯斯就任伊科洛和本戈省省长并承诺亲民"
+    },
+    {
+      "title": "Dangote projecta império de refinação com nova unidade no Egipto",
+      "url": "https://expansao.co.ao/mundo/africa/detalhe/dangote-projecta-imperio-de-refinacao-com-nova-unidade-no-egipto-76726.html",
+      "source": "Expansão",
+      "_key": "c6e363cff5c683d3",
+      "score": 5,
+      "title_cn": "丹格特在埃及建新厂，打造炼油帝国"
+    },
+    {
+      "title": "Manuel Homem é visado em denúncias que levaram à detenção de activista em greve de fome e de sede há…",
+      "url": "https://holdonangola.com/manuel-homem-e-visado-em-denuncias-que-levaram-a-detencao-de-activista-em-greve-de-fome-e-de-sede-ha-13-dias/",
+      "source": "Hold On Angola",
+      "_key": "1bdb8d3a77547bf4",
+      "score": 5,
+      "title_cn": "曼努埃尔·霍姆面临指控，绝食抗议者及Sede被捕"
+    },
+    {
+      "title": "Guterres alerta para risco de escalada regional do conflito no Sudão",
+      "url": "https://jornaloguardiao.com/2026/12/17/guterres-alerta-para-risco-de-escalada-regional-do-conflito-no-sudao/",
+      "source": "Jornal O Guardião",
+      "_key": "e8d231b6972a66a9",
+      "score": 5,
+      "title_cn": "古特雷斯警告苏丹冲突有地区升级风险"
+    },
+    {
+      "title": " Guterres alerta para risco de escalada regional do conflito no Sudão ",
+      "url": "",
+      "source": "Jornal O Guardião",
+      "_key": "t_ccebccf0882023",
+      "score": 5,
+      "title_cn": "古特雷斯警告苏丹冲突有地区升级风险"
+    },
+    {
+      "title": "Destaque Presidente João Lourenço felicita Exército Angolano pelo 35.º aniversárioO Chefe de Estado, João Lourenço, felicitou, esta quinta-feira, o Exército Angolano, por ocasião do 35.º aniversário, que se assinala hoje, 17, enaltecendo a dedicação dos efectivos e o papel desempenhado na preservação da paz e da estabilidade nacional.",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701825/presidente-jo%C3%A3o-louren%C3%A7o-felicita-ex%C3%A9rcito-angolano-pelo-35.%C2%BA-anivers%C3%A1rio",
+      "source": "Jornal de Angola",
+      "_key": "932061cc0ea46e30",
+      "score": 5,
+      "title_cn": "若昂·洛伦索总统祝贺安哥拉军队35周年"
+    },
+    {
+      "title": "Política Embaixadores angolanos distinguidos na Nigéria ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701850/embaixadores-angolanos-distinguidos-na-nig%C3%A9ria",
+      "source": "Jornal de Angola",
+      "_key": "e3bc5cf98e181382",
+      "score": 5,
+      "title_cn": "政治：安哥拉大使在尼日利亚受表彰"
+    },
+    {
+      "title": "Política Mara Quiosa recebe estudantes angolanos na diáspora ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701847/mara-quiosa-recebe-estudantes-angolanos-na-di%C3%A1spora",
+      "source": "Jornal de Angola",
+      "_key": "dab0e86889960867",
+      "score": 5,
+      "title_cn": "政治：玛拉·基奥萨接待安哥拉侨民学生"
+    },
+    {
+      "title": "Mundo Guterres alerta para risco de escalada regional do conflito no Sudão ",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/701843/guterres-alerta-para-risco-de-escalada-regional-do-conflito-no-sud%C3%A3o",
+      "source": "Jornal de Angola",
+      "_key": "bd45f3e1834517a4",
+      "score": 5,
+      "title_cn": "世界：古特雷斯警告苏丹冲突有地区升级风险"
+    },
+    {
+      "title": "Luanda: Administração de Belas livra-se de obras e...",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/luanda-administracao-de-belas-livra-se-de-obras-e-cubatas-construidas-ilegalmente-em-area-reservada-ao-estado-76772.html",
+      "source": "Novo Jornal",
+      "_key": "948541019dd11650",
+      "score": 5,
+      "title_cn": "罗安达：Belas市政府甩掉工程……"
+    },
+    {
+      "title": "África: Guterres alerta para risco de escalada regional...",
+      "url": "https://www.novojornal.co.ao/internacional/detalhe/africa-guterres-alerta-para-risco-de-escalada-regional-do-conflito-no-sudao-e-denuncia-espiral-de-impunidade-no-mundo-76750.html",
+      "source": "Novo Jornal",
+      "_key": "943d3aa880905e41",
+      "score": 5,
+      "title_cn": "非洲：古特雷斯警告冲突有地区升级风险"
+    },
+    {
+      "title": "Detido 3.º subchefe da PN por matar a tiro homem na Huíla",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/detido-3-subchefe-da-pn-por-matar-a-tiro-homem-na-huila-76753.html",
+      "source": "Novo Jornal",
+      "_key": "a26917bf562e0b58",
+      "score": 5,
+      "title_cn": "安哥拉第三副警长因在威拉省枪杀男子被捕"
+    },
+    {
+      "title": "Detido agente da polícia acusado de matar cidadão durante desentendimento na Huíla",
+      "url": "https://opais.ao/ultima_hora/detido-agente-da-policia-acusado-de-matar-cidadao-durante-desentendimento-na-huila/",
+      "source": "O País",
+      "_key": "64abeea77b8acf1e",
+      "score": 5,
+      "title_cn": "安哥拉警察因在威拉省争执中杀人被捕"
+    },
+    {
+      "title": "O gestor do contrato na contratação pública em Angola: entre a imperatividade jurídica e a eficácia do gasto público",
+      "url": "https://opais.ao/opiniao/o-gestor-do-contrato-na-contratacao-publica-em-angola-entre-a-imperatividade-juridica-e-a-eficacia-do-gasto-publico/",
+      "source": "O País",
+      "_key": "454f9b59488ea1de",
+      "score": 5,
+      "title_cn": "安哥拉公共采购合同经理：法律强制性与公共支出效益之间"
+    },
+    {
+      "title": "Carrinho reforça compromisso com a capacitação técnica dos jovens",
+      "url": "https://opais.ao/ultima_hora/carrinho-reforca-compromisso-com-a-capacitacao-tecnica-dos-jovens/",
+      "source": "O País",
+      "_key": "583eb68467066173",
+      "score": 5,
+      "title_cn": "Carrinho加强青年技术培训承诺"
     }
   ]
 }
