@@ -1,357 +1,231 @@
 {
-  "date": "2026-12-18",
-  "total_new": 129,
-  "total_filtered": 50,
+  "date": "2026-12-19",
+  "total_new": 59,
+  "total_filtered": 32,
   "scored_by": "gemini-flash",
   "articles": [
     {
-      "title": "Economia Angola reafirma importância estratégica do Corredor do Lobito para comércio ",
-      "url": "https://www.jornaldeangola.ao/noticias/4/economia/701858/angola-reafirma-import%C3%A2ncia-estrat%C3%A9gica-do-corredor-do-lobito-para-com%C3%A9rcio",
-      "source": "Jornal de Angola",
-      "_key": "c38ee55d3958dbe7",
-      "score": 10
-    },
-    {
-      "title": "Passaporte electrónico emitido nos consulados de Angola em Lisboa e São Paulo",
-      "url": "https://opais.ao/politica/passaporte-electronico-emitido-nos-consulados-de-angola-em-lisboa-e-sao-paulo/",
-      "source": "O País",
-      "_key": "fc4f97eba5fbe437",
+      "title": "Angola integra estratégia dos EUA para investimentos em minerais críticos em África",
+      "url": "https://forbesafricalusofona.com/angola-integra-estrategia-dos-eua-para-investimentos-em-minerais-criticos-em-africa/",
+      "source": "Forbes África",
+      "_key": "3d44e7c3c72f8a84",
       "score": 9
     },
     {
-      "title": "Executivo lança Alvará Comercial Único e Diário da República Online para simplificar negócios",
-      "url": "https://diariodosnegocios.com/executivo-lanca-alvara-comercial-unico-e-diario-da-republica-online-para-simplificar-negocios/",
-      "source": "Diário dos Negócios",
-      "_key": "8665a23b0fb9a020",
-      "score": 8
-    },
-    {
-      "title": "QatarEnergy adquire 27,5% do Bloco 28 à Azule Energy",
-      "url": "https://diariodosnegocios.com/qatarenergy-adquire-275-do-bloco-28-a-azule-energy/",
-      "source": "Diário dos Negócios",
-      "_key": "d8518c39a75456fe",
-      "score": 8
-    },
-    {
-      "title": "Assembleia Nacional aprova OGE 2027 com medidas para dívidas do Estado e salários",
-      "url": "https://diariodosnegocios.com/assembleia-nacional-aprova-oge-2027-com-medidas-para-dividas-do-estado-e-salarios/",
-      "source": "Diário dos Negócios",
-      "_key": "c4ea556612b5df4c",
-      "score": 8
-    },
-    {
-      "title": "Executiva norte-americana da Chevron assume direcção regional para África Austral",
-      "url": "https://forbesafricalusofona.com/executiva-norte-americana-da-chevron-assume-direccao-regional-para-africa-austral/",
-      "source": "Forbes África",
-      "_key": "f2722811676708b0",
-      "score": 8
-    },
-    {
-      "title": "Angola e União Europeia reforçam coordenação estratégica para alinhar investimentos com prioridades nacionais",
-      "url": "https://forbesafricalusofona.com/angola-e-uniao-europeia-reforcam-coordenacao-estrategica-para-alinhar-investimentos-com-prioridades-nacionais/",
-      "source": "Forbes África",
-      "_key": "4a8c77e6ed8efbf1",
-      "score": 8
-    },
-    {
-      "title": "Reino Unido alerta cidadãos para riscos de segurança em Angola e desaconselha viagens não essenciais a determinadas regiões",
-      "url": "https://holdonangola.com/reino-unido-alerta-cidadaos-para-riscos-de-seguranca-em-angola-e-desaconselha-viagens-nao-essenciais-a-determinadas-regioes/",
-      "source": "Hold On Angola",
-      "_key": "aa612ef950cc67ae",
-      "score": 8
-    },
-    {
-      "title": "Shearwater amplia campanha sísmica 4D no Bloco 32 em Angola",
-      "url": "https://holdonangola.com/shearwater-amplia-campanha-sismica-4d-no-bloco-32-em-angola/",
-      "source": "Hold On Angola",
-      "_key": "fee0e04387686484",
-      "score": 8
-    },
-    {
-      "title": "QatarEnergy adquire participação de 27,5% no Bloco 28…",
-      "url": "https://holdonangola.com/qatarenergy-adquire-participacao-de-275-no-bloco-28-em-angola/",
-      "source": "Hold On Angola",
-      "_key": "f2a0f3e02dbf568c",
-      "score": 8
-    },
-    {
-      "title": "Chevron nomeia Michelle LaPoint directora-geral para a África…",
-      "url": "https://holdonangola.com/chevron-nomeia-michelle-lapoint-directora-geral-para-a-africa-austral/",
-      "source": "Hold On Angola",
-      "_key": "6f840102053823ae",
-      "score": 8
-    },
-    {
-      "title": "SIC desmantela rede de moto-taxistas envolvida em homicídios...",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/sic-desmantela-rede-de-moto-taxistas-envolvida-em-homicidios-e-assaltos-em-luanda---na-ultima-accao-roubaram-150-milhoes-kz-76789.html",
-      "source": "Novo Jornal",
-      "_key": "3b674dc2584a8574",
-      "score": 8
-    },
-    {
-      "title": "Detidos mais de 105 mil suspeitos de crimes diversos",
-      "url": "https://opais.ao/ultima_hora/detidos-mais-de-105-mil-suspeitos-de-crimes-diversos/",
-      "source": "O País",
-      "_key": "96e686ac8dea9493",
-      "score": 8
-    },
-    {
-      "title": "MIREX aposta no reforço da diplomacia económica e na captação de investimentos",
-      "url": "https://opais.ao/politica/mirex-aposta-no-reforco-da-diplomacia-economica-e-na-captacao-de-investimentos/",
-      "source": "O País",
-      "_key": "65a4b609552d9a7d",
-      "score": 8
-    },
-    {
-      "title": "EUA aprova restrições a veículos ligados à China por 15 anos",
-      "url": "https://opais.ao/mundo/eua-aprova-restricoes-a-veiculos-ligados-a-china-por-15-anos/",
-      "source": "O País",
-      "_key": "054f2b99386a67c9",
-      "score": 8
-    },
-    {
-      "title": "Ministério do Interior pretende reforçar eficiência e transparência no atendimento do SME",
-      "url": "https://correiokianda.info/ministerio-do-interior-pretende-reforcar-eficiencia-e-transparencia-no-atendimento-do-sme/",
-      "source": "Correio Kianda",
-      "_key": "03b7cd5bfa6e58a5",
-      "score": 7
-    },
-    {
-      "title": "Etu Energias vai produzir lubrificantes em Angola a partir de Fevereiro de 2027",
-      "url": "https://diariodosnegocios.com/etu-energias-vai-produzir-lubrificantes-em-angola-a-partir-de-fevereiro-de-2027/",
-      "source": "Diário dos Negócios",
-      "_key": "8961d5723c41d1b1",
-      "score": 7
-    },
-    {
-      "title": "Access Bank e Africell lançam pequenos empréstimos pelo telemóvel até 80 mil Kz",
+      "title": "Qatar Energy entra no Bloco 28 com aquisição de 27,5% à Azule Energy",
       "url": "",
       "source": "Expansão",
-      "_key": "t_f0ad44bb050c87",
-      "score": 7
+      "_key": "t_59dede29ee94bb",
+      "score": 8
     },
     {
-      "title": "OIM considera Angola um país acolhedor para os migrantesO chefe de missão da Organização Internacional para as Migrações (OIM) em Angola, David Martineau, considerou, esta sexta-feira, que o país tem demonstrado uma postura acolhedora em relação aos migrantes, destacando o nível de integração destes nas comunidades.",
-      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701886/oim-considera-angola-um-pa%C3%ADs-acolhedor-para-os-migrantes",
-      "source": "Jornal de Angola",
-      "_key": "28324a0c7d61960c",
-      "score": 7
+      "title": "Aço, betão e tijolos lideram subida dos preços dos materiais de construção em Angola – INE",
+      "url": "https://forbesafricalusofona.com/aco-betao-e-tijolos-lideram-subida-dos-precos-dos-materiais-de-construcao-em-angola-ine/",
+      "source": "Forbes África",
+      "_key": "81d8ae4fdfd6bdb1",
+      "score": 8
     },
     {
-      "title": "Polícia vai reestruturar Brigada de Segurança Escolar...",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/policia-vai-reestruturar-brigada-de-seguranca-escolar-com-mais-efectivos-e-meios-operacionais-76786.html",
-      "source": "Novo Jornal",
-      "_key": "f086eafd4ab56652",
-      "score": 7
-    },
-    {
-      "title": "Colisão entre camião e automóvel ligeiro faz cinco mortos no Bengo",
-      "url": "https://opais.ao/ultima_hora/colisao-entre-camiao-e-automovel-ligeiro-faz-cinco-mortos-no-bengo/",
+      "title": "Construir exige hoje o triplo do dinheiro que se gastava em Dezembro de 2018",
+      "url": "https://opais.ao/economia/construir-exige-hoje-o-triplo-do-dinheiro-que-se-gastava-em-dezembro-de-2018/",
       "source": "O País",
-      "_key": "a21a555c4e0f5b8f",
+      "_key": "f14dfeee4f1ef75c",
+      "score": 8
+    },
+    {
+      "title": "\"Se tivermos mais indústrias, conseguimos bloquear a importação de roupas. A moda faz milhões em qualquer parte do mundo\"",
+      "url": "https://expansao.co.ao/weekend/lifestyle/detalhe/se-tivermos-mais-industrias-conseguimos-bloquear-a-importacao-de-roupas-a-moda-faz-milhoes-em-qualquer-parte-do-mundo-76754.html",
+      "source": "Expansão",
+      "_key": "89c5cffb4d5acc6c",
       "score": 7
     },
     {
-      "title": "Quando uma chamada de táxi marca o início de uma corrida de dor e luto",
-      "url": "https://opais.ao/ultima_hora/quando-uma-chamada-de-taxi-marca-o-inicio-de-uma-corrida-de-dor-e-luto-2/",
+      "title": "Detidos cidadãos em posse de mais de 100 pedras de diamantes na Lunda-Norte",
+      "url": "https://opais.ao/ultima_hora/detidos-cidadaos-em-posse-de-mais-de-100-pedras-de-diamantes-na-lunda-norte/",
       "source": "O País",
-      "_key": "4dcddb0d6900a497",
+      "_key": "32ce6449a99f4c9c",
       "score": 7
     },
     {
-      "title": "Roteiro do MINTTICS destaca investimentos públicos que impactam a vida da população",
-      "url": "https://opais.ao/sociedade/roteiro-do-minttics-destaca-investimentos-publicos-que-impactam-a-vida-da-populacao/",
+      "title": "Ministro de Estado desafia juventude a aproveitar oportunidades na agricultura",
+      "url": "https://opais.ao/economia/ministro-de-estado-desafia-juventude-a-aproveitar-oportunidades-na-agricultura/",
       "source": "O País",
-      "_key": "09f2f017590adde0",
+      "_key": "86002cadae04eeb9",
       "score": 7
     },
     {
-      "title": "MININT destaca papel da Polícia Nacional na manutenção da ordem e segurança pública",
-      "url": "https://opais.ao/sociedade/minint-destaca-papel-da-policia-nacional-na-manutencao-da-ordem-e-seguranca-publica/",
+      "title": "Chery vence duas categorias na primeira edição do carro do ano angola",
+      "url": "https://opais.ao/economia/chery-vence-duas-categorias-na-primeira-edicao-do-carro-do-ano-angola/",
       "source": "O País",
-      "_key": "eca22b9d247b8ed0",
+      "_key": "61f8958891165784",
       "score": 7
     },
     {
-      "title": "João Lourenço destaca refinaria e novo aeroporto de Cabinda como marcos de desenvolvimento",
-      "url": "https://correiokianda.info/joao-lourenco-destaca-refinaria-e-novo-aeroporto-de-cabinda-como-marcos-de-desenvolvimento/",
+      "title": "Acidente de viação mata cinco pessoas no Bengo",
+      "url": "https://correiokianda.info/acidente-de-viacao-mata-cinco-pessoas-no-bengo/",
       "source": "Correio Kianda",
-      "_key": "c61e09f7aa75e616",
+      "_key": "b4812ef38da3a437",
       "score": 6
     },
     {
-      "title": "Só duas em cada 100 obras privadas são feitas por empresas",
-      "url": "https://expansao.co.ao/angola/detalhe/so-duas-em-cada-100-obras-privadas-sao-feitas-por-empresas-76732.html",
-      "source": "Expansão",
-      "_key": "02b518c6b95bf907",
-      "score": 6
-    },
-    {
-      "title": "Acesso a minerais em troca de convite para cimeira no G20",
-      "url": "https://expansao.co.ao/mundo/detalhe/acesso-a-minerais-em-troca-de-convite-para-cimeira-no-g20-76739.html",
-      "source": "Expansão",
-      "_key": "9ec37a0c521de5f6",
-      "score": 6
-    },
-    {
-      "title": "Destaque Construção de 11 centralidades e 12 urbanizações vai beneficiar mais jovensO Presidente da República, João Lourenço, anunciou, esta sexta-feira, em Luanda, que estão em curso obras de construção de 11 centralidades e 12 urbanizações, que vão beneficiar cerca de 39.607 cidadãos, maioritariamente jovens.",
-      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701891/constru%C3%A7%C3%A3o-de-11-centralidades-e-12-urbaniza%C3%A7%C3%B5es-vai-beneficiar-mais-jovens",
-      "source": "Jornal de Angola",
-      "_key": "0a0957c4418e9165",
-      "score": 6
-    },
-    {
-      "title": "Sociedade Hospital dos Queimados no Kilamba abre portas à imprensa e à sociedade civil ",
-      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701859/hospital-dos-queimados-no-kilamba-abre-portas-%C3%A0-imprensa-e-%C3%A0-sociedade-civil",
-      "source": "Jornal de Angola",
-      "_key": "d9d246b83a914cf8",
-      "score": 6
-    },
-    {
-      "title": "MIREX projecta uma diplomacia moderna e estratégica",
-      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/701890/mirex-projecta-uma-diplomacia-moderna-e-estrat%C3%A9gica",
-      "source": "Jornal de Angola",
-      "_key": "4c876e06ee6bdd3d",
-      "score": 6
-    },
-    {
-      "title": "Mais de 400 milhões de kwanzas desembolsados no Cunene no âmbito do Kwenda II",
-      "url": "https://opais.ao/ultima_hora/mais-de-400-milhoes-de-kwanzas-desembolsados-no-cunene-no-ambito-do-kwenda-ii/",
-      "source": "O País",
-      "_key": "570b448a718c7b5c",
-      "score": 6
-    },
-    {
-      "title": "Editorial: Sistemas agro-alimentares",
-      "url": "https://opais.ao/editorial/editorial-sistemas-agro-alimentares/",
-      "source": "O País",
-      "_key": "560fdb0ae2506ffa",
-      "score": 6
-    },
-    {
-      "title": "BPC suspende Transferência Express três dias após anunciar disponibilização do...",
-      "url": "https://valoreconomico.co.ao/artigo/bpc-suspende-transferencia-express-tres-dias-apos-anunciar-disponibilizacao-do-servico",
-      "source": "Valor Económico",
-      "_key": "e4cecba31a1e995f",
-      "score": 6
-    },
-    {
-      "title": "Congresso dos EUA aprova lei que proíbe importação e venda...",
-      "url": "https://valoreconomico.co.ao/artigo/congresso-dos-eua-aprova-lei-que-proibe-importacao-e-venda-de-carros-chineses-ate-2042",
-      "source": "Valor Económico",
-      "_key": "e99977490356a6bc",
-      "score": 6
-    },
-    {
-      "title": "Executivo apresenta balanço de 600 mil formações e sinaliza abertura à nova geração na liderança do país",
-      "url": "https://diariodosnegocios.com/executivo-apresenta-balanco-de-600-mil-formacoes-e-sinaliza-abertura-a-nova-geracao-na-lideranca-do-pais/",
+      "title": "Dívida de 52 milhões à ENDE deixa condomínio FILDA 2 sem luz e gera acusações de má gestão",
+      "url": "https://diariodosnegocios.com/divida-de-52-milhoes-a-ende-deixa-condominio-filda-2-sem-luz-e-gera-acusacoes-de-ma-gestao/",
       "source": "Diário dos Negócios",
-      "_key": "b3eea7ca495b0d4c",
+      "_key": "67d65444587eb26b",
+      "score": 6
+    },
+    {
+      "title": "LAM prevê novos atrasos e reprogramação de voos até Domingo devido a constrangimentos operacionais",
+      "url": "https://forbesafricalusofona.com/lam-preve-novos-atrasos-e-reprogramacao-de-voos-ate-domingo-devido-a-constrangimentos-operacionais/",
+      "source": "Forbes África",
+      "_key": "b3095cfb4f27780b",
+      "score": 6
+    },
+    {
+      "title": "João Lourenço: “O movimento migratório agravou a pressão sobre os centros urbanos”",
+      "url": "https://forbesafricalusofona.com/joao-lourenco-o-movimento-migratorio-agravou-a-pressao-sobre-os-centros-urbanos/",
+      "source": "Forbes África",
+      "_key": "e2e2665ba75a5ce6",
+      "score": 6
+    },
+    {
+      "title": "PR angolano destaca 15,7 mil milhões de kwanzas mobilizados pelo FUNEA para criação de mais de 53 mil empregos",
+      "url": "https://forbesafricalusofona.com/pr-angolano-destaca-157-mil-milhoes-de-kwanzas-mobilizados-pelo-funea-para-criacao-de-mais-de-53-mil-empregos/",
+      "source": "Forbes África",
+      "_key": "24ef6ec30903b4c9",
+      "score": 6
+    },
+    {
+      "title": "Mercado automóvel angolano prepara-se para receber dois novos modelos híbridos",
+      "url": "https://forbesafricalusofona.com/mercado-automovel-angolano-prepara-se-para-receber-dois-novos-modelos-hibridos/",
+      "source": "Forbes África",
+      "_key": "c1d88da1184d5bac",
+      "score": 6
+    },
+    {
+      "title": "Acidentes com minas provocaram este ano 11 mortos e 19 feridos em Angola",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/acidentes-com-minas-provocaram-este-ano-11-mortos-e-19-feridos-em-angola-76795.html",
+      "source": "Novo Jornal",
+      "_key": "4ce3a9b3548f337e",
+      "score": 6
+    },
+    {
+      "title": "Detido casal de jovens acusados de furtar recém-nascida num hospital em Cabinda",
+      "url": "https://opais.ao/ultima_hora/detido-casal-de-jovens-acusados-de-furtar-recem-nascida-num-hospital-em-cabinda/",
+      "source": "O País",
+      "_key": "4aaed5cc9704ee0f",
+      "score": 6
+    },
+    {
+      "title": "Camama ganha novo posto de abastecimento da Pumangol",
+      "url": "https://opais.ao/economia/camama-ganha-novo-posto-de-abastecimento-da-pumangol/",
+      "source": "O País",
+      "_key": "c1a4bb64b56df794",
+      "score": 6
+    },
+    {
+      "title": "Jovens debatem acesso ao financiamento e oportunidades no agronegócio",
+      "url": "https://opais.ao/politica/jovens-debatem-acesso-ao-financiamento-e-oportunidades-no-agronegocio/",
+      "source": "O País",
+      "_key": "017941c541b91676",
+      "score": 6
+    },
+    {
+      "title": "Executivo quer facilitar construção de casas pelos jovens através da autoconstrução dirigida",
+      "url": "https://correiokianda.info/executivo-quer-facilitar-construcao-de-casas-pelos-jovens-atraves-da-autoconstrucao-dirigida/",
+      "source": "Correio Kianda",
+      "_key": "3b6fb0adcdef6a4a",
       "score": 5
     },
     {
-      "title": "A qualidade da despesa pública é tão importante quanto a capacidade de arrecadar receitas",
+      "title": "CEAST defende justiça fiscal para combater desigualdades em Angola",
+      "url": "https://correiokianda.info/ceast-defende-justica-fiscal-para-combater-desigualdades-em-angola/",
+      "source": "Correio Kianda",
+      "_key": "7f08b1015a3bc18f",
+      "score": 5
+    },
+    {
+      "title": "        Politica6 horas atrás  João Lourenço assegura que famílias vítimas das cheias do Cavaco não foram esquecidas O Presidente da República, João Lourenço, assegurou que as famílias afectadas pelas cheias do rio Cavaco, na província de Benguela, continuam a merecer a atenção do...   ",
+      "url": "https://correiokianda.info/joao-lourenco-assegura-que-familias-vitimas-das-cheias-do-cavaco-nao-foram-esquecidas/",
+      "source": "Correio Kianda",
+      "_key": "3d8482419301a138",
+      "score": 5
+    },
+    {
+      "title": "Governo admite falhas na rede do INAMET apesar de 60 milhões de euros investidos",
+      "url": "https://diariodosnegocios.com/governo-admite-falhas-na-rede-do-inamet-apesar-de-60-milhoes-de-euros-investidos/",
+      "source": "Diário dos Negócios",
+      "_key": "4371d0f17655317c",
+      "score": 5
+    },
+    {
+      "title": "Linhas curtas duplicam despesas dos passageiros e provocam revolta",
+      "url": "https://expansao.co.ao/angola/detalhe/linhas-curtas-duplicam-despesas-dos-passageiros-e-provocam-revolta-76737.html",
+      "source": "Expansão",
+      "_key": "c8479f8a79427eb7",
+      "score": 5
+    },
+    {
+      "title": "Só duas em cada 100 obras privadas são feitas por empresas",
       "url": "",
       "source": "Expansão",
-      "_key": "t_58315b31b7931e",
+      "_key": "t_628ecb57f11efe",
       "score": 5
     },
     {
       "title": "Ordem dos Contabilistas paga dívida ao Banco Económico",
-      "url": "https://expansao.co.ao/empresas/detalhe/ordem-dos-contabilistas-paga-divida-ao-banco-economico-76762.html",
+      "url": "",
       "source": "Expansão",
-      "_key": "6d1c406007d75e32",
+      "_key": "t_f4bf6879f30220",
       "score": 5
     },
     {
-      "title": "MILAGRE OU MIRAGEM ?Fernandes WandaA qualidade da despesa pública é tão importante quanto a capacidade de arrecadar receitas",
-      "url": "https://expansao.co.ao/opiniao/detalhe/a-qualidade-da-despesa-publica-e-tao-importante-quanto-a-capacidade-de-arrecadar-receitas-76759.html",
-      "source": "Expansão",
-      "_key": "90c87ee8ebfbdacb",
-      "score": 5
-    },
-    {
-      "title": "CPLP debate reforço da cooperação em saúde e redução das desigualdades nos países-membros",
-      "url": "https://forbesafricalusofona.com/cplp-debate-reforco-da-cooperacao-em-saude-e-reducao-das-desigualdades-nos-paises-membros/",
+      "title": "Inteligência artificial obriga empresas a repensar os modelos de gestão, alerta especialista angolano",
+      "url": "https://forbesafricalusofona.com/inteligencia-artificial-obriga-empresas-a-repensar-os-modelos-de-gestao-alerta-especialista-angolano/",
       "source": "Forbes África",
-      "_key": "ffdb95dabb508d89",
+      "_key": "eb0380ca1da00640",
       "score": 5
     },
     {
-      "title": "Moçambique lança financiamento de 28,8 milhões de dólares para impulsionar agronegócio",
-      "url": "https://forbesafricalusofona.com/mocambique-lanca-financiamento-de-288-milhoes-de-dolares-para-impulsionar-agronegocio/",
+      "title": "Cabo Verde quer mobilizar linha de crédito de 100 milhões de euros para impulsionar setores produtivos",
+      "url": "https://forbesafricalusofona.com/cabo-verde-quer-mobilizar-linha-de-credito-de-100-milhoes-de-euros-para-impulsionar-setores-produtivos/",
       "source": "Forbes África",
-      "_key": "31fb326ea7e1ae57",
+      "_key": "d72bf7f234a9e868",
       "score": 5
     },
     {
-      "title": "Moçambique acolhe Cimeira Global de Investimento em Turismo em 2027",
-      "url": "https://forbesafricalusofona.com/mocambique-acolhe-cimeira-global-de-investimento-em-turismo-em-2027/",
+      "title": "CPLP acolhe lançamento de relatório da OCDE sobre gestão da dívida e transformação económica de África",
+      "url": "https://forbesafricalusofona.com/cplp-acolhe-lancamento-de-relatorio-da-ocde-sobre-gestao-da-divida-e-transformacao-economica-de-africa/",
       "source": "Forbes África",
-      "_key": "8c658d5001fd057e",
+      "_key": "e8858ede8b5898f4",
       "score": 5
     },
     {
-      "title": "Sociedade civil alerta para agravamento da situação dos direitos humanos em Angola",
-      "url": "https://holdonangola.com/sociedade-civil-alerta-para-agravamento-da-situacao-dos-direitos-humanos-em-angola/",
-      "source": "Hold On Angola",
-      "_key": "c0eb1e4380d1a14a",
-      "score": 5
-    },
-    {
-      "title": "Destaque Governo assegura formação de técnicos para operar infra-estruturas em CabindaO Presidente da República, João Lourenço, assegurou, hoje, que a formação de quadros para operar as infra-estruturas em construção no país, particularmente em Cabinda, está a decorrer em simultâneo com a execução dos projectos.",
-      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701892/governo-assegura-forma%C3%A7%C3%A3o-de-t%C3%A9cnicos-para-operar-infra-estruturas-em-cabinda",
-      "source": "Jornal de Angola",
-      "_key": "5992830b90ac85c1",
-      "score": 5
-    },
-    {
-      "title": "Sociedade Nuno caldas destaca investimento públicos no abastecimento de água e saúde ",
-      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701856/nuno-caldas-destaca-investimento-p%C3%BAblicos-no-abastecimento-de-%C3%A1gua-e-sa%C3%BAde",
-      "source": "Jornal de Angola",
-      "_key": "6561782059ee5951",
-      "score": 5
-    },
-    {
-      "title": "Preservar recursos para a produção",
-      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/701911/preservar-recursos-para--a-produ%C3%A7%C3%A3o",
-      "source": "Jornal de Angola",
-      "_key": "432bd081084b6fdd",
-      "score": 5
-    },
-    {
-      "title": "O dever de prestar contas",
-      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/701888/o-dever--de-prestar-contas",
-      "source": "Jornal de Angola",
-      "_key": "f18620736caf742f",
-      "score": 5
-    },
-    {
-      "title": "Entre as exigências do Estado e as dificuldades dos cidadãos",
-      "url": "https://opais.ao/opiniao/entre-as-exigencias-do-estado-e-as-dificuldades-dos-cidadaos/",
+      "title": "Polícia mobiliza mais de 600 efectivos para o jogo entre 1.º de Agosto e Raka do Kara",
+      "url": "https://opais.ao/ultima_hora/policia-mobiliza-mais-de-600-efectivos-para-o-jogo-entre-1-o-de-agosto-e-raka-do-kara/",
       "source": "O País",
-      "_key": "bd423c86e60122e6",
+      "_key": "b32108afa5d2ee24",
       "score": 5
     },
     {
-      "title": "Organização alerta para níveis preocupantes de impunidade policial em Angola...",
-      "url": "https://valoreconomico.co.ao/artigo/organizacao-alerta-para-niveis-preocupantes-de-impunidade-policial-em-angola-e-exige-inqueritos-independentes",
-      "source": "Valor Económico",
-      "_key": "383e8853fcbebc70",
+      "title": "Emprego, crédito e inclusão dominam expectativas dos jovens na Conferência Nacional",
+      "url": "https://opais.ao/politica/emprego-credito-e-inclusao-dominam-expectativas-dos-jovens-na-conferencia-nacional/",
+      "source": "O País",
+      "_key": "126c1502af920428",
       "score": 5
     },
     {
-      "title": "OMC cria painel para analisar tarifas adicionais impostas pelos EUA...",
-      "url": "https://valoreconomico.co.ao/artigo/omc-cria-painel-para-analisar-tarifas-adicionais-impostas-pelos-eua-ao-brasil",
-      "source": "Valor Económico",
-      "_key": "8b39920b2eafbaad",
+      "title": "PRODEL conquista prémio de Instituição Pública Líder do Ano",
+      "url": "https://opais.ao/ultima_hora/prodel-conquista-premio-de-instituicao-publica-lider-do-ano/",
+      "source": "O País",
+      "_key": "4bab0d15f99ae96e",
       "score": 5
     },
     {
-      "title": "Etiópia Poderá ser o quarto país africano a renegociar dívida...",
-      "url": "https://valoreconomico.co.ao/artigo/etiopia-podera-ser-o-quarto-pais-africano-a-renegociar-divida-ao-abrigo-do-quadro-comum-do-g20",
+      "title": "OIM destaca acolhimento e integração de migrantes em Angola",
+      "url": "https://valoreconomico.co.ao/artigo/oim-destaca-acolhimento-e-integracao-de-migrantes-em-angola",
       "source": "Valor Económico",
-      "_key": "7f23db2e35f654f3",
+      "_key": "1b63aed0264b2394",
       "score": 5
     }
   ]
