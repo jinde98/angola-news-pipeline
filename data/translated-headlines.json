@@ -1,40 +1,304 @@
 {
   "date": "2026-12-20",
-  "total_new": 13,
-  "total_filtered": 4,
+  "total_new": 154,
+  "total_filtered": 37,
   "scored_by": "gemini-flash",
   "articles": [
     {
-      "title": "Acesso a minerais em troca de convite para cimeira no G20",
-      "url": "",
-      "source": "Expansão",
-      "_key": "t_718ed36b0e0bcc",
+      "title": "Primeira remessa de cobre proveniente de Angola chega por via marítima aos EUA",
+      "url": "https://angola24horas.com/sociedade/item/35531-primeira-remessa-de-cobre-proveniente-de-angola-chega-por-via-maritima-aos-eua",
+      "source": "Angola 24 Horas",
+      "_key": "1e93b3f2291be182",
+      "score": 9,
+      "title_cn": "首批来自安哥拉的铜矿海运抵达美国"
+    },
+    {
+      "title": "Angola vendeu mais produtos não petrolíferos no primeiro semestre do que em todo 2025",
+      "url": "https://correiokianda.info/angola-vendeu-mais-produtos-nao-petroliferos-no-primeiro-semestre-do-que-em-todo-2025/",
+      "source": "Correio Kianda",
+      "_key": "bce1844d08829128",
+      "score": 9,
+      "title_cn": "安哥拉今年上半年非石油产品出口额已超2025年全年"
+    },
+    {
+      "title": "Sociedade Detidos sete suspeitos de roubar 150 milhões de kwanzas num shopping em Luanda ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702038/detidos-sete-suspeitos-de-roubar-150-milh%C3%B5es-de-kwanzas-num-shopping-em-luanda",
+      "source": "Jornal de Angola",
+      "_key": "b530ee3a149ed178",
+      "score": 9,
+      "title_cn": "罗安达一购物中心发生1.5亿宽扎抢劫案，7名嫌疑人被捕"
+    },
+    {
+      "title": "Angola arrisca mais endividamento e perda de reservas por adiar reformas, alerta FMI",
+      "url": "https://angola24horas.com/sociedade/item/35507-angola-arrisca-mais-endividamento-e-perda-de-reservas-por-adiar-reformas-alerta-fmi",
+      "source": "Angola 24 Horas",
+      "_key": "c1cd4c8f259cbf95",
+      "score": 8,
+      "title_cn": "国际货币基金组织警告：安哥拉因推迟改革面临债务增加和外汇储备流失风险"
+    },
+    {
+      "title": "FMI alerta que dívida da Sonangol dispara enquanto Estado acumula subsídios por pagar",
+      "url": "https://angola24horas.com/sociedade/item/35505-fmi-alerta-que-divida-da-sonangol-dispara-enquanto-estado-acumula-subsidios-por-pagar",
+      "source": "Angola 24 Horas",
+      "_key": "721dd6cd7477e523",
+      "score": 8,
+      "title_cn": "国际货币基金组织警告：国家累积未付补贴之际，国营石油公司债务飙升"
+    },
+    {
+      "title": "Inflação em Angola cai para 8,05% em Novembro e mantém-se abaixo dos dois dígitos",
+      "url": "https://angola24horas.com/economia/item/35461-inflacao-em-angola-cai-para-8-05-em-novembro-e-mantem-se-abaixo-dos-dois-digitos",
+      "source": "Angola 24 Horas",
+      "_key": "c3a2b0ebcd1a36e1",
+      "score": 8,
+      "title_cn": "安哥拉11月通胀率降至8.05%，保持在两位数以下"
+    },
+    {
+      "title": "PIB de Angola cresce 4,57% no terceiro trimestre de 2026 e atinge 34,48 biliões de kwanzas",
+      "url": "https://angola24horas.com/economia/item/35401-pib-de-angola-cresce-4-57-no-terceiro-trimestre-de-2026-e-atinge-34-48-bilioes-de-kwanzas",
+      "source": "Angola 24 Horas",
+      "_key": "efb7038f5d8bf445",
+      "score": 8,
+      "title_cn": "安哥拉2026年三季度GDP增长4.57%，达34.48万亿宽扎"
+    },
+    {
+      "title": "AGT ameaça penalizar empresas que não aderirem à facturação electrónica em 2027",
+      "url": "https://correiokianda.info/agt-ameaca-penalizar-empresas-que-nao-aderirem-a-facturacao-electronica-em-2027/",
+      "source": "Correio Kianda",
+      "_key": "93e14f136d5bbe39",
+      "score": 8,
+      "title_cn": "税收总局威胁处罚2027年未加入电子发票的企业"
+    },
+    {
+      "title": "Produção diamantífera atinge os 100 por centoOs níveis de produção da mina do Luele atingiram 100% da capacidade prevista, fruto da operacionalização efectiva de processos dinâmicos e sem interrupções ao longo do presente ano.",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702004/produ%C3%A7%C3%A3o-diamant%C3%ADfera-atinge-os-100-por-cento",
+      "source": "Jornal de Angola",
+      "_key": "0d2d9c9afd560bf2",
+      "score": 8,
+      "title_cn": "鲁埃莱矿区产能达到100%，动态流程高效运行无中断"
+    },
+    {
+      "title": "Economia / Há 13 horas Grupo Aurora investe na hotelaria no Lobito ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702006/grupo-aurora-investe-na-hotelaria-no-lobito",
+      "source": "Jornal de Angola",
+      "_key": "f8b7d9e608e1d82d",
+      "score": 8,
+      "title_cn": "经济 / 欧若拉集团投资洛比托酒店业"
+    },
+    {
+      "title": "Detido segurança privado acusado de tentativa de homicídio no Huambo",
+      "url": "https://opais.ao/ultima_hora/detido-seguranca-privado-acusado-de-tentativa-de-homicidio-no-huambo/",
+      "source": "O País",
+      "_key": "5d26b23953c6c3db",
+      "score": 8,
+      "title_cn": "万博省一名私人保安涉嫌谋杀未遂被捕"
+    },
+    {
+      "title": "Blinken agradece a João Lourenço por \"reformas democráticas e económicas\" em Angola",
+      "url": "https://angola24horas.com/nacional/item/25840-blinken-agradece-a-joao-lourenco-por-reformas-democraticas-e-economicas-em-angola",
+      "source": "Angola 24 Horas",
+      "_key": "bba8cfad32a82017",
       "score": 7,
-      "title_cn": "以矿产准入权换取G20峰会邀请函"
+      "title_cn": "布林肯感谢若昂·洛伦索（João Lourenço）对安哥拉“民主与经济改革”的支持"
     },
     {
-      "title": "IVA nas operações imobiliárias",
-      "url": "https://expansao.co.ao/opiniao/detalhe/iva-nas-operacoes-imobiliarias-76758.html",
+      "title": "Manuel Homem alerta: burlas informáticas e roubo de identidade entram na mira das forças de segurança",
+      "url": "https://angola24horas.com/component/k2/item/35529-manuel-homem-alerta-burlas-informaticas-e-roubo-de-identidade-entram-na-mira-das-forcas-de-seguranca",
+      "source": "Angola 24 Horas",
+      "_key": "a80f505bc5b46dac",
+      "score": 7,
+      "title_cn": "曼努埃尔·霍姆（Manuel Homem）警告：网络诈骗和身份盗窃成安保力量打击重点"
+    },
+    {
+      "title": "BNA impõe reservas adicionais de capital a seis bancos sistémicos a partir de 2027",
+      "url": "https://angola24horas.com/economia/item/35409-bna-impoe-reservas-adicionais-de-capital-a-seis-bancos-sistemicos-a-partir-de-2027",
+      "source": "Angola 24 Horas",
+      "_key": "2580b8e59fa63de8",
+      "score": 7,
+      "title_cn": "安哥拉国家银行自2027年起对六大系统性银行实施额外资本储备要求"
+    },
+    {
+      "title": "Unitel aprova distribuição mínima de 55% dos lucros e mantém participação de 36,9% no BFA",
+      "url": "https://angola24horas.com/economia/item/35379-unitel-aprova-distribuicao-minima-de-55-dos-lucros-e-mantem-participacao-de-36-9-no-bfa",
+      "source": "Angola 24 Horas",
+      "_key": "2074ae4eb1d03538",
+      "score": 7,
+      "title_cn": "Unitel aprova distribuiçã或两个lucros 55%和最低mantémç投身ã36.9%的或不能专家组"
+    },
+    {
+      "title": "Crédito malparado cresce 186 milhões USD apesar da descida da inflação e dos juros",
+      "url": "https://expansao.co.ao/empresas/detalhe/credito-malparado-cresce-186-milhoes-usd-apesar-da-descida-da-inflacao-e-dos-juros-76743.html",
       "source": "Expansão",
-      "_key": "94614f91f62f96d4",
-      "score": 6,
-      "title_cn": "房地产交易增值税"
+      "_key": "a2da2cf8ff3922db",
+      "score": 7,
+      "title_cn": "尽管通胀和利率下降，不良贷款仍增加1.86亿美元"
     },
     {
-      "title": "AGT regista emissão de 184 milhões de facturas…",
-      "url": "https://holdonangola.com/agt-regista-emissao-de-184-milhoes-de-facturas-electronicas-em-angola/",
-      "source": "Hold On Angola",
-      "_key": "85cfef14941c782b",
-      "score": 6,
-      "title_cn": "安哥拉总税务局（AGT）记录开具1.84亿张发票…"
+      "title": "Economia / Há 13 horas Feira dos Transportes quer atrair mais empresas ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702003/feira-dos-transportes-quer-atrair-mais-empresas",
+      "source": "Jornal de Angola",
+      "_key": "96ffdde08b6eec80",
+      "score": 7,
+      "title_cn": "经济 / 交通展旨在吸引更多企业参展"
     },
     {
-      "title": "RECREDIT e IGAPE assinam Contrato-Programa para o biénio",
-      "url": "https://holdonangola.com/recredit-e-igape-assinam-contrato-programa-para-o-bienio/",
-      "source": "Hold On Angola",
-      "_key": "cdc6fb567500ef40",
+      "title": "BPC recua e suspende Transferência Express três dias após anunciar o serviço",
+      "url": "https://angola24horas.com/sociedade/item/35537-bpc-recua-e-suspende-transferencia-express-tres-dias-apos-anunciar-o-servico",
+      "source": "Angola 24 Horas",
+      "_key": "e8498423c9f7ff7d",
+      "score": 6,
+      "title_cn": "安哥拉储蓄信贷银行（BPC）反悔，在宣布推出“快速转账”服务三天后暂停该业务"
+    },
+    {
+      "title": "Mais de 39 mil cidadãos vão beneficiar de 11 centralidades e 12 urbanizações em Angola - João Lourenço",
+      "url": "https://angola24horas.com/politica/item/35535-mais-de-39-mil-cidadaos-vao-beneficiar-de-11-centralidades-e-12-urbanizacoes-em-angola-joao-lourenco",
+      "source": "Angola 24 Horas",
+      "_key": "c69be345560f749e",
+      "score": 6,
+      "title_cn": "安哥拉逾3.9万名公民将受益于11个中央新城和12个城市化项目 —— 若昂·洛伦索（João Lourenço）"
+    },
+    {
+      "title": "Banco Mundial prepara novo financiamento para melhorar assistência médica em Angola",
+      "url": "https://angola24horas.com/sociedade/item/35504-banco-mundial-prepara-novo-financiamento-para-melhorar-assistencia-medica-em-angola",
+      "source": "Angola 24 Horas",
+      "_key": "79ba2d5b63cf2676",
+      "score": 6,
+      "title_cn": "世界银行正筹备新融资以改善安哥拉医疗援助"
+    },
+    {
+      "title": "15 bancos em Angola assumem compromisso de integrar riscos climáticos e sociais nos investimentos",
+      "url": "https://angola24horas.com/sociedade/item/35485-15-bancos-em-angola-assumem-compromisso-de-integrar-riscos-climaticos-e-sociais-nos-investimentos",
+      "source": "Angola 24 Horas",
+      "_key": "9ba9a92fe021a237",
+      "score": 6,
+      "title_cn": "安哥拉15家银行承诺将气候和社会风险纳入投资考量"
+    },
+    {
+      "title": "Industriais defendem redução dos preços dos materiais produzidos em Angola",
+      "url": "https://correiokianda.info/industriais-defendem-reducao-dos-precos-dos-materiais-produzidos-em-angola/",
+      "source": "Correio Kianda",
+      "_key": "71a99a1069308e43",
+      "score": 6,
+      "title_cn": "工业界呼吁降低安哥拉本土生产材料的价格"
+    },
+    {
+      "title": "Camião do lixo provoca queda de ponte em Cacuaco e deixa vários feridos",
+      "url": "https://correiokianda.info/camiao-do-lixo-provoca-queda-de-ponte-em-cacuaco-e-deixa-varios-feridos/",
+      "source": "Correio Kianda",
+      "_key": "4e7409055cd76741",
+      "score": 6,
+      "title_cn": "卡夸科垃圾车撞塌桥梁导致多人受伤"
+    },
+    {
+      "title": "“Estágio é trabalho e deve ser remunerado”, diz João Lourenço",
+      "url": "https://diariodosnegocios.com/estagio-e-trabalho-e-deve-ser-remunerado-diz-joao-lourenco/",
+      "source": "Diário dos Negócios",
+      "_key": "8acab2d8e1ba9bd5",
+      "score": 6,
+      "title_cn": "若昂·洛伦索（João Lourenço）表示：“实习也是工作，应当获得报酬”"
+    },
+    {
+      "title": "Lista cinzenta do GAFI dominou a agenda legislativa de 2026",
+      "url": "https://expansao.co.ao/angola/detalhe/lista-cinzenta-do-gafi-dominou-a-agenda-legislativa-de-2026-76735.html",
+      "source": "Expansão",
+      "_key": "e03b49d49b1fcfcd",
+      "score": 6,
+      "title_cn": "金融行动特别工作组（GAFI）灰名单主导2026年立法议程"
+    },
+    {
+      "title": "Camião desgovernado causa desabamento de ponte em Cacuaco e faz quatro feridosUma ponte cedeu, hoje, no município de Cacuaco, província de Luanda, alegadamente depois de um camião desgovernado ter atravessado a infra-estrutura, provocando quatro feridos, soube o JA Online de fonte oficiais.",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702041/cami%C3%A3o-desgovernado-causa-desabamento-de-ponte-em-cacuaco-e-faz-quatro-feridos",
+      "source": "Jornal de Angola",
+      "_key": "d594cdb748c41e04",
+      "score": 6,
+      "title_cn": "罗安达省卡夸科市失控卡车撞塌桥梁造成四人受伤"
+    },
+    {
+      "title": "Política José de Lima Massano desafia jovens angolanos a apostar no sector Agrícola ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701991/jos%C3%A9-de-lima-massano-desafia-jovens-angolanos-a-apostar-no-sector-agr%C3%ADcola",
+      "source": "Jornal de Angola",
+      "_key": "f366941bb724d4e7",
+      "score": 6,
+      "title_cn": "政治：若泽·德利马·马萨诺（José de Lima Massano）鼓励安哥拉青年投资农业部门"
+    },
+    {
+      "title": "Processo da Sonangol é um calendário político de João Lourenço para um terceiro mandato",
+      "url": "https://angola24horas.com/nacional/item/28715-processo-da-sonangol-e-um-calendario-politico-de-joao-lourenco-para-um-terceiro-mandato",
+      "source": "Angola 24 Horas",
+      "_key": "53ce4742c1922c7b",
       "score": 5,
-      "title_cn": "RECREDIT与IGAPE签署两年期项目合同"
+      "title_cn": "国营石油公司案件是若昂·洛伦索（João Lourenço）谋求第三任期的政治日历"
+    },
+    {
+      "title": "O destino dos milhões que saíram da Sonangol com o aval de Isabel dos Santos",
+      "url": "https://angola24horas.com/nacional/item/20186-o-destino-dos-milhoes-que-sairam-da-sonangol-com-o-aval-de-isabel-dos-santos",
+      "source": "Angola 24 Horas",
+      "_key": "86ee0e68db8ff390",
+      "score": 5,
+      "title_cn": "在伊莎贝尔·多斯·桑托斯（Isabel dos Santos）点头下流出国的数百万资金去向何方"
+    },
+    {
+      "title": "Metro de Luanda soma 12 anos de promessas e continua sem sair do papel – Nelito Ekuikui",
+      "url": "https://angola24horas.com/politica/item/35532-metro-de-luanda-soma-12-anos-de-promessas-e-continua-sem-sair-do-papel-nelito-ekuikui",
+      "source": "Angola 24 Horas",
+      "_key": "ab9abf0bb7c8e7e8",
+      "score": 5,
+      "title_cn": "罗安达轻轨项目空谈12年仍未落实 —— 内利托·埃库伊库伊（Nelito Ekuikui）"
+    },
+    {
+      "title": "MPLA aprova OGE 2027 com apoio de partidos da oposição e UNITA denuncia «sangria nacional»",
+      "url": "https://angola24horas.com/component/k2/item/35512-mpla-aprova-oge-2027-com-apoio-de-partidos-da-oposicao-e-unita-denuncia-sangria-nacional",
+      "source": "Angola 24 Horas",
+      "_key": "0d941a3ef329a4a6",
+      "score": 5,
+      "title_cn": "安人运在反对党支持下通过2027年国家预算法案，安盟谴责这是“国家大出血”"
+    },
+    {
+      "title": "Milca Caquesse promete investigar venda de terrenos nos Zangos",
+      "url": "https://correiokianda.info/milca-caquesse-promete-investigar-venda-de-terrenos-nos-zangos/",
+      "source": "Correio Kianda",
+      "_key": "1b2feacdf8b81ff4",
+      "score": 5,
+      "title_cn": "米尔卡·卡凯瑟（Milca Caquesse）承诺彻查赞戈斯土地买卖问题"
+    },
+    {
+      "title": "Jovens pedem ao Governo mais emprego, casas e acesso ao crédito",
+      "url": "https://correiokianda.info/jovens-pedem-ao-governo-mais-emprego-casas-e-acesso-ao-credito/",
+      "source": "Correio Kianda",
+      "_key": "c50f352b0168b0c0",
+      "score": 5,
+      "title_cn": "青年向政府请求更多就业、住房和信贷支持"
+    },
+    {
+      "title": "Executivo quer criar condições para facilitar acesso dos jovens ao emprego e à habitação",
+      "url": "https://correiokianda.info/executivo-quer-criar-condicoes-para-facilitar-acesso-dos-jovens-ao-emprego-e-a-habitacao/",
+      "source": "Correio Kianda",
+      "_key": "20fef3dcf685487c",
+      "score": 5,
+      "title_cn": "行政当局旨在创造条件，便利青年就业和获取住房"
+    },
+    {
+      "title": "Angola advoga acção concertada para paz duradoura na região Angola defende uma abordagem concertada, pragmática e orientada para resultados concretos face à complexidade dos desafios políticos, afirmou sábado, em Luanda, o secretário de Estado para a Defesa Nacional, Domingos Tchikanha.",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701998/angola-advoga-ac%C3%A7%C3%A3o-concertada-para-paz-duradoura-na-regi%C3%A3o-",
+      "source": "Jornal de Angola",
+      "_key": "1df88d2c2764e5c3",
+      "score": 5,
+      "title_cn": "安哥拉advoga acçã或为和平duradoura na regiã或安哥拉defende uma abordagem一致、务实和面向成果faceàcomplexidade两个挑战政治、afirm"
+    },
+    {
+      "title": "Sociedade Mais de 140 famílias recebem novas residências na urbanização do Coxi ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702040/mais-de-140-fam%C3%ADlias-recebem-novas-resid%C3%AAncias-na-urbaniza%C3%A7%C3%A3o-do-coxi",
+      "source": "Jornal de Angola",
+      "_key": "04a0088c0d4b114b",
+      "score": 5,
+      "title_cn": "社会 / 科克西城市化项目140多户家庭入住新居"
+    },
+    {
+      "title": "Sociedade Consignadas obras dos edifícios-sede da Polícia e Serviço de Protecção Civil ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702009/consignadas-obras-dos-edif%C3%ADcios-sede-da-pol%C3%ADcia-e-servi%C3%A7o-de-protec%C3%A7%C3%A3o-civil",
+      "source": "Jornal de Angola",
+      "_key": "b4b1359627b3644e",
+      "score": 5,
+      "title_cn": "社会 / 警察局及民防局总部大楼建设项目正式签约开工"
     }
   ]
 }

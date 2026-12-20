@@ -1,86 +1,932 @@
 {
   "date": "2026-12-20",
-  "total_extracted": 403,
-  "total_new": 13,
-  "total_existing": 390,
+  "total_extracted": 931,
+  "total_new": 154,
+  "total_existing": 777,
   "articles": [
     {
-      "title": "Acesso a minerais em troca de convite para cimeira no G20",
+      "title": "Líder da UNITA alerta para «candidatos a marionetes» e acusa sistema de preparar manipulação eleitoral",
+      "url": "https://angola24horas.com/component/k2/item/35541-lider-da-unita-alerta-para-candidatos-a-marionetes-e-acusa-sistema-de-preparar-manipulacao-eleitoral",
+      "source": "Angola 24 Horas",
+      "_key": "1c9fad70bc901515"
+    },
+    {
+      "title": "José Manuel Imbamba considera nomeação um reconhecimento da maturidade da Igreja Católica",
+      "url": "https://angola24horas.com/angola-24-horas-noticias/item/35499-jose-manuel-imbamba-considera-nomeacao-um-reconhecimento-da-maturidade-da-igreja-catolica",
+      "source": "Angola 24 Horas",
+      "_key": "9cd968b5a3c4f340"
+    },
+    {
+      "title": "Angola regista nascimento do primeiro bebé concebido por fertilização in vitro",
+      "url": "https://angola24horas.com/angola-24-horas-noticias/item/35488-angola-regista-nascimento-do-primeiro-bebe-concebido-por-fertilizacao-in-vitro",
+      "source": "Angola 24 Horas",
+      "_key": "29dc4a291d891243"
+    },
+    {
+      "title": "PR nomeia novos juízes para o Tribunal Constitucional e altera composição do Governo Provincial da Lunda-Sul",
+      "url": "https://angola24horas.com/angola-24-horas-noticias/item/35486-pr-nomeia-novos-juizes-para-o-tribunal-constitucional-e-altera-composicao-do-governo-provincial-da-lunda-sul",
+      "source": "Angola 24 Horas",
+      "_key": "437d6bcafc6e86de"
+    },
+    {
+      "title": "Graça Machel rejeita ligação a Venâncio Mondlane e questiona presença como testemunha em tribunal",
+      "url": "https://angola24horas.com/internacional/item/35479-graca-machel-rejeita-ligacao-a-venancio-mondlane-e-questiona-presenca-como-testemunha-em-tribunal",
+      "source": "Angola 24 Horas",
+      "_key": "de344d781fc4d1a1"
+    },
+    {
+      "title": "Advogados moçambicanos alertam para perigo de “diabolizar” manifestações",
+      "url": "https://angola24horas.com/internacional/item/35476-advogados-mocambicanos-alertam-para-perigo-de-diabolizar-manifestacoes",
+      "source": "Angola 24 Horas",
+      "_key": "b35261f23164f615"
+    },
+    {
+      "title": "Abel Chivukuvuku admite negociar com MPLA ou UNITA caso nenhum partido alcance maioria absoluta",
+      "url": "https://angola24horas.com/component/k2/item/35542-abel-chivukuvuku-admite-negociar-com-mpla-ou-unita-caso-nenhum-partido-alcance-maioria-absoluta",
+      "source": "Angola 24 Horas",
+      "_key": "3484afcd5fa91141"
+    },
+    {
+      "title": "Processo da Sonangol é um calendário político de João Lourenço para um terceiro mandato",
+      "url": "https://angola24horas.com/nacional/item/28715-processo-da-sonangol-e-um-calendario-politico-de-joao-lourenco-para-um-terceiro-mandato",
+      "source": "Angola 24 Horas",
+      "_key": "53ce4742c1922c7b"
+    },
+    {
+      "title": "Blinken agradece a João Lourenço por \"reformas democráticas e económicas\" em Angola",
+      "url": "https://angola24horas.com/nacional/item/25840-blinken-agradece-a-joao-lourenco-por-reformas-democraticas-e-economicas-em-angola",
+      "source": "Angola 24 Horas",
+      "_key": "bba8cfad32a82017"
+    },
+    {
+      "title": "\"MPLA pensa que o país é um quintal da sua propriedade\" - Adalberto Costa Júnior na CNN",
+      "url": "https://angola24horas.com/nacional/item/25040-mpla-pensa-que-o-pais-e-um-quintal-da-sua-propriedade-adalberto-costa-junior-na-cnn",
+      "source": "Angola 24 Horas",
+      "_key": "f36e92dd823f5644"
+    },
+    {
+      "title": "O destino dos milhões que saíram da Sonangol com o aval de Isabel dos Santos",
+      "url": "https://angola24horas.com/nacional/item/20186-o-destino-dos-milhoes-que-sairam-da-sonangol-com-o-aval-de-isabel-dos-santos",
+      "source": "Angola 24 Horas",
+      "_key": "86ee0e68db8ff390"
+    },
+    {
+      "title": "Últimas Notícias",
+      "url": "",
+      "source": "Angola 24 Horas",
+      "_key": "t_b5bf99f56958fa"
+    },
+    {
+      "title": "Destaques do dia",
+      "url": "",
+      "source": "Angola 24 Horas",
+      "_key": "t_70b1c12df61ee5"
+    },
+    {
+      "title": "Artigos de Opinião",
+      "url": "",
+      "source": "Angola 24 Horas",
+      "_key": "t_c0eb8725269c27"
+    },
+    {
+      "title": "Politica Angolana",
+      "url": "",
+      "source": "Angola 24 Horas",
+      "_key": "t_0adfea9a4130a1"
+    },
+    {
+      "title": "Actualidade",
+      "url": "",
+      "source": "Angola 24 Horas",
+      "_key": "t_7403df137ff71a"
+    },
+    {
+      "title": "DESTAQUES DA SEMANA",
+      "url": "",
+      "source": "Angola 24 Horas",
+      "_key": "t_60e3743965aa04"
+    },
+    {
+      "title": "Mais Lidas",
+      "url": "",
+      "source": "Angola 24 Horas",
+      "_key": "t_677300318c4454"
+    },
+    {
+      "title": "Últimos vídeos",
+      "url": "",
+      "source": "Angola 24 Horas",
+      "_key": "t_311d6000821b1d"
+    },
+    {
+      "title": "Início",
+      "url": "https://angola24horas.com/",
+      "source": "Angola 24 Horas",
+      "_key": "984174ca49f9e08a"
+    },
+    {
+      "title": "Nacional",
+      "url": "https://angola24horas.com/mais/mais-categorias/nacional",
+      "source": "Angola 24 Horas",
+      "_key": "9ec611d86bd2edf2"
+    },
+    {
+      "title": "Ciência & tecnologia",
+      "url": "https://angola24horas.com/mais/mais-categorias/ciencia-tecnologia",
+      "source": "Angola 24 Horas",
+      "_key": "ed34cc10f2750e9f"
+    },
+    {
+      "title": "Entretenimento",
+      "url": "https://angola24horas.com/mais/mais-categorias/entretenimento",
+      "source": "Angola 24 Horas",
+      "_key": "8d97c2565e3a1112"
+    },
+    {
+      "title": "Lifestyle",
+      "url": "https://angola24horas.com/mais/mais-categorias/lifestyle",
+      "source": "Angola 24 Horas",
+      "_key": "83d4fe8109049cc4"
+    },
+    {
+      "title": "Culinária",
+      "url": "https://angola24horas.com/mais/mais-categorias/culinaria",
+      "source": "Angola 24 Horas",
+      "_key": "60e0a9b690a57025"
+    },
+    {
+      "title": "PESQUISAR",
+      "url": "https://angola24horas.com/mais/2019-06-25-19-46-12/pesquisar",
+      "source": "Angola 24 Horas",
+      "_key": "6672ae211ccceb3e"
+    },
+    {
+      "title": "Nosso Contatos",
+      "url": "https://angola24horas.com/mais/2019-06-25-19-46-12/nosso-contatos",
+      "source": "Angola 24 Horas",
+      "_key": "941625b28db12532"
+    },
+    {
+      "title": "Marcolino Moco desmonta euforia na oposição e avisa que derrotar o MPLA não será tarefa fácil",
+      "url": "https://angola24horas.com/politica/item/35540-marcolino-moco-desmonta-euforia-na-oposicao-e-avisa-que-derrotar-o-mpla-nao-sera-tarefa-facil",
+      "source": "Angola 24 Horas",
+      "_key": "2181672ad180ab03"
+    },
+    {
+      "title": "A democracia não se constrói com arrogância: o respeito pela diferença é um imperativo político",
+      "url": "https://angola24horas.com/opiniao/item/35539-a-democracia-nao-se-constroi-com-arrogancia-o-respeito-pela-diferenca-e-um-imperativo-politico",
+      "source": "Angola 24 Horas",
+      "_key": "79d74a3e63620651"
+    },
+    {
+      "title": "BPC recua e suspende Transferência Express três dias após anunciar o serviço",
+      "url": "https://angola24horas.com/sociedade/item/35537-bpc-recua-e-suspende-transferencia-express-tres-dias-apos-anunciar-o-servico",
+      "source": "Angola 24 Horas",
+      "_key": "e8498423c9f7ff7d"
+    },
+    {
+      "title": "Adalberto Costa Júnior acusa MPLA de criar um sistema governativo que perpetua a pobreza em Angola",
+      "url": "https://angola24horas.com/politica/item/35536-adalberto-costa-junior-acusa-mpla-de-criar-um-sistema-governativo-que-perpetua-a-pobreza-em-angola",
+      "source": "Angola 24 Horas",
+      "_key": "fc9c50ea4f2b7b52"
+    },
+    {
+      "title": "Mais de 39 mil cidadãos vão beneficiar de 11 centralidades e 12 urbanizações em Angola - João Lourenço",
+      "url": "https://angola24horas.com/politica/item/35535-mais-de-39-mil-cidadaos-vao-beneficiar-de-11-centralidades-e-12-urbanizacoes-em-angola-joao-lourenco",
+      "source": "Angola 24 Horas",
+      "_key": "c69be345560f749e"
+    },
+    {
+      "title": "Portugal recusa apoio consular a Carlos São Vicente por ter também nacionalidade angolana",
+      "url": "https://angola24horas.com/sociedade/item/35534-portugal-recusa-apoio-consular-a-carlos-sao-vicente-por-ter-tambem-nacionalidade-angolana",
+      "source": "Angola 24 Horas",
+      "_key": "89fa67ab41f1480a"
+    },
+    {
+      "title": "Analista acusa Abel Chivukuvuku de procurar benefícios próprios ao admitir partilhar o poder com o MPLA",
+      "url": "https://angola24horas.com/politica/item/35533-analista-acusa-abel-chivukuvuku-de-procurar-beneficios-proprios-ao-admitir-partilhar-o-poder-com-o-mpla",
+      "source": "Angola 24 Horas",
+      "_key": "75d3e60731142c72"
+    },
+    {
+      "title": "Metro de Luanda soma 12 anos de promessas e continua sem sair do papel – Nelito Ekuikui",
+      "url": "https://angola24horas.com/politica/item/35532-metro-de-luanda-soma-12-anos-de-promessas-e-continua-sem-sair-do-papel-nelito-ekuikui",
+      "source": "Angola 24 Horas",
+      "_key": "ab9abf0bb7c8e7e8"
+    },
+    {
+      "title": "Ala de Nimi-a-Simbi desafia crise na FNLA e indica Kafuidiko Dom Manuel como cabeça de lista para 2027",
+      "url": "https://angola24horas.com/component/k2/item/35538-ala-de-nimi-a-simbi-desafia-crise-na-fnla-e-indica-kafuidiko-dom-manuel-como-cabeca-de-lista-para-2027",
+      "source": "Angola 24 Horas",
+      "_key": "bd0b1b42d63a934a"
+    },
+    {
+      "title": "Manuel Homem alerta: burlas informáticas e roubo de identidade entram na mira das forças de segurança",
+      "url": "https://angola24horas.com/component/k2/item/35529-manuel-homem-alerta-burlas-informaticas-e-roubo-de-identidade-entram-na-mira-das-forcas-de-seguranca",
+      "source": "Angola 24 Horas",
+      "_key": "a80f505bc5b46dac"
+    },
+    {
+      "title": "João Lourenço alerta novos juízes do Constitucional para responsabilidade nas eleições de 2027",
+      "url": "https://angola24horas.com/component/k2/item/35520-joao-lourenco-alerta-novos-juizes-do-constitucional-para-responsabilidade-nas-eleicoes-de-2027",
+      "source": "Angola 24 Horas",
+      "_key": "4482aa15030d0446"
+    },
+    {
+      "title": "MPLA aprova OGE 2027 com apoio de partidos da oposição e UNITA denuncia «sangria nacional»",
+      "url": "https://angola24horas.com/component/k2/item/35512-mpla-aprova-oge-2027-com-apoio-de-partidos-da-oposicao-e-unita-denuncia-sangria-nacional",
+      "source": "Angola 24 Horas",
+      "_key": "0d941a3ef329a4a6"
+    },
+    {
+      "title": "Jornal belga revela alegada apreensão de 446 milhões de euros em residência ligada a Félix Tshisekedi",
+      "url": "https://angola24horas.com/component/k2/item/35508-jornal-belga-revela-alegada-apreensao-de-446-milhoes-de-euros-em-residencia-ligada-a-felix-tshisekedi",
+      "source": "Angola 24 Horas",
+      "_key": "88724aed4dbcbfb7"
+    },
+    {
+      "title": "Portugal investiga general Dino por suspeitas de branqueamento de mais de 400 milhões de euros",
+      "url": "https://angola24horas.com/component/k2/item/35506-portugal-investiga-general-dino-por-suspeitas-de-branqueamento-de-mais-de-400-milhoes-de-euros",
+      "source": "Angola 24 Horas",
+      "_key": "0f2495bd2838d4c8"
+    },
+    {
+      "title": "João Lourenço aperta controlo sobre o MPLA e reforça influência nos tribunais antes das eleições de 2027",
+      "url": "https://angola24horas.com/opiniao/item/35527-joao-lourenco-aperta-controlo-sobre-o-mpla-e-reforca-influencia-nos-tribunais-antes-das-eleicoes-de-2027",
+      "source": "Angola 24 Horas",
+      "_key": "7bc9cd19a4a677c7"
+    },
+    {
+      "title": "A vantagem da bicefalia no contexto da transição geracional",
+      "url": "https://angola24horas.com/opiniao/item/35523-a-vantagem-da-bicefalia-no-contexto-da-transicao-geracional",
+      "source": "Angola 24 Horas",
+      "_key": "83f47dd191c5dbcd"
+    },
+    {
+      "title": "10 de Dezembro: Dia Internacional dos Direitos Humanos",
+      "url": "https://angola24horas.com/opiniao/item/35496-10-de-dezembro-dia-internacional-dos-direitos-humanos",
+      "source": "Angola 24 Horas",
+      "_key": "4eabf3d796260e3f"
+    },
+    {
+      "title": "«A máquina do MPLA está pronta»: Manuel Homem arrisca ficar na sombra do partido na corrida a 2027",
+      "url": "https://angola24horas.com/opiniao/item/35494-a-maquina-do-mpla-esta-pronta-manuel-homem-arrisca-ficar-na-sombra-do-partido-na-corrida-a-2027",
+      "source": "Angola 24 Horas",
+      "_key": "b3a31b6be3ccdd6e"
+    },
+    {
+      "title": "Manuel Homem é um miúdo na praça política angolana à lutar contra tubarões e titãs",
+      "url": "https://angola24horas.com/opiniao/item/35492-manuel-homem-e-um-miudo-na-praca-politica-angolana-a-lutar-contra-tubaroes-e-titas",
+      "source": "Angola 24 Horas",
+      "_key": "38b2c2fd7e6b4361"
+    },
+    {
+      "title": "JLo: uma jogada de mestre que superou José Eduardo dos Santos",
+      "url": "https://angola24horas.com/opiniao/item/35481-jlo-uma-jogada-de-mestre-que-superou-jose-eduardo-dos-santos",
+      "source": "Angola 24 Horas",
+      "_key": "4b12baff9584abd3"
+    },
+    {
+      "title": "Isabel dos Santos: Disciplina, ordem, e organização são iguais à metade do trabalho feito",
+      "url": "https://angola24horas.com/opiniao/item/35465-isabel-dos-santos-disciplina-ordem-e-organizacao-sao-iguais-a-metade-do-trabalho-feito",
+      "source": "Angola 24 Horas",
+      "_key": "f1384d55a31047da"
+    },
+    {
+      "title": "MPLA, o único partido em Angola que recusa múltiplas candidaturas para sua liderança",
+      "url": "https://angola24horas.com/opiniao/item/35455-mpla-o-unico-partido-em-angola-que-recusa-multiplas-candidaturas-para-sua-lideranca",
+      "source": "Angola 24 Horas",
+      "_key": "ee130a57f94bba9e"
+    },
+    {
+      "title": "João Lourenço não terá garantias de que Manuel Homem seguirá a sua vontade – analista",
+      "url": "https://angola24horas.com/politica/item/35530-joao-lourenco-nao-tera-garantias-de-que-manuel-homem-seguira-a-sua-vontade-analista",
+      "source": "Angola 24 Horas",
+      "_key": "b1f719ca426aac0c"
+    },
+    {
+      "title": "Presidente do TC alerta novos juízes: direitos dos cidadãos devem prevalecer nas decisões",
+      "url": "https://angola24horas.com/politica/item/35524-presidente-do-tc-alerta-novos-juizes-direitos-dos-cidadaos-devem-prevalecer-nas-decisoes",
+      "source": "Angola 24 Horas",
+      "_key": "70737ba3592234cb"
+    },
+    {
+      "title": "SIC e DIIP dizem desconhecer queixa sobre desaparecimento de secretário provincial da FNLA no Moxico",
+      "url": "https://angola24horas.com/politica/item/35525-sic-e-diip-dizem-desconhecer-queixa-sobre-desaparecimento-de-secretario-provincial-da-fnla-no-moxico",
+      "source": "Angola 24 Horas",
+      "_key": "0ca5281ebb4e8c9d"
+    },
+    {
+      "title": "Entrada de antigo dirigente do MPLA no TC levanta dúvidas sobre independência da justiça eleitoral",
+      "url": "https://angola24horas.com/politica/item/35519-entrada-de-antigo-dirigente-do-mpla-no-tc-levanta-duvidas-sobre-independencia-da-justica-eleitoral",
+      "source": "Angola 24 Horas",
+      "_key": "c284714836c3edd3"
+    },
+    {
+      "title": "Primeira remessa de cobre proveniente de Angola chega por via marítima aos EUA",
+      "url": "https://angola24horas.com/sociedade/item/35531-primeira-remessa-de-cobre-proveniente-de-angola-chega-por-via-maritima-aos-eua",
+      "source": "Angola 24 Horas",
+      "_key": "1e93b3f2291be182"
+    },
+    {
+      "title": "Governo promete alargar sistema de alerta de desastres naturais a 45% da população",
+      "url": "https://angola24horas.com/sociedade/item/35522-governo-promete-alargar-sistema-de-alerta-de-desastres-naturais-a-45-da-populacao",
+      "source": "Angola 24 Horas",
+      "_key": "ea3df8fd795538e5"
+    },
+    {
+      "title": "Justiça italiana arresta bens ligados ao empresário suíço-angolano Jean-Claude Bastos de Morais",
+      "url": "https://angola24horas.com/sociedade/item/35515-justica-italiana-arresta-bens-ligados-ao-empresario-suico-angolano-jean-claude-bastos-de-morais",
+      "source": "Angola 24 Horas",
+      "_key": "f288166af5ecf915"
+    },
+    {
+      "title": "Angola arrisca mais endividamento e perda de reservas por adiar reformas, alerta FMI",
+      "url": "https://angola24horas.com/sociedade/item/35507-angola-arrisca-mais-endividamento-e-perda-de-reservas-por-adiar-reformas-alerta-fmi",
+      "source": "Angola 24 Horas",
+      "_key": "c1cd4c8f259cbf95"
+    },
+    {
+      "title": "FMI alerta que dívida da Sonangol dispara enquanto Estado acumula subsídios por pagar",
+      "url": "https://angola24horas.com/sociedade/item/35505-fmi-alerta-que-divida-da-sonangol-dispara-enquanto-estado-acumula-subsidios-por-pagar",
+      "source": "Angola 24 Horas",
+      "_key": "721dd6cd7477e523"
+    },
+    {
+      "title": "Banco Mundial prepara novo financiamento para melhorar assistência médica em Angola",
+      "url": "https://angola24horas.com/sociedade/item/35504-banco-mundial-prepara-novo-financiamento-para-melhorar-assistencia-medica-em-angola",
+      "source": "Angola 24 Horas",
+      "_key": "79ba2d5b63cf2676"
+    },
+    {
+      "title": "Leão XIV nomeia José Manuel Imbamba Cardeal e coloca Angola na nova cúpula da igreja católica",
+      "url": "https://angola24horas.com/sociedade/item/35495-leao-xiv-nomeia-jose-manuel-imbamba-cardeal-e-coloca-angola-na-nova-cupula-da-igreja-catolica",
+      "source": "Angola 24 Horas",
+      "_key": "189a3ebd422245e2"
+    },
+    {
+      "title": "15 bancos em Angola assumem compromisso de integrar riscos climáticos e sociais nos investimentos",
+      "url": "https://angola24horas.com/sociedade/item/35485-15-bancos-em-angola-assumem-compromisso-de-integrar-riscos-climaticos-e-sociais-nos-investimentos",
+      "source": "Angola 24 Horas",
+      "_key": "9ba9a92fe021a237"
+    },
+    {
+      "title": "Bispo católico diz que angolanos estão reduzidos à mendicidade devido às más políticas públicas",
+      "url": "https://angola24horas.com/sociedade/item/35468-bispo-catolico-diz-que-angolanos-estao-reduzidos-a-mendicidade-devido-as-mas-politicas-publicas",
+      "source": "Angola 24 Horas",
+      "_key": "20c79215f5d96acc"
+    },
+    {
+      "title": "Inflação em Angola cai para 8,05% em Novembro e mantém-se abaixo dos dois dígitos",
+      "url": "https://angola24horas.com/economia/item/35461-inflacao-em-angola-cai-para-8-05-em-novembro-e-mantem-se-abaixo-dos-dois-digitos",
+      "source": "Angola 24 Horas",
+      "_key": "c3a2b0ebcd1a36e1"
+    },
+    {
+      "title": "BNA impõe reservas adicionais de capital a seis bancos sistémicos a partir de 2027",
+      "url": "https://angola24horas.com/economia/item/35409-bna-impoe-reservas-adicionais-de-capital-a-seis-bancos-sistemicos-a-partir-de-2027",
+      "source": "Angola 24 Horas",
+      "_key": "2580b8e59fa63de8"
+    },
+    {
+      "title": "PIB de Angola cresce 4,57% no terceiro trimestre de 2026 e atinge 34,48 biliões de kwanzas",
+      "url": "https://angola24horas.com/economia/item/35401-pib-de-angola-cresce-4-57-no-terceiro-trimestre-de-2026-e-atinge-34-48-bilioes-de-kwanzas",
+      "source": "Angola 24 Horas",
+      "_key": "efb7038f5d8bf445"
+    },
+    {
+      "title": "Unitel aprova distribuição mínima de 55% dos lucros e mantém participação de 36,9% no BFA",
+      "url": "https://angola24horas.com/economia/item/35379-unitel-aprova-distribuicao-minima-de-55-dos-lucros-e-mantem-participacao-de-36-9-no-bfa",
+      "source": "Angola 24 Horas",
+      "_key": "2074ae4eb1d03538"
+    },
+    {
+      "title": "1.º de Agosto vence Raja Casablanca com golo decisivo nos descontos e relança-se na Taça CAF",
+      "url": "https://angola24horas.com/desporto/item/35435-1-de-agosto-vence-raja-casablanca-com-golo-decisivo-nos-descontos-e-relanca-se-na-taca-caf",
+      "source": "Angola 24 Horas",
+      "_key": "dde851d3085e17dd"
+    },
+    {
+      "title": "1.º de Agosto sofre goleada de 4-0 diante do Al Ahly na estreia da Taça da Confederação",
+      "url": "https://angola24horas.com/desporto/item/35396-1-de-agosto-sofre-goleada-de-4-0-diante-do-al-ahly-na-estreia-da-taca-da-confederacao",
+      "source": "Angola 24 Horas",
+      "_key": "7bc138d5cf025d3a"
+    },
+    {
+      "title": "Palancas Negras vencem no Sudão do Sul e assumem liderança isolada do Grupo B",
+      "url": "https://angola24horas.com/desporto/item/35337-palancas-negras-vencem-no-sudao-do-sul-e-assumem-lideranca-isolada-do-grupo-b",
+      "source": "Angola 24 Horas",
+      "_key": "8991f337d8e51c19"
+    },
+    {
+      "title": "Espanha bate a Argentina no prolongamento e é bicampeã mundial",
+      "url": "https://angola24horas.com/desporto/item/34711-espanha-bate-a-argentina-no-prolongamento-e-e-bicampea-mundial",
+      "source": "Angola 24 Horas",
+      "_key": "367ab3f383097e32"
+    },
+    {
+      "title": "Donald Trump prevê mudança política em Cuba \"nos próximos dois anos\"",
+      "url": "https://angola24horas.com/internacional/item/35447-donald-trump-preve-mudanca-politica-em-cuba-nos-proximos-dois-anos",
+      "source": "Angola 24 Horas",
+      "_key": "cb8053e93f6bf228"
+    },
+    {
+      "title": "Uganda anuncia retirada de tropas de cidade estratégica no leste da RDCongo após crise diplomática",
+      "url": "https://angola24horas.com/internacional/item/35384-uganda-anuncia-retirada-de-tropas-de-cidade-estrategica-no-leste-da-rdcongo-apos-crise-diplomatica",
+      "source": "Angola 24 Horas",
+      "_key": "86d5e7f41128a70a"
+    },
+    {
+      "title": "Aprenda a fazer uma cachupa tradicional",
+      "url": "https://angola24horas.com/mais/mais-categorias/culinaria/item/18600-aprenda-a-fazer-uma-cachupa-tradicional",
+      "source": "Angola 24 Horas",
+      "_key": "a1a82600e2eecb7e"
+    },
+    {
+      "title": "EUA introduziram a primeira vacina contra o VIH com 100% de proteção",
+      "url": "https://angola24horas.com/mais/mais-categorias/ciencia-tecnologia/item/32111-eua-introduziram-a-primeira-vacina-contra-o-vih-com-100-de-protecao",
+      "source": "Angola 24 Horas",
+      "_key": "64f1450fe2afbb86"
+    },
+    {
+      "title": "“Queriam transformar-me num Júlio Iglesias africano, mas escolhi cantar em quimbundo”…",
+      "url": "https://angola24horas.com/cultura/item/34288-queriam-transformar-me-num-julio-iglesias-africano-mas-escolhi-cantar-em-quimbundo-afirma-bonga",
+      "source": "Angola 24 Horas",
+      "_key": "786d8d5f2fc625cb"
+    },
+    {
+      "title": "Ejaculação feminina existe? Especialistas esclarecem",
+      "url": "https://angola24horas.com/lifestyle/item/34151-ejaculacao-feminina-existe-especialistas-esclarecem",
+      "source": "Angola 24 Horas",
+      "_key": "37d90c290eff478e"
+    },
+    {
+      "title": "Rss Feed",
+      "url": "https://angola24horas.com/angola-24-horas-noticias",
+      "source": "Angola 24 Horas",
+      "_key": "9b3c4210c2727038"
+    },
+    {
+      "title": "Alertas de e-mail",
+      "url": "https://angola24horas.com/2013-01-02-07-45-47",
+      "source": "Angola 24 Horas",
+      "_key": "3f0b5a92368249b3"
+    },
+    {
+      "title": "SiteGuarding.com Antivirus Protection",
+      "url": "https://www.siteguarding.com/en/services/malware-removal-service",
+      "source": "Angola 24 Horas",
+      "_key": "0795d51e4377ae05"
+    },
+    {
+      "title": "Analistas defendem concretização das propostas saídas da Conferência da Juventude",
+      "url": "https://correiokianda.info/analistas-defendem-concretizacao-das-propostas-saidas-da-conferencia-da-juventude/",
+      "source": "Correio Kianda",
+      "_key": "36daf9a6d8ec84cb"
+    },
+    {
+      "title": "Milca Caquesse promete investigar venda de terrenos nos Zangos",
+      "url": "https://correiokianda.info/milca-caquesse-promete-investigar-venda-de-terrenos-nos-zangos/",
+      "source": "Correio Kianda",
+      "_key": "1b2feacdf8b81ff4"
+    },
+    {
+      "title": "Líder do Renova Angola quer estruturas partidárias prontas para 2027",
+      "url": "https://correiokianda.info/lider-do-renova-angola-quer-estruturas-partidarias-prontas-para-2027/",
+      "source": "Correio Kianda",
+      "_key": "f184e2f6b467fb1b"
+    },
+    {
+      "title": "Jovens pedem ao Governo mais emprego, casas e acesso ao crédito",
+      "url": "https://correiokianda.info/jovens-pedem-ao-governo-mais-emprego-casas-e-acesso-ao-credito/",
+      "source": "Correio Kianda",
+      "_key": "c50f352b0168b0c0"
+    },
+    {
+      "title": "Executivo quer criar condições para facilitar acesso dos jovens ao emprego e à habitação",
+      "url": "https://correiokianda.info/executivo-quer-criar-condicoes-para-facilitar-acesso-dos-jovens-ao-emprego-e-a-habitacao/",
+      "source": "Correio Kianda",
+      "_key": "20fef3dcf685487c"
+    },
+    {
+      "title": "Industriais defendem redução dos preços dos materiais produzidos em Angola",
+      "url": "https://correiokianda.info/industriais-defendem-reducao-dos-precos-dos-materiais-produzidos-em-angola/",
+      "source": "Correio Kianda",
+      "_key": "71a99a1069308e43"
+    },
+    {
+      "title": "Angola vendeu mais produtos não petrolíferos no primeiro semestre do que em todo 2025",
+      "url": "https://correiokianda.info/angola-vendeu-mais-produtos-nao-petroliferos-no-primeiro-semestre-do-que-em-todo-2025/",
+      "source": "Correio Kianda",
+      "_key": "bce1844d08829128"
+    },
+    {
+      "title": "AGT ameaça penalizar empresas que não aderirem à facturação electrónica em 2027",
+      "url": "https://correiokianda.info/agt-ameaca-penalizar-empresas-que-nao-aderirem-a-facturacao-electronica-em-2027/",
+      "source": "Correio Kianda",
+      "_key": "93e14f136d5bbe39"
+    },
+    {
+      "title": "Camião do lixo provoca queda de ponte em Cacuaco e deixa vários feridos",
+      "url": "https://correiokianda.info/camiao-do-lixo-provoca-queda-de-ponte-em-cacuaco-e-deixa-varios-feridos/",
+      "source": "Correio Kianda",
+      "_key": "4e7409055cd76741"
+    },
+    {
+      "title": "Historiador pede aos jovens para não esquecerem o passado de Angola",
+      "url": "https://correiokianda.info/historiador-pede-aos-jovens-para-nao-esquecerem-o-passado-de-angola/",
+      "source": "Correio Kianda",
+      "_key": "45ec82c2343a3f85"
+    },
+    {
+      "title": "“Defesa e segurança não são só exército e polícia, são consciência de cada cidadão, diz especialista ",
+      "url": "https://correiokianda.info/defesa-e-seguranca-nao-sao-so-exercito-e-policia-sao-consciencia-de-cada-cidadao-diz-especialista/",
+      "source": "Correio Kianda",
+      "_key": "4eff6313b70f3197"
+    },
+    {
+      "title": "Bié: Director penitenciário apela à humanização no tratamento dos detidos",
+      "url": "https://correiokianda.info/bie-director-penitenciario-apela-a-humanizacao-no-tratamento-dos-detidos/",
+      "source": "Correio Kianda",
+      "_key": "d52eccce139ff3b8"
+    },
+    {
+      "title": "Díaz-Canel ameaça transformar eventual invasão dos EUA a Cuba num “inferno na Terra”",
+      "url": "https://correiokianda.info/diaz-canel-ameaca-transformar-eventual-invasao-dos-eua-a-cuba-num-inferno-na-terra/",
+      "source": "Correio Kianda",
+      "_key": "6b0202e3566cbed7"
+    },
+    {
+      "title": "Presidente Cubano diz que ataque dos EUA seria “inferno na terra”",
+      "url": "https://correiokianda.info/diaz-canel-ataque-dos-eua-seria-inferno-na-terra/",
+      "source": "Correio Kianda",
+      "_key": "371631d134e9e598"
+    },
+    {
+      "title": "Sem salário há nove meses: crise dos diamantes arrasa Zimbabwe",
+      "url": "https://correiokianda.info/diamantes-afundam-e-deixam-mineiros-do-zimbabwe-meses-sem-salario/",
+      "source": "Correio Kianda",
+      "_key": "b42ca26fb9570267"
+    },
+    {
+      "title": "Baltasar Ebang Engonga solto na Guiné Equatorial",
+      "url": "https://correiokianda.info/baltasar-ebang-engonga-solto-guine-equatorial/",
+      "source": "Correio Kianda",
+      "_key": "250503bb955b96e9"
+    },
+    {
+      "title": "MONUSCO vê mandato renovado pela ONU até 2027",
+      "url": "https://correiokianda.info/monusco-ve-mandato-renovado-pela-onu-ate-2027/",
+      "source": "Correio Kianda",
+      "_key": "254b815e5430f0f4"
+    },
+    {
+      "title": "Jude Bellingham desembolsa 32 milhões de euros na compra de duas mansões e oferece uma à mãe",
+      "url": "https://correiokianda.info/jude-bellingham-desembolsa-32-milhoes-de-euros-na-compra-de-duas-mansoes-e-oferece-uma-a-mae/",
+      "source": "Correio Kianda",
+      "_key": "baebe664e52bd679"
+    },
+    {
+      "title": "Merdi veste a capa de herói e garante vitória ao Wiliete na Liga dos Campeões",
+      "url": "https://correiokianda.info/merdi-veste-a-capa-de-heroi-e-garante-vitoria-ao-wiliete-na-liga-dos-campeoes/",
+      "source": "Correio Kianda",
+      "_key": "33af6f5a7b6e31f5"
+    },
+    {
+      "title": "Golo de Chico Banza ajuda Zamalek a conquistar terceira vitória na Liga dos Campeões Africanos",
+      "url": "https://correiokianda.info/golo-de-chico-banza-ajuda-zamalek-a-conquistar-terceira-vitoria-na-liga-dos-campeoes-africanos/",
+      "source": "Correio Kianda",
+      "_key": "0902be0b7edb7de3"
+    },
+    {
+      "title": "D’Agosto vence e reforça esperança na Taça CAF",
+      "url": "https://correiokianda.info/dagosto-vence-e-reforca-esperanca-na-taca-caf/",
+      "source": "Correio Kianda",
+      "_key": "b8d123384c2937df"
+    },
+    {
+      "title": "CEDEAO e a livre circulação: o cartão de identidade biométrico como instrumento de integração regional",
+      "url": "https://correiokianda.info/cedeao-e-a-livre-circulacao-o-cartao-de-identidade-biometrico-como-instrumento-de-integracao-regional/",
+      "source": "Correio Kianda",
+      "_key": "5bc212da80fa2716"
+    },
+    {
+      "title": "        África4 horas atrás  Filho do Presidente da Guiné Equatorial é libertado após devolver dinheiro da venda ilegal de avião Ruslan Obiang Nsue, filho do Presidente da Guiné Equatorial, Teodoro Obiang Nguema Mbasogo, foi libertado da pena de seis anos de prisão a que tinha sido...   ",
+      "url": "https://correiokianda.info/filho-do-presidente-da-guine-equatorial-e-libertado-apos-devolver-dinheiro-da-venda-ilegal-de-aviao/",
+      "source": "Correio Kianda",
+      "_key": "5b46b4a6e6aee1ab"
+    },
+    {
+      "title": "        África14 horas atrás  Sissoco Embaló diz que anúncio do regresso à Guiné-Bissau foi uma “brincadeira” para medir a temperatura política O antigo Presidente da Guiné-Bissau, Umaro Sissoco Embaló, afirmou que o anúncio sobre o seu eventual regresso ao país foi uma “brincadeira”, utilizada para perceber a...   ",
+      "url": "https://correiokianda.info/sissoco-embalo-diz-que-anuncio-do-regresso-a-guine-bissau-foi-uma-brincadeira-para-medir-a-temperatura-politica/",
+      "source": "Correio Kianda",
+      "_key": "86459674c15c5851"
+    },
+    {
+      "title": "“Estágio é trabalho e deve ser remunerado”, diz João Lourenço",
+      "url": "https://diariodosnegocios.com/estagio-e-trabalho-e-deve-ser-remunerado-diz-joao-lourenco/",
+      "source": "Diário dos Negócios",
+      "_key": "8acab2d8e1ba9bd5"
+    },
+    {
+      "title": "João Lourenço e Primeira-Dama marcam presença no encerramento da Conferência da Juventude",
+      "url": "https://diariodosnegocios.com/joao-lourenco-e-primeira-dama-marcam-presenca-no-encerramento-da-conferencia-da-juventude/",
+      "source": "Diário dos Negócios",
+      "_key": "9f456a30e9c9971c"
+    },
+    {
+      "title": "Tribunal Supremo livra Georges Chikoti e Bartolomeu Dias de julgamento",
+      "url": "https://diariodosnegocios.com/tribunal-supremo-livra-georges-chikoti-e-bartolomeu-dias-de-julgamento/",
+      "source": "Diário dos Negócios",
+      "_key": "81c919d995903527"
+    },
+    {
+      "title": "Lista cinzenta do GAFI dominou a agenda legislativa de 2026",
+      "url": "https://expansao.co.ao/angola/detalhe/lista-cinzenta-do-gafi-dominou-a-agenda-legislativa-de-2026-76735.html",
+      "source": "Expansão",
+      "_key": "e03b49d49b1fcfcd"
+    },
+    {
+      "title": "Um milhão de facturas tentam a sorte, grande parte são excluídas",
       "url": "",
       "source": "Expansão",
-      "_key": "t_718ed36b0e0bcc"
+      "_key": "t_8d8414d5ba9a97"
     },
     {
-      "title": "IVA nas operações imobiliárias",
-      "url": "https://expansao.co.ao/opiniao/detalhe/iva-nas-operacoes-imobiliarias-76758.html",
+      "title": "Linhas curtas duplicam despesas dos passageiros e provocam revolta",
+      "url": "",
       "source": "Expansão",
-      "_key": "94614f91f62f96d4"
+      "_key": "t_d82f8da8399d6b"
     },
     {
-      "title": "CMC capacita jornalistas da AJECO sobre mercado de capitais",
-      "url": "https://holdonangola.com/cmc-capacita-jornalistas-da-ajeco-sobre-mercado-de-capitais/",
+      "title": "Crédito malparado cresce 186 milhões USD apesar da descida da inflação e dos juros",
+      "url": "https://expansao.co.ao/empresas/detalhe/credito-malparado-cresce-186-milhoes-usd-apesar-da-descida-da-inflacao-e-dos-juros-76743.html",
+      "source": "Expansão",
+      "_key": "a2da2cf8ff3922db"
+    },
+    {
+      "title": "2027 | O despertar da consciência | Investir na vida",
+      "url": "https://expansao.co.ao/gestao/detalhe/2027-o-despertar-da-consciencia-investir-na-vida-76748.html",
+      "source": "Expansão",
+      "_key": "1b9650e89013547a"
+    },
+    {
+      "title": "Talento de mais de 40 alunos em palco",
+      "url": "",
+      "source": "Expansão",
+      "_key": "t_ac3e9f43afcb91"
+    },
+    {
+      "title": "Prémio Nacional de Ciência não atribuiu \"prémio de carreira\"",
+      "url": "",
+      "source": "Expansão",
+      "_key": "t_fc4693a84d4750"
+    },
+    {
+      "title": "Talento de mais de 40 alunos em palcoO musical celebra a memória e os valores que aproximam gerações e será apresentado em sessões às 16h30 e às 19h30, no dia 19 de Dezembro",
+      "url": "https://expansao.co.ao/weekend/agenda/detalhe/talento-de-mais-de-40-alunos-em-palco-76755.html",
+      "source": "Expansão",
+      "_key": "f4dfab2bbd8e480e"
+    },
+    {
+      "title": "Jorge Santos leva os sabores de Portugal ao topo da restauração britânica",
+      "url": "https://forbesafricalusofona.com/jorge-santos-leva-os-sabores-de-portugal-ao-topo-da-restauracao-britanica/",
+      "source": "Forbes África",
+      "_key": "3ff3c2672bb30b87"
+    },
+    {
+      "title": "Cabo Verde lança iniciativa Capital Africana da Cultura…",
+      "url": "https://holdonangola.com/cabo-verde-lanca-iniciativa-capital-africana-da-cultura-2028/",
       "source": "Hold On Angola",
-      "_key": "82fc59e05b83287d"
+      "_key": "a8859f333f134c45"
     },
     {
-      "title": "MINTTICS lança plataformas InfosiDrive, Observa+ Comercial e rede…",
-      "url": "https://holdonangola.com/minttics-lanca-plataformas-infosidrive-observa-comercial-e-rede-social-ping/",
-      "source": "Hold On Angola",
-      "_key": "a4a5a4227438ba11"
+      "title": "Segunda-feira, 21 de Dezembro, 2026",
+      "url": "",
+      "source": "Jornal O Guardião",
+      "_key": "t_e6f922a6eb276a"
     },
     {
-      "title": "RECREDIT e IGAPE assinam Contrato-Programa para o biénio",
-      "url": "https://holdonangola.com/recredit-e-igape-assinam-contrato-programa-para-o-bienio/",
-      "source": "Hold On Angola",
-      "_key": "cdc6fb567500ef40"
+      "title": "Angola advoga acção concertada para paz duradoura na região Angola defende uma abordagem concertada, pragmática e orientada para resultados concretos face à complexidade dos desafios políticos, afirmou sábado, em Luanda, o secretário de Estado para a Defesa Nacional, Domingos Tchikanha.",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701998/angola-advoga-ac%C3%A7%C3%A3o-concertada-para-paz-duradoura-na-regi%C3%A3o-",
+      "source": "Jornal de Angola",
+      "_key": "1df88d2c2764e5c3"
     },
     {
-      "title": "AGT regista emissão de 184 milhões de facturas…",
-      "url": "https://holdonangola.com/agt-regista-emissao-de-184-milhoes-de-facturas-electronicas-em-angola/",
-      "source": "Hold On Angola",
-      "_key": "85cfef14941c782b"
+      "title": "Esperança da Costa encoraja crianças a perseguirem os sonhos profissionaisA Vice-Presidente da República, Esperança da Costa, reiterou sábado, em Luanda, o compromisso do Executivo com a protecção, o bem-estar e o futuro da infância, durante uma confraternização de Natal com 300 crianças de várias zonas da capital do país.",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701997/esperan%C3%A7a-da-costa-encoraja-crian%C3%A7as--a-perseguirem-os-sonhos-profissionais",
+      "source": "Jornal de Angola",
+      "_key": "0ad3f2b09f68c2f7"
     },
     {
-      "title": "ARCTEL-CPLP e REGULATEL reforçam cooperação no sector das…",
-      "url": "https://holdonangola.com/arctel-cplp-e-regulatel-reforcam-cooperacao-no-sector-das-telecomunicacoes/",
-      "source": "Hold On Angola",
-      "_key": "ad71486f7f4cd402"
+      "title": "Mais de oito milhões de cidadãos realizaram prova de vida no paísMais de oito milhões de cidadãos nacionais já realizaram a actualização dos dados no âmbito do processo de Registo Eleitoral Oficioso em todo o país.",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701993/mais-de-oito-milh%C3%B5es-de-cidad%C3%A3os-realizaram-prova-de-vida-no-pa%C3%ADs",
+      "source": "Jornal de Angola",
+      "_key": "e07b9890327cf981"
     },
     {
-      "title": "Série angolana Jikulumessu chega à Netflix e à…",
-      "url": "https://holdonangola.com/serie-angolana-jikulumessu-chega-a-netflix-e-a-tf1-nos-mercados-francofonos/",
-      "source": "Hold On Angola",
-      "_key": "d59fd6526c88fa0b"
+      "title": "Camião desgovernado causa desabamento de ponte em Cacuaco e faz quatro feridosUma ponte cedeu, hoje, no município de Cacuaco, província de Luanda, alegadamente depois de um camião desgovernado ter atravessado a infra-estrutura, provocando quatro feridos, soube o JA Online de fonte oficiais.",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702041/cami%C3%A3o-desgovernado-causa-desabamento-de-ponte-em-cacuaco-e-faz-quatro-feridos",
+      "source": "Jornal de Angola",
+      "_key": "d594cdb748c41e04"
     },
     {
-      "title": "Vodacom Moçambique e ANDITUR firmam parceria para digitalização…",
-      "url": "https://holdonangola.com/vodacom-mocambique-e-anditur-firmam-parceria-para-digitalizacao-do-turismo/",
-      "source": "Hold On Angola",
-      "_key": "776e4c2e1c2d3775"
+      "title": "Angola aborda reforço dos Sistemas de SaúdeAngola participou, de 16 a 18 de Dezembro, em Genebra, na reunião do Comité dos Estados-Partes para a Implementação do Regulamento Sanitário Internacional (RSI 2005), encontro que abordou os mecanismos de financiamento destinados ao reforço dos sistemas nacionais de saúde e à resposta a emergências sanitárias.",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701999/angola-aborda-refor%C3%A7o-dos-sistemas-de-sa%C3%BAde",
+      "source": "Jornal de Angola",
+      "_key": "d966df7954fd1048"
     },
     {
-      "title": "PONTO & CONTRAPONTO: CONFERÊNCIA NACIONAL DA JUVENTUDE EM VÉSPERA DE ELEIÇÕES. Compromisso Genuíno com as Novas Gerações ou Estratégia de Campanha Eleitoral?",
-      "url": "https://marginal.co.ao/programas/ponto-e-contraponto?ep=76802",
-      "source": "Novo Jornal",
-      "_key": "81bfbba39d2270c8"
+      "title": "Sociedade Mais de 140 famílias recebem novas residências na urbanização do Coxi ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702040/mais-de-140-fam%C3%ADlias-recebem-novas-resid%C3%AAncias-na-urbaniza%C3%A7%C3%A3o-do-coxi",
+      "source": "Jornal de Angola",
+      "_key": "04a0088c0d4b114b"
     },
     {
-      "title": "DOMINGO NA MARGINAL: ENTRETENIMENTO.  ",
-      "url": "https://marginal.co.ao/programas/domingo-na-marginal?ep=76801",
-      "source": "Novo Jornal",
-      "_key": "81440d1e90b0236c"
+      "title": "Mundo Papa com \"esperança\" nas tréguas acordadas entre Ucrânia e Rússia ",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/702039/papa-com-%22esperan%C3%A7a%22-nas-tr%C3%A9guas-acordadas-entre-ucr%C3%A2nia-e-r%C3%BAssia",
+      "source": "Jornal de Angola",
+      "_key": "0276b5051001a5ae"
     },
     {
-      "title": "BILLBOARD 25 + OUVIDAS Sintonizaste a rádio que te liga ao mundo, está no ar o teu passaporte para o topo da música mundial!",
-      "url": "https://marginal.co.ao/programas/billboard-25-ouvidas?ep=76798",
-      "source": "Novo Jornal",
-      "_key": "52d696b633cd2424"
+      "title": "Sociedade Detidos sete suspeitos de roubar 150 milhões de kwanzas num shopping em Luanda ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702038/detidos-sete-suspeitos-de-roubar-150-milh%C3%B5es-de-kwanzas-num-shopping-em-luanda",
+      "source": "Jornal de Angola",
+      "_key": "b530ee3a149ed178"
     },
     {
-      "title": "Bid now",
-      "url": "https://www.namecheap.com/market/invoiceus.com/?utm_source=parkingpage&amp;utm_medium=referral&amp;utm_campaign=nc_market",
-      "source": "Reporter Angola",
-      "_key": "4e39e9f03eaa7c1a"
+      "title": "Desporto Mabilson dá segunda vitória ao 1.º de Agosto ",
+      "url": "https://www.jornaldeangola.ao/noticias/6/desporto/702037/mabilson-d%C3%A1-segunda-vit%C3%B3ria-ao-1.%C2%BA-de-agosto",
+      "source": "Jornal de Angola",
+      "_key": "4f12fc1a7514ff68"
+    },
+    {
+      "title": "Desporto Wiliete testa boa fase na Liga dos Campeões ",
+      "url": "https://www.jornaldeangola.ao/noticias/6/desporto/702036/wiliete-testa-boa-fase--na-liga-dos-campe%C3%B5es",
+      "source": "Jornal de Angola",
+      "_key": "5a16e19ad0e36ab9"
+    },
+    {
+      "title": "Sociedade A deputada infantil que sonha ser juíza do Tribunal Supremo ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702016/a-deputada-infantil-que-sonha--ser-ju%C3%ADza-do-tribunal-supremo",
+      "source": "Jornal de Angola",
+      "_key": "8653ab5985d9e9aa"
+    },
+    {
+      "title": "Sociedade Angola pode dar um Papa ao mundo ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702013/angola-pode-dar--um-papa-ao-mundo",
+      "source": "Jornal de Angola",
+      "_key": "2550b0aaec138f9c"
+    },
+    {
+      "title": "Sociedade Consignadas obras dos edifícios-sede da Polícia e Serviço de Protecção Civil ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702009/consignadas-obras-dos-edif%C3%ADcios-sede-da-pol%C3%ADcia-e-servi%C3%A7o-de-protec%C3%A7%C3%A3o-civil",
+      "source": "Jornal de Angola",
+      "_key": "b4b1359627b3644e"
+    },
+    {
+      "title": "Regiões Adão Diogo condecorado na categoria “Carreira” ",
+      "url": "https://www.jornaldeangola.ao/noticias/2/regi%C3%B5es/702008/ad%C3%A3o-diogo-condecorado-na-categoria-%E2%80%9Ccarreira%E2%80%9D",
+      "source": "Jornal de Angola",
+      "_key": "eec6529418f59012"
+    },
+    {
+      "title": "Regiões Benguela: Casas reabilitadas são entregues em Janeiro ",
+      "url": "https://www.jornaldeangola.ao/noticias/2/regi%C3%B5es/702007/benguela:-casas-reabilitadas-s%C3%A3o-entregues-em-janeiro",
+      "source": "Jornal de Angola",
+      "_key": "e4faad270b2a022c"
+    },
+    {
+      "title": "Política Juventude chamada a preservar a soberania e desenvolver o país ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701992/juventude-chamada-a-preservar--a-soberania-e-desenvolver-o-pa%C3%ADs",
+      "source": "Jornal de Angola",
+      "_key": "485c753f902293d0"
+    },
+    {
+      "title": "Política José de Lima Massano desafia jovens angolanos a apostar no sector Agrícola ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701991/jos%C3%A9-de-lima-massano-desafia-jovens-angolanos-a-apostar-no-sector-agr%C3%ADcola",
+      "source": "Jornal de Angola",
+      "_key": "f366941bb724d4e7"
+    },
+    {
+      "title": "09:19 / 20 dez. 2026 Não tenhamos vergonha de reaprender ",
+      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/702000/n%C3%A3o-tenhamos-vergonha-de-reaprender",
+      "source": "Jornal de Angola",
+      "_key": "02fe5a5f4bcbb21d"
+    },
+    {
+      "title": "Um ano marcado por fortes choques geopolíticos ",
+      "url": "https://www.jornaldeangola.ao/noticias/9/opini%C3%A3o/701996/um-ano-marcado-por-fortes-choques-geopol%C3%ADticos-",
+      "source": "Jornal de Angola",
+      "_key": "7653fb043a16e2a0"
+    },
+    {
+      "title": "Produção diamantífera atinge os 100 por centoOs níveis de produção da mina do Luele atingiram 100% da capacidade prevista, fruto da operacionalização efectiva de processos dinâmicos e sem interrupções ao longo do presente ano.",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702004/produ%C3%A7%C3%A3o-diamant%C3%ADfera-atinge-os-100-por-cento",
+      "source": "Jornal de Angola",
+      "_key": "0d2d9c9afd560bf2"
+    },
+    {
+      "title": "Economia / Há 13 horas Grupo Aurora investe na hotelaria no Lobito ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702006/grupo-aurora-investe-na-hotelaria-no-lobito",
+      "source": "Jornal de Angola",
+      "_key": "f8b7d9e608e1d82d"
+    },
+    {
+      "title": "Economia / Há 13 horas Feira dos Transportes quer atrair mais empresas ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702003/feira-dos-transportes-quer-atrair-mais-empresas",
+      "source": "Jornal de Angola",
+      "_key": "96ffdde08b6eec80"
+    },
+    {
+      "title": "Mundo20/12/2026Administração Trump impõe sanções a três países do Sahel",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/702012/administra%C3%A7%C3%A3o-trump-imp%C3%B5e-san%C3%A7%C3%B5es-a-tr%C3%AAs-pa%C3%ADses-do-sahel",
+      "source": "Jornal de Angola",
+      "_key": "a9e50d109250011b"
+    },
+    {
+      "title": "Mundo20/12/2026Acertado acordo para recuperar as Ilhas Chagos",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/702011/acertado-acordo-para-recuperar-as-ilhas-chagos",
+      "source": "Jornal de Angola",
+      "_key": "bd6fac1dbb8e2d87"
+    },
+    {
+      "title": "Mundo20/12/2026Prorrogado mandato da MONUSCO por um ano",
+      "url": "https://www.jornaldeangola.ao/noticias/10/mundo/702010/prorrogado-mandato-da-monusco-por-um-ano",
+      "source": "Jornal de Angola",
+      "_key": "c724430a2c971f3b"
+    },
+    {
+      "title": "Última hora João Lourenço prestigia concerto de encerramento da Conferência da Juventude",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/701986/jo%C3%A3o-louren%C3%A7o-prestigia-concerto-de-encerramento-da-confer%C3%AAncia-da-juventude",
+      "source": "Jornal de Angola",
+      "_key": "9edb667f382ad8cb"
+    },
+    {
+      "title": "Última hora Estudantes da Faculdade de Medicina da UAN vencem concurso de soluções para políticas públicas",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/701985/estudantes-da-faculdade-de-medicina-da-uan-vencem-concurso-de-solu%C3%A7%C3%B5es-para-pol%C3%ADticas-p%C3%BAblicas",
+      "source": "Jornal de Angola",
+      "_key": "bc3687524ff38f35"
+    },
+    {
+      "title": "Executivo destaca papel da juventude na transformação do país",
+      "url": "https://opais.ao/politica/executivo-destaca-papel-da-juventude-na-transformacao-do-pais/",
+      "source": "O País",
+      "_key": "eed6aadd7681497a"
+    },
+    {
+      "title": "Cuba promete ‘inferno na Terra’ em caso de invasão dos EUA após ameaças de Trump",
+      "url": "https://opais.ao/mundo/cuba-promete-inferno-na-terra-em-caso-de-invasao-dos-eua-apos-ameacas-de-trump/",
+      "source": "O País",
+      "_key": "7ee215aa1bf59fd4"
+    },
+    {
+      "title": "Técnicos do Ministério da Educação recebem formação em análise de dados",
+      "url": "https://opais.ao/ultima_hora/tecnicos-do-ministerio-da-educacao-recebem-formacao-em-analise-de-dados/",
+      "source": "O País",
+      "_key": "d8f2904c7fa88a85"
+    },
+    {
+      "title": "Natal Solidário do Centro de Ciência de Luanda acolhe 400 crianças nos dias 22 e 23",
+      "url": "https://opais.ao/ultima_hora/natal-solidario-do-centro-de-ciencia-de-luanda-acolhe-400-criancas-nos-dias-22-e-23/",
+      "source": "O País",
+      "_key": "d641f62645557a9c"
+    },
+    {
+      "title": "Detido segurança privado acusado de tentativa de homicídio no Huambo",
+      "url": "https://opais.ao/ultima_hora/detido-seguranca-privado-acusado-de-tentativa-de-homicidio-no-huambo/",
+      "source": "O País",
+      "_key": "5d26b23953c6c3db"
+    },
+    {
+      "title": "Encontro intergeracional defende maior envolvimento dos jovens no desenvolvimento do país",
+      "url": "https://opais.ao/politica/encontro-intergeracional-defende-maior-envolvimento-dos-jovens-no-desenvolvimento-do-pais/",
+      "source": "O País",
+      "_key": "ad510a21fa40ff39"
+    },
+    {
+      "title": "1.º de Agosto vence Aska Kara e soma segundo triunfo na Taça Nelson Mandela",
+      "url": "https://opais.ao/desporto/1-o-de-agosto-vence-aska-kara-e-soma-segundo-triunfo-na-taca-nelson-mandela/",
+      "source": "O País",
+      "_key": "54575746ad40b994"
+    },
+    {
+      "title": "MINSA promove Natal solidário com crianças em tratamento no Centro de Reabilitação de Luanda",
+      "url": "https://opais.ao/ultima_hora/minsa-promove-natal-solidario-com-criancas-em-tratamento-no-centro-de-reabilitacao-de-luanda/",
+      "source": "O País",
+      "_key": "ee2a9c0929b2b5d5"
+    },
+    {
+      "title": "Analista explica por que as elites ocidentais não podem permitir eleições presidenciais na Ucrânia",
+      "url": "https://opais.ao/mundo/analista-explica-por-que-as-elites-ocidentais-nao-podem-permitir-eleicoes-presidenciais-na-ucrania/",
+      "source": "O País",
+      "_key": "7e4aa70d89ddd166"
+    },
+    {
+      "title": "Petro de Luanda pode desalojar Espérance de Tunis da liderança do grupo A",
+      "url": "https://opais.ao/desporto/petro-de-luanda-pode-desalojar-esperance-de-tunis-da-lideranca-do-grupo-a/",
+      "source": "O País",
+      "_key": "7c23ea85843ba973"
     }
   ]
 }
