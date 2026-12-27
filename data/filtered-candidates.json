@@ -1,77 +1,119 @@
 {
-  "date": "2026-12-26",
-  "total_new": 41,
-  "total_filtered": 10,
+  "date": "2026-12-27",
+  "total_new": 62,
+  "total_filtered": 16,
   "scored_by": "gemini-flash",
   "articles": [
     {
-      "title": "Fornecimento de água começa a ser restabelecido gradualmente no Lobito",
-      "url": "https://opais.ao/ultima_hora/fornecimento-de-agua-comeca-a-ser-restabelecido-gradualmente-no-lobito/",
-      "source": "O País",
-      "_key": "9252d636e3912af1",
+      "title": "Energia e Água são portas abertas à região da SADCO ponto de partida é o rio Kwanza, cuja relevância histórica e riqueza hidrográfica não só inspiraram o nome da moeda nacional, como o posicionam como o eixo central por onde entra o desenvolvimento energético de Angola e sai uma cooperação regional mais reforçada.",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702426/energia-e-%C3%A1gua-s%C3%A3o-portas-abertas-%C3%A0-regi%C3%A3o-da-sadc",
+      "source": "Jornal de Angola",
+      "_key": "33a452e6b1726c1f",
       "score": 8
     },
     {
-      "title": "        Politica1 semana atrás  João Lourenço anuncia construção de 11 centralidades e 12 urbanizações para jovens    ",
-      "url": "https://correiokianda.info/joao-lourenco-anuncia-construcao-de-11-centralidades-e-12-urbanizacoes-para-jovens/",
-      "source": "Correio Kianda",
-      "_key": "fa8089570c621933",
-      "score": 6
-    },
-    {
-      "title": "Sociedade Detido presumível autor de homicídio em Cacuaco ",
-      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702402/detido-presum%C3%ADvel-autor-de-homic%C3%ADdio-em-cacuaco",
+      "title": "Economia / Há 4 horas Imposto “IRPS” reduz escalões de 11 para seis ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702427/imposto-%E2%80%9Cirps%E2%80%9D-reduz-escal%C3%B5es-de-11-para-seis",
       "source": "Jornal de Angola",
-      "_key": "9ebad2f563b45435",
-      "score": 6
+      "_key": "de033de46fb110b1",
+      "score": 8
     },
     {
-      "title": "Moradores do Cunene denunciam apagões e prejuízos durante a quadra festiva",
-      "url": "https://correiokianda.info/moradores-do-cunene-denunciam-apagoes-e-prejuizos-durante-a-quadra-festiva/",
+      "title": "Crédito ao Sector Real da Economia cresce 15,8% e atinge 2,18 biliões de kwanzas",
+      "url": "https://correiokianda.info/credito-ao-sector-real-da-economia-cresce-158-e-atinge-218-bilioes-de-kwanzas/",
       "source": "Correio Kianda",
-      "_key": "9776655878dbb43b",
-      "score": 5
+      "_key": "b7f73d0dd66eb080",
+      "score": 7
     },
     {
-      "title": "Segurança na quadra festiva mobiliza mais de 100 mil efectivos em todo o território nacional",
-      "url": "https://correiokianda.info/seguranca-na-quadra-festiva-mobiliza-mais-de-100-mil-efectivos-em-todo-o-territorio-nacional/",
-      "source": "Correio Kianda",
-      "_key": "cc53236f588a9a5d",
-      "score": 5
+      "title": "Turismo em Angola | Transformar potencial em investimento",
+      "url": "https://expansao.co.ao/analise/detalhe/turismo-em-angola-transformar-potencial-em-investimento-76751.html",
+      "source": "Expansão",
+      "_key": "3953ccd28a67659f",
+      "score": 7
     },
     {
-      "title": "Acidentes de viação estão entre as principais causas de entrada nas urgências dos hospitais durante o Natal",
-      "url": "https://correiokianda.info/acidentes-de-viacao-estao-entre-as-principais-causas-de-entrada-nas-urgencias-dos-hospitais-durante-o-natal/",
-      "source": "Correio Kianda",
-      "_key": "5a596b4cfdcba389",
-      "score": 5
-    },
-    {
-      "title": "Destaque Bombeiros registam oito mortos e 17 acidentes de viação no natalOito pesssoas morreram e 47 ficaram feridas nas últimas 24 horas, informou, este sábado, o Serviço de Protecção Civil e Bombeiros (SPCB) referente as ocorrências registadas durante o natal em todo país, com destaque para 17 acidentes de viação.",
-      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702399/bombeiros-registam-oito-mortos-e-17-acidentes-de-via%C3%A7%C3%A3o-no-natal",
+      "title": "Economia / Há 4 horas Fórum dos Diamantes: Angola é patrocinadora ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702428/f%C3%B3rum-dos-diamantes:-angola-%C3%A9-patrocinadora",
       "source": "Jornal de Angola",
-      "_key": "3c410eb77f35ef53",
-      "score": 5
+      "_key": "55d899e9841603d5",
+      "score": 7
     },
     {
-      "title": "Sociedade Municípes dos Mulenvos celebram natal às escuras ",
-      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702394/munic%C3%ADpes-dos-mulenvos-celebram-natal-%C3%A0s-escuras",
-      "source": "Jornal de Angola",
-      "_key": "5582b6bfdd5f1e01",
-      "score": 5
-    },
-    {
-      "title": "Serviço de Protecção Civil e Bombeiros asssinala oito...",
-      "url": "https://www.novojornal.co.ao/sociedade/detalhe/servico-de-proteccao-civil-e-bombeiros-asssinala-oito-mortes-e-47-feridos-em-angola-no-dia-de-natal-76859.html",
-      "source": "Novo Jornal",
-      "_key": "84be2fe6bfa7a480",
-      "score": 5
-    },
-    {
-      "title": "Bombeiros registam oito mortes e 47 feridos durante o Natal",
-      "url": "https://opais.ao/ultima_hora/bombeiros-registam-oito-mortes-e-47-feridos-durante-o-natal/",
+      "title": "Acidentes de viação fazem duas mortes na Huíla durante o Natal",
+      "url": "https://opais.ao/ultima_hora/acidentes-de-viacao-fazem-duas-mortes-na-huila-durante-o-natal/",
       "source": "O País",
-      "_key": "1e2a8b77c4b2ceea",
+      "_key": "6a1c17eea7bbc9e0",
+      "score": 7
+    },
+    {
+      "title": "Roubo de identidade e invasão de contas bancárias preocupam Agência de Protecção de Dados",
+      "url": "https://correiokianda.info/roubo-de-identidade-e-invasao-de-contas-bancarias-preocupam-agencia-de-proteccao-de-dados/",
+      "source": "Correio Kianda",
+      "_key": "bbad9238e25010a3",
+      "score": 6
+    },
+    {
+      "title": "Acidentes de viação e ferimentos por arma branca marcam balanço hospitalar durante o Natal",
+      "url": "https://correiokianda.info/acidentes-de-viacao-e-ferimentos-por-arma-branca-marcam-balanco-hospitalar-durante-o-natal/",
+      "source": "Correio Kianda",
+      "_key": "ab68d3c458757cf0",
+      "score": 6
+    },
+    {
+      "title": "INAMET prevê chuvas acima da média, mas alerta para persistência da seca no Sul",
+      "url": "https://correiokianda.info/inamet-preve-chuvas-acima-da-media-mas-alerta-para-persistencia-da-seca-no-sul/",
+      "source": "Correio Kianda",
+      "_key": "7c0473d0d74b63d4",
+      "score": 5
+    },
+    {
+      "title": "Capacidade de resposta dos hospitais está reforçada para passagem de ano Os hospitais e os centros de saúde de Luanda têm a capacidade de resposta reforçada para as festas de passagem de ano, garantiu, ontem, o secretário de Estado para a Área Hospitalar.",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702407/capacidade-de-resposta-dos-hospitais--est%C3%A1-refor%C3%A7ada-para-passagem-de-ano-",
+      "source": "Jornal de Angola",
+      "_key": "2e5bb84f2c049f4a",
+      "score": 5
+    },
+    {
+      "title": "Executivo vai colocar 1,8 milhão de crianças no Sistema de EnsinoO Executivo prevê integrar, a partir do próximo ano, cerca de 1,8 milhão de crianças que se encontram actualmente fora do sistema de ensino, na sequência da construção de mais de mil escolas em todo o país. ",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/702409/executivo-vai-colocar-18-milh%C3%A3o-de-crian%C3%A7as-no-sistema-de-ensino",
+      "source": "Jornal de Angola",
+      "_key": "c47962a416b634af",
+      "score": 5
+    },
+    {
+      "title": "Regiões Intoxicações alcoólicas e alimentar inudam Hospital Regional de Malanje no natal ",
+      "url": "https://www.jornaldeangola.ao/noticias/2/regi%C3%B5es/702458/intoxica%C3%A7%C3%B5es-alco%C3%B3licas-e-alimentar-inudam-hospital-regional-de-malanje-no-natal-",
+      "source": "Jornal de Angola",
+      "_key": "30476cf834505805",
+      "score": 5
+    },
+    {
+      "title": "Regiões Mais de 400 pacientes atendidos nas ultimas 48 horas no hospital provincial ",
+      "url": "https://www.jornaldeangola.ao/noticias/2/regi%C3%B5es/702457/mais-de-400-pacientes-atendidos-nas-ultimas-48-horas-no-hospital-provincial",
+      "source": "Jornal de Angola",
+      "_key": "5949c845ef396fa5",
+      "score": 5
+    },
+    {
+      "title": "Sociedade Retrospectiva 2026: Investimentos e acontecimentos marcantes definem o ano nas províncias ",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702418/retrospectiva-2026:-investimentos--e-acontecimentos-marcantes-definem--o-ano-nas-prov%C3%ADncias",
+      "source": "Jornal de Angola",
+      "_key": "a75961a9803bae6e",
+      "score": 5
+    },
+    {
+      "title": "Executivo prevê integrar 1,8 milhão de crianças no sistema de ensino",
+      "url": "https://opais.ao/politica/executivo-preve-integrar-18-milhao-de-criancas-no-sistema-de-ensino/",
+      "source": "O País",
+      "_key": "5bafa04706b237b2",
+      "score": 5
+    },
+    {
+      "title": "João Lourenço ausenta-se do país por até 15 dias",
+      "url": "https://opais.ao/politica/joao-lourenco-ausenta-se-do-pais-por-ate-15-dias/",
+      "source": "O País",
+      "_key": "d30fa581caa33311",
       "score": 5
     }
   ]
