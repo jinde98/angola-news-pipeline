@@ -1,136 +1,336 @@
 {
-  "date": "2026-12-27",
-  "total_new": 62,
-  "total_filtered": 16,
+  "date": "2026-12-28",
+  "total_new": 103,
+  "total_filtered": 41,
   "scored_by": "gemini-flash",
   "articles": [
     {
-      "title": "Energia e Água são portas abertas à região da SADCO ponto de partida é o rio Kwanza, cuja relevância histórica e riqueza hidrográfica não só inspiraram o nome da moeda nacional, como o posicionam como o eixo central por onde entra o desenvolvimento energético de Angola e sai uma cooperação regional mais reforçada.",
-      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702426/energia-e-%C3%A1gua-s%C3%A3o-portas-abertas-%C3%A0-regi%C3%A3o-da-sadc",
+      "title": "PCA do Porto do Lobito projecta 2027 como ano de conquistas",
+      "url": "https://opais.ao/economia/pca-do-porto-do-lobito-projecta-2027-como-ano-de-conquistas/",
+      "source": "O País",
+      "_key": "7614973184d83da8",
+      "score": 9,
+      "title_cn": "洛比托港董事会主席预计2027年将是收获之年"
+    },
+    {
+      "title": "Linha de 220 KV reforça ligação eléctrica entre Lubango e SacomarA construção da linha de transporte de 220 quilovolts (kV), entre o Lubango, na província da Huíla, e Sacomar, no Namibe, vai permitir, no futuro, reforçar de forma significativa a capacidade de fornecimento de energia eléctrica.",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702478/linha-de-220-kv-refor%C3%A7a-liga%C3%A7%C3%A3o-el%C3%A9ctrica--entre-lubango-e-sacomar",
       "source": "Jornal de Angola",
-      "_key": "33a452e6b1726c1f",
+      "_key": "94ae87a81952679f",
       "score": 8,
-      "title_cn": "能源与水利是通往SADCO地区的大门，宽扎河是起点"
+      "title_cn": "220千伏输电线路加强卢班戈与萨科马尔之间的电力连接"
     },
     {
-      "title": "Economia / Há 4 horas Imposto “IRPS” reduz escalões de 11 para seis ",
-      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702427/imposto-%E2%80%9Cirps%E2%80%9D-reduz-escal%C3%B5es-de-11-para-seis",
-      "source": "Jornal de Angola",
-      "_key": "de033de46fb110b1",
+      "title": "Lutucuta aponta ao arranque do fabrico local de fármacos este...",
+      "url": "https://valoreconomico.co.ao/artigo/lutucuta-aponta-ao-arranque-do-fabrico-local-de-farmacos-este-ano",
+      "source": "Valor Económico",
+      "_key": "7e6d2bc8a2132966",
       "score": 8,
-      "title_cn": "经济 / 4小时前 IRPS税级从11级减至6级"
+      "title_cn": "卢图库塔（Lutucuta）指出本土药品制造将启动"
     },
     {
-      "title": "Crédito ao Sector Real da Economia cresce 15,8% e atinge 2,18 biliões de kwanzas",
-      "url": "https://correiokianda.info/credito-ao-sector-real-da-economia-cresce-158-e-atinge-218-bilioes-de-kwanzas/",
-      "source": "Correio Kianda",
-      "_key": "b7f73d0dd66eb080",
+      "title": "Angola dispara compras de fármacos à Rússia em 8.610% até...",
+      "url": "https://valoreconomico.co.ao/artigo/angola-dispara-compras-de-farmacos-a-russia-em-8-610-ate-outubro",
+      "source": "Valor Económico",
+      "_key": "083332ecfeb5d1fd",
+      "score": 8,
+      "title_cn": "安哥拉对俄药品采购量飙升8610%"
+    },
+    {
+      "title": "Angola multiplica por 87 as compras de fármacos à Rússia até Outubro",
+      "url": "https://diariodosnegocios.com/angola-multiplica-por-87-as-compras-de-farmacos-a-russia-ate-outubro/",
+      "source": "Diário dos Negócios",
+      "_key": "2e294b9ee71232e5",
       "score": 7,
-      "title_cn": "实体经济贷款增长15.8% 达2.18万亿宽扎"
+      "title_cn": "截至10月安哥拉对俄罗斯药品采购额暴增87倍"
     },
     {
-      "title": "Turismo em Angola | Transformar potencial em investimento",
-      "url": "https://expansao.co.ao/analise/detalhe/turismo-em-angola-transformar-potencial-em-investimento-76751.html",
-      "source": "Expansão",
-      "_key": "3953ccd28a67659f",
+      "title": "Indústria transformadora angolana cresce 11,46% e Governo pretende elevar capacidade produtiva para 65% em 2027",
+      "url": "https://forbesafricalusofona.com/industria-transformadora-angolana-cresce-1146-e-governo-pretende-elevar-capacidade-produtiva-para-65-em-2027/",
+      "source": "Forbes África",
+      "_key": "4e413f927d990b44",
       "score": 7,
-      "title_cn": "安哥拉旅游业 | 将潜力转化为投资"
+      "title_cn": "安哥拉制造业增长11.46%，政府计划2027年产能提升至65%"
     },
     {
-      "title": "Economia / Há 4 horas Fórum dos Diamantes: Angola é patrocinadora ",
-      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702428/f%C3%B3rum-dos-diamantes:-angola-%C3%A9-patrocinadora",
+      "title": "Destaque Angola lidera lista de países africanos com maior poder de compraAngola está na liderança dos países africanos com maior poder de compra neste final de ano, segundo dados da publicação internacional “Business Insider Africa”, com base em dados da plataforma Numbeo.",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702511/angola-lidera-lista-de-pa%C3%ADses-africanos-com-maior-poder-de-compra",
       "source": "Jornal de Angola",
-      "_key": "55d899e9841603d5",
+      "_key": "608717f4e7d6b73d",
       "score": 7,
-      "title_cn": "经济 / 4小时前 钻石论坛：安哥拉担任赞助商"
+      "title_cn": "安哥拉领跑年末非洲购买力最强国家榜单"
     },
     {
-      "title": "Acidentes de viação fazem duas mortes na Huíla durante o Natal",
-      "url": "https://opais.ao/ultima_hora/acidentes-de-viacao-fazem-duas-mortes-na-huila-durante-o-natal/",
-      "source": "O País",
-      "_key": "6a1c17eea7bbc9e0",
+      "title": "Economia New African Magazine elege PCA do Fundo Soberano ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702480/new-african-magazine-elege-pca-do-fundo-soberano",
+      "source": "Jornal de Angola",
+      "_key": "825bd1391d2df206",
       "score": 7,
-      "title_cn": "圣诞期间宽达省发生交通事故致两人死亡"
+      "title_cn": "《新非洲经济》杂志：PCA do Fundo Soberano"
     },
     {
-      "title": "Roubo de identidade e invasão de contas bancárias preocupam Agência de Protecção de Dados",
-      "url": "https://correiokianda.info/roubo-de-identidade-e-invasao-de-contas-bancarias-preocupam-agencia-de-proteccao-de-dados/",
+      "title": "Economia Projecto “Andar Angola” lança aposta nos cereais ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702479/projecto-%E2%80%9Candar-angola%E2%80%9D-lan%C3%A7a-aposta-nos-cereais",
+      "source": "Jornal de Angola",
+      "_key": "b843797fee72b49e",
+      "score": 7,
+      "title_cn": "“安达尔安哥拉”经济项目启动"
+    },
+    {
+      "title": "Economia / Há 9 horas Custo de produção de bens regista redução de 25,65% ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702485/custo-de-produ%C3%A7%C3%A3o-de-bens-regista-redu%C3%A7%C3%A3o-de-2565%25",
+      "source": "Jornal de Angola",
+      "_key": "2150e493a107d29a",
+      "score": 7,
+      "title_cn": "商品生产成本录得25.65%的降幅"
+    },
+    {
+      "title": "Economia / Há 9 horas Investimentos privados geram novos empregos ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702484/investimentos-privados-geram-novos-empregos",
+      "source": "Jornal de Angola",
+      "_key": "da21082182c18d72",
+      "score": 7,
+      "title_cn": "私人投资创造新的就业机会"
+    },
+    {
+      "title": "Economia / Há 9 horas Bancos pagam taxas mais atractivas ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702483/bancos-pagam-taxas-mais--atractivas",
+      "source": "Jornal de Angola",
+      "_key": "f63e9674ddb2a903",
+      "score": 7,
+      "title_cn": "银行支付更具吸引力的利率"
+    },
+    {
+      "title": "Angola condena ataque militar dos Estados Unidos contra Cuba e apela ao diálogo diplomático",
+      "url": "https://correiokianda.info/angola-condena-ataque-militar-dos-estados-unidos-contra-cuba-e-apela-ao-dialogo-diplomatico/",
       "source": "Correio Kianda",
-      "_key": "bbad9238e25010a3",
+      "_key": "0b33b5e9b8a31791",
       "score": 6,
-      "title_cn": "身份盗窃与银行账户入侵令数据保护局堪忧"
+      "title_cn": "安哥拉谴责美国对古巴的军事打击并呼吁外交对话"
     },
     {
-      "title": "Acidentes de viação e ferimentos por arma branca marcam balanço hospitalar durante o Natal",
-      "url": "https://correiokianda.info/acidentes-de-viacao-e-ferimentos-por-arma-branca-marcam-balanco-hospitalar-durante-o-natal/",
+      "title": "Dezoito mortos e 81 feridos em 179 ocorrências em todo o país durante fim de semana ",
+      "url": "https://correiokianda.info/dezoito-mortos-e-81-feridos-em-179-ocorrencias-em-todo-o-pais-durante-fim-de-semana/",
       "source": "Correio Kianda",
-      "_key": "ab68d3c458757cf0",
+      "_key": "848c0dc8d97aba83",
       "score": 6,
-      "title_cn": "圣诞期间医院接诊记录以交通事故和刀伤为主"
+      "title_cn": "全国周末发生179起事故致18死81伤"
     },
     {
-      "title": "INAMET prevê chuvas acima da média, mas alerta para persistência da seca no Sul",
-      "url": "https://correiokianda.info/inamet-preve-chuvas-acima-da-media-mas-alerta-para-persistencia-da-seca-no-sul/",
+      "title": "Angola prevê criar dois milhões de empregos no sector dos biocombustíveis até 2050",
+      "url": "https://correiokianda.info/angola-preve-criar-dois-milhoes-de-empregos-no-sector-dos-biocombustiveis-ate-2050/",
       "source": "Correio Kianda",
-      "_key": "7c0473d0d74b63d4",
-      "score": 5,
-      "title_cn": "气象局预计降雨量高于平均水平，但警告南部干旱持续"
+      "_key": "6b30b21c63d39c93",
+      "score": 6,
+      "title_cn": "安哥拉计划到2050年在生物燃料领域创造200万个就业岗位"
     },
     {
-      "title": "Capacidade de resposta dos hospitais está reforçada para passagem de ano Os hospitais e os centros de saúde de Luanda têm a capacidade de resposta reforçada para as festas de passagem de ano, garantiu, ontem, o secretário de Estado para a Área Hospitalar.",
-      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702407/capacidade-de-resposta-dos-hospitais--est%C3%A1-refor%C3%A7ada-para-passagem-de-ano-",
+      "title": "Angola condena ataque dos EUA a infra-estruturas em Havana",
+      "url": "https://diariodosnegocios.com/angola-condena-ataque-dos-eua-a-infra-estruturas-em-havana/",
+      "source": "Diário dos Negócios",
+      "_key": "035b3c3b4c92010b",
+      "score": 6,
+      "title_cn": "安哥拉谴责美国对哈瓦那基础设施的袭击"
+    },
+    {
+      "title": "Destaque Angola condena ataque dos EUA contra infra-estruturas em CubaO Governo angolano condenou, esta segunda-feira, o ataque militar dos Estados Unidos da América contra infra-estruturas em Havana, Cuba, considerando-o uma violação da soberania e da integridade territorial daquele país.",
+      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/702542/angola-condena-ataque-dos-eua-contra-infra-estruturas-em-cuba",
       "source": "Jornal de Angola",
-      "_key": "2e5bb84f2c049f4a",
-      "score": 5,
-      "title_cn": "罗安达医院加强跨年夜应急能力保障节日安全"
+      "_key": "1f25ecfc9e781829",
+      "score": 6,
+      "title_cn": "安哥拉政府谴责美国对古巴基础设施的军事打击"
     },
     {
-      "title": "Executivo vai colocar 1,8 milhão de crianças no Sistema de EnsinoO Executivo prevê integrar, a partir do próximo ano, cerca de 1,8 milhão de crianças que se encontram actualmente fora do sistema de ensino, na sequência da construção de mais de mil escolas em todo o país. ",
-      "url": "https://www.jornaldeangola.ao/noticias/1/pol%C3%ADtica/702409/executivo-vai-colocar-18-milh%C3%A3o-de-crian%C3%A7as-no-sistema-de-ensino",
+      "title": "Destaque Registadas 18 mortos durante as celebrações natalícias no paísPelo menos 18 pessoas morreram e outras 81 ficaram feridas nas últimas 72 horas, em consequência de diversas ocorrências registadas em todo o país durante as celebrações natalícias, informou, esta segunda-feira, o Serviço de Protecção Civil e Bombeiros (SPCB).",
+      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702540/registadas-18-mortos-durante-as-celebra%C3%A7%C3%B5es-natal%C3%ADcias-no-pa%C3%ADs",
       "source": "Jornal de Angola",
-      "_key": "c47962a416b634af",
-      "score": 5,
-      "title_cn": "行政当局将把180万名儿童纳入教育体系"
+      "_key": "4fd99525db6c052a",
+      "score": 6,
+      "title_cn": "圣诞节期间全国记录18人死亡"
     },
     {
-      "title": "Regiões Intoxicações alcoólicas e alimentar inudam Hospital Regional de Malanje no natal ",
-      "url": "https://www.jornaldeangola.ao/noticias/2/regi%C3%B5es/702458/intoxica%C3%A7%C3%B5es-alco%C3%B3licas-e-alimentar-inudam-hospital-regional-de-malanje-no-natal-",
+      "title": "Economia / Há 9 horas ADRA quer 80% de metas no OGE ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702486/adra-quer-80%25-de-metas-no-oge",
       "source": "Jornal de Angola",
-      "_key": "30476cf834505805",
-      "score": 5,
-      "title_cn": "地方：圣诞期间酒精与食物中毒病例涌入马拉热地区医院"
+      "_key": "39deea3b5b3398ce",
+      "score": 6,
+      "title_cn": "ADRA希望国家预算法（OGE）目标达成80%"
     },
     {
-      "title": "Regiões Mais de 400 pacientes atendidos nas ultimas 48 horas no hospital provincial ",
-      "url": "https://www.jornaldeangola.ao/noticias/2/regi%C3%B5es/702457/mais-de-400-pacientes-atendidos-nas-ultimas-48-horas-no-hospital-provincial",
+      "title": "Economia / Há 9 horas Perímetro industrial está sob alerta na Catumbela ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702481/per%C3%ADmetro-industrial-est%C3%A1-sob-alerta-na-catumbela",
       "source": "Jornal de Angola",
-      "_key": "5949c845ef396fa5",
-      "score": 5,
-      "title_cn": "地方：省立医院过去48小时接诊逾400名患者"
+      "_key": "0784eda696c7c4cc",
+      "score": 6,
+      "title_cn": "卡图姆贝拉工业园区处于警戒状态"
     },
     {
-      "title": "Sociedade Retrospectiva 2026: Investimentos e acontecimentos marcantes definem o ano nas províncias ",
-      "url": "https://www.jornaldeangola.ao/noticias/3/sociedade/702418/retrospectiva-2026:-investimentos--e-acontecimentos-marcantes-definem--o-ano-nas-prov%C3%ADncias",
-      "source": "Jornal de Angola",
-      "_key": "a75961a9803bae6e",
-      "score": 5,
-      "title_cn": "社会 2026年回顾：投资与重大事件定义各省全年"
+      "title": "Cuba/EUA: Governo angolano condena ataque militar em...",
+      "url": "https://www.novojornal.co.ao/politica/detalhe/cubaeua-governo-angolano-condena-ataque-militar-em-havana-e-apela-a-via-diplomatica-76869.html",
+      "source": "Novo Jornal",
+      "_key": "da8aa41fd53010da",
+      "score": 6,
+      "title_cn": "古巴与美国：安哥拉政府谴责军事袭击"
     },
     {
-      "title": "Executivo prevê integrar 1,8 milhão de crianças no sistema de ensino",
-      "url": "https://opais.ao/politica/executivo-preve-integrar-18-milhao-de-criancas-no-sistema-de-ensino/",
+      "title": "Polícia Nacional detém 244 pesssoas e regista cinco...",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/policia-nacional-detem-244-pesssoas-e-regista-cinco-mortos-nas-estradas-de-luanda-em-72-horas-76865.html",
+      "source": "Novo Jornal",
+      "_key": "8c11b04654be9dcf",
+      "score": 6,
+      "title_cn": "国家警察逮捕244人并记录五起..."
+    },
+    {
+      "title": "Bombeiros assinalam 18 mortes no fim-de-semana",
+      "url": "https://www.novojornal.co.ao/sociedade/detalhe/bombeiros-assinalam-18-mortes-no-fim-de-semana-76863.html",
+      "source": "Novo Jornal",
+      "_key": "bf394a7190ece7f1",
+      "score": 6,
+      "title_cn": "消防部门通报周末18人死亡"
+    },
+    {
+      "title": "Ravina deixa mais de 300 mil habitantes do Luena privados do fornecimento de água",
+      "url": "https://opais.ao/ultima_hora/ravina-deixa-mais-de-300-mil-habitantes-do-luena-privados-do-fornecimento-de-agua/",
       "source": "O País",
-      "_key": "5bafa04706b237b2",
-      "score": 5,
-      "title_cn": "行政当局计划将180万儿童纳入教育体系"
+      "_key": "6de0f692a0b38357",
+      "score": 6,
+      "title_cn": "沟壑导致卢埃纳30万多居民断水"
     },
     {
-      "title": "João Lourenço ausenta-se do país por até 15 dias",
-      "url": "https://opais.ao/politica/joao-lourenco-ausenta-se-do-pais-por-ate-15-dias/",
+      "title": "Acidentes de viação matam cinco pessoas e deixam 27 feridos em Luanda",
+      "url": "https://opais.ao/ultima_hora/acidentes-de-viacao-matam-cinco-pessoas-e-deixam-27-feridos-em-luanda/",
       "source": "O País",
-      "_key": "d30fa581caa33311",
+      "_key": "84cd58d3549bd57a",
+      "score": 6,
+      "title_cn": "罗安达交通事故致5人死亡27人受伤"
+    },
+    {
+      "title": "Mais de 200 cidadãos detidos por suspeita de crimes em Luanda",
+      "url": "https://opais.ao/sociedade/mais-de-200-cidadaos-detidos-por-suspeita-de-crimes-em-luanda/",
+      "source": "O País",
+      "_key": "f51eefc895a17d07",
+      "score": 6,
+      "title_cn": "罗安达逾200名公民因涉嫌犯罪被捕"
+    },
+    {
+      "title": "Mais de 2800 pessoas perderam a vida nas estradas do país este ano",
+      "url": "https://opais.ao/sociedade/mais-de-2800-pessoas-perderam-a-vida-nas-estradas-do-pais-este-ano/",
+      "source": "O País",
+      "_key": "009e3d0527764213",
+      "score": 6,
+      "title_cn": "今年已有逾2800人在全国道路上丧生"
+    },
+    {
+      "title": "Angola condena ofensiva militar norte-americana contra Cuba",
+      "url": "https://opais.ao/politica/angola-condena-ofensiva-militar-norte-americana-contra-cuba/",
+      "source": "O País",
+      "_key": "b765529a301131c1",
+      "score": 6,
+      "title_cn": "安哥拉谴责美国对古巴的军事攻势"
+    },
+    {
+      "title": "Obras de 21 represas na Bibala atingem 97,68% de execução",
+      "url": "https://opais.ao/sociedade/obras-de-21-represas-na-bibala-atingem-9768-de-execucao/",
+      "source": "O País",
+      "_key": "eec7b73b9d207901",
+      "score": 6,
+      "title_cn": "比巴拉21座水坝建设执行率达97.68%"
+    },
+    {
+      "title": "MINJUSDH avança para ajuste directo de 88,7 milhões de kwanzas...",
+      "url": "https://valoreconomico.co.ao/artigo/minjusdh-avanca-para-ajuste-directo-de-88-7-milhoes-de-kwanzas-em-consultoria-de-direitos-humanos",
+      "source": "Valor Económico",
+      "_key": "c6c0fc94b54313d3",
+      "score": 6,
+      "title_cn": "司法与人权部推进8870万宽扎的直接调整..."
+    },
+    {
+      "title": "ARSEG avisa que vai sancionar seguradoras em falta no relatório...",
+      "url": "https://valoreconomico.co.ao/artigo/arseg-avisa-que-vai-sancionar-seguradoras-em-falta-no-relatorio-anual",
+      "source": "Valor Económico",
+      "_key": "da293669f14eecc9",
+      "score": 6,
+      "title_cn": "ARSEG警告将处罚未提交报告的保险公司..."
+    },
+    {
+      "title": "O lugar das comunidades no investimento social da banca",
+      "url": "https://correiokianda.info/o-lugar-das-comunidades-no-investimento-social-da-banca/",
+      "source": "Correio Kianda",
+      "_key": "09e37ad353e1d414",
       "score": 5,
-      "title_cn": "若昂·洛伦索（João Lourenço）离境长达15天"
+      "title_cn": "社区在银行社会投资中的地位"
+    },
+    {
+      "title": "Operadoras de telecomunicações deixam de pagar IRPC em 2027",
+      "url": "https://correiokianda.info/operadoras-de-telecomunicacoes-deixam-de-pagar-irpc-em-2027/",
+      "source": "Correio Kianda",
+      "_key": "3ae720ff1c7b9f61",
+      "score": 5,
+      "title_cn": "电信运营商将于2027年起免缴企业所得税（IRPC）"
+    },
+    {
+      "title": "João Lourenço passa o último Réveillon do mandato presidencial em Itacaré, no Brasil",
+      "url": "https://holdonangola.com/joao-lourenco-passa-o-ultimo-reveillon-do-mandato-presidencial-em-itacare-no-brasil/",
+      "source": "Hold On Angola",
+      "_key": "4ea2c0fffdd8c594",
+      "score": 5,
+      "title_cn": "若昂·洛伦索（João Lourenço）在巴西伊塔卡雷度过任内最后一个跨年夜"
+    },
+    {
+      "title": "Destaque Mário Oliveira inaugura estação radiofónica no BiéO ministro das Telecomunicações, Tecnologias de Informação e Comunicação Social (MINTTICS), Mário Oliveira, chegou, esta segunda-feira, à província do Bié, onde vai inaugurar uma estação radiofónica local.",
+      "url": "https://www.jornaldeangola.ao/noticias/2/regi%C3%B5es/702520/m%C3%A1rio-oliveira-inaugura-esta%C3%A7%C3%A3o-radiof%C3%B3nica-no-bi%C3%A9",
+      "source": "Jornal de Angola",
+      "_key": "0607d106df29c4cd",
+      "score": 5,
+      "title_cn": "马里奥·奥利维拉（Mário Oliveira）在比埃省剪彩广播电台站"
+    },
+    {
+      "title": "Economia / Há 9 horas Camucuio apoia famílias com insumos ",
+      "url": "https://www.jornaldeangola.ao/noticias/4/economia/702482/camucuio-apoia-fam%C3%ADlias-com-insumos",
+      "source": "Jornal de Angola",
+      "_key": "7f1e561a4c05c16a",
+      "score": 5,
+      "title_cn": "卡穆库伊奥为家庭提供物资支持"
+    },
+    {
+      "title": "Intoxicações alcoólicas e alimentares sobrecarregam Hospital de Malanje",
+      "url": "https://opais.ao/ultima_hora/intoxicacoes-alcoolicas-e-alimentares-sobrecarregam-hospital-de-malanje/",
+      "source": "O País",
+      "_key": "d984231433bc6bb1",
+      "score": 5,
+      "title_cn": "酒精和食物中毒导致马拉热省医院不堪重负"
+    },
+    {
+      "title": "Trabalhadores do CFM iniciam greve devido a atrasos salariais",
+      "url": "https://opais.ao/ultima_hora/trabalhadores-do-cfm-iniciam-greve-devido-a-atrasos-salariais/",
+      "source": "O País",
+      "_key": "b5ddd8eb114562b3",
+      "score": 5,
+      "title_cn": "本格拉铁路（CFM）工人因工资拖延开始罢工"
+    },
+    {
+      "title": "Polícia na Lunda-Sul mobiliza mais de dois mil efectivos para o asseguramento da passagem de ano",
+      "url": "https://opais.ao/ultima_hora/policia-na-lunda-sul-mobiliza-mais-de-dois-mil-efectivos-para-o-asseguramento-da-passagem-de-ano/",
+      "source": "O País",
+      "_key": "e1726b6c06fff8cc",
+      "score": 5,
+      "title_cn": "南隆达省警方动员两千多名警力保障跨年活动"
+    },
+    {
+      "title": "PRA-JA aponta dificuldades no acesso à água, energia e segurança pública na Huíla",
+      "url": "https://opais.ao/politica/pra-ja-aponta-dificuldades-no-acesso-a-agua-energia-e-seguranca-publica-na-huila/",
+      "source": "O País",
+      "_key": "5a202d2d2adceaf9",
+      "score": 5,
+      "title_cn": "PRA-JA指出伊拉省在水、电和公共安全获取方面存在困难"
+    },
+    {
+      "title": "Kwenda beneficia mais de 20 mil famílias vulneráveis do Bengo",
+      "url": "https://opais.ao/sociedade/kwenda-beneficia-mais-de-20-mil-familias-vulneraveis-do-bengo/",
+      "source": "O País",
+      "_key": "31cad80356c475d7",
+      "score": 5,
+      "title_cn": "宽达（Kwenda）项目惠及本格省2万多弱势家庭"
     }
   ]
 }
